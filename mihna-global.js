@@ -88,9 +88,9 @@ const HN_ROLE_NAV={
     en:[['Dashboard','/account.html','⌂'],['Jobs & shifts','/recruit.html','▣'],['Talents','/candidate-offers.html','★'],['Applications','/account.html#recruitment','◷'],['Chat','/conversations.html','✉'],['Shop','/shop.html','◇'],['Explore','/explore.html','◉'],['Support','/support.html','✉']]
   },
   admin:{
-    fr:[['Administration','/admin.html','⌂'],['Demandes','/admin.html#adminRecruiterRequests','▣'],['Offres candidats','/admin.html#hnCandidateOffersAdmin','＋'],['Chat','/conversations.html','✉'],['Mon espace','/account.html','♙'],['Explore','/explore.html','◉'],['Assistance','/support.html','✉']],
-    ar:[['الإدارة','/admin.html','⌂'],['طلبات التوظيف','/admin.html#adminRecruiterRequests','▣'],['إعلانات المرشحين','/admin.html#hnCandidateOffersAdmin','＋'],['المحادثات','/conversations.html','✉'],['حسابي','/account.html','♙'],['استكشف','/explore.html','◉'],['الدعم','/support.html','✉']],
-    en:[['Admin','/admin.html','⌂'],['Requests','/admin.html#adminRecruiterRequests','▣'],['Candidate listings','/admin.html#hnCandidateOffersAdmin','＋'],['Chat','/conversations.html','✉'],['My space','/account.html','♙'],['Explore','/explore.html','◉'],['Support','/support.html','✉']]
+    fr:[['Administration','/admin.html','⌂'],['Demandes','/admin.html#adminRecruiterRequests','▣'],['Offres candidats','/admin.html#hnCandidateOffersAdmin','＋'],['Chat','/conversations.html','✉'],['Explore','/explore.html','◉'],['Assistance','/support.html','✉'],['Profil','/account.html','♙']],
+    ar:[['الإدارة','/admin.html','⌂'],['طلبات التوظيف','/admin.html#adminRecruiterRequests','▣'],['إعلانات المرشحين','/admin.html#hnCandidateOffersAdmin','＋'],['المحادثات','/conversations.html','✉'],['استكشف','/explore.html','◉'],['الدعم','/support.html','✉'],['الملف الشخصي','/account.html','♙']],
+    en:[['Admin','/admin.html','⌂'],['Requests','/admin.html#adminRecruiterRequests','▣'],['Candidate listings','/admin.html#hnCandidateOffersAdmin','＋'],['Chat','/conversations.html','✉'],['Explore','/explore.html','◉'],['Support','/support.html','✉'],['Profile','/account.html','♙']]
   }
 };
 let hnRoleNavRequest=0;
@@ -99,11 +99,12 @@ function roleNavMarkup(links,variant,role=''){
   if(variant==='dock'){
     const lang=['fr','en','ar'].includes(currentLang())?currentLang():'fr';
     const short={
-      admin:{fr:['Admin','Demandes','Candidats','Chat','Profil'],en:['Admin','Requests','Candidates','Chat','Profile'],ar:['إدارة','طلبات','مرشحون','دردشة','حسابي']},
+      admin:{fr:['Admin','Demandes','Candidats','Chat','Profil'],en:['Admin','Requests','Candidates','Chat','Profile'],ar:['إدارة','طلبات','مرشحون','دردشة','الملف الشخصي']},
       recruiter:{fr:['Accueil','Annonces','Talents','Dossiers','Chat'],en:['Home','Jobs','Talents','Cases','Chat'],ar:['الرئيسية','إعلانات','مواهب','ملفات','دردشة']},
       candidate:{fr:['Profil','Offres','Shifts','Publier','Chat'],en:['Profile','Jobs','Shifts','Post','Chat'],ar:['حسابي','وظائف','مهمات','انشر','رسائل']}
     };
-    return links.slice(0,5).map(([label,href,icon],i)=>{
+    const dockLinks=role==='admin'?[...links.slice(0,4),links[links.length-1]]:links.slice(0,5);
+    return dockLinks.map(([label,href,icon],i)=>{
       if(role==='admin'&&location.pathname==='/admin.html'&&href==='/admin.html')href='#hnDashboardTop';
       const display=short[role]?.[lang]?.[i]||label;
       const active=(new URL(href,location.origin)).pathname===location.pathname && (i===0||!href.includes('#'));
