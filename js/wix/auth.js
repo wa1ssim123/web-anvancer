@@ -148,10 +148,36 @@ export async function logoutUrl(returnTo) {
 /** Log out: drop the member tokens (the next call is a fresh visitor) and navigate to Wix's logout, which returns to `returnTo`. */
 export async function logoutMember(returnTo = "/") {
     const target = typeof window !== "undefined" ? new URL(returnTo, window.location.origin).href : returnTo;
-    const url = await logoutUrl(target);
+    // Local logout is unconditional; a slow or failed Wix redirect cannot keep
+    // the member authenticated on this browser. Use the captured token only
+    // for the remote logout request, not for subsequent application calls.
+    const previous = loadTokens();
     clearTokens();
-    if (typeof window !== "undefined")
-        window.location.assign(url);
+    pendingStateToken = null;
+    rememberPendingEmail(null);
+    try { localStorage.removeItem('horenova-session-hint-v1'); } catch {}
+    try { localStorage.removeItem('mihna-demo-session-v1'); } catch {}
+    try { sessionStorage.removeItem('hn-candidate-journey-v3'); } catch {}
+    try { localStorage.removeItem('hn-public-application-return-v1'); } catch {}
+    let destination = target;
+    if (previous?.role === "member" && previous.accessToken) {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 2200);
+        try {
+            const res = await fetch("https://www.wixapis.com"+REDIRECT_SESSION, {
+                method:"POST", headers:{Authorization:previous.accessToken,"Content-Type":"application/json"},
+                body:JSON.stringify({logout:{clientId:WIX_CLIENT_ID},callbacks:{postFlowUrl:target}}),
+                signal:controller.signal
+            });
+            if (res.ok) {
+                const data = await res.json();
+                const candidate = new URL(data?.redirectSession?.fullUrl);
+                if (candidate.protocol === "https:") destination = candidate.href;
+            }
+        } catch { /* Local credentials are already removed. */ }
+        finally { clearTimeout(timer); }
+    }
+    if (typeof window !== "undefined") window.location.replace(destination);
 }
 /**
  * sessionToken → member tokens. Three calls, as the docs order them:
