@@ -33,6 +33,7 @@ const EMPTY = {
 let state = EMPTY;
 const listeners = new Set();
 let started = false;
+let sessionGeneration = 0;
 function setState(patch) {
     state = { ...state, ...patch };
     for (const l of listeners)
@@ -68,6 +69,7 @@ export function subscribeMember(fn) {
 }
 /** Re-read the session — call after anything that may have changed it. */
 export async function refreshMember() {
+    const generation = ++sessionGeneration;
     setState({ loading: true, error: null });
     // A persisted token is only a hint, never proof of an authenticated identity.
     // A stale member token must NOT send visitors back to the account page.
@@ -78,11 +80,13 @@ export async function refreshMember() {
     }
     try {
         const member = await fetchCurrentMember();
+        if (generation !== sessionGeneration) return;
         const verified = Boolean(member?.id);
         setState({ member: verified ? member : null, loggedIn: verified, loading: false,
             error: verified ? null : "Votre session doit être renouvelée." });
     }
     catch (e) {
+        if (generation !== sessionGeneration) return;
         setState({ member: null, loggedIn: false, loading: false,
             error: "Vérification de session indisponible. Réessayez." });
     }
@@ -126,7 +130,8 @@ export function verifyEmail(code) {
 }
 /** Log out (navigates away); local state resets for the instant before the redirect lands. */
 export async function logout(returnTo) {
-    setState({ member: null, loggedIn: false });
+    sessionGeneration++;
+    setState({ member: null, loggedIn: false, loading: false, error: null });
     try {
         await logoutMember(returnTo);
     }
