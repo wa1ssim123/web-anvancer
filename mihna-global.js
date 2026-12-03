@@ -178,6 +178,20 @@ function initArtSystem(){
     reveal.forEach(x=>io.observe(x));
   } else reveal.forEach(x=>x.classList.add('art-visible'));
 }
-function init(){if(document.documentElement.dataset.hnGlobalInit)return;document.documentElement.dataset.hnGlobalInit='r8';initArtSystem();injectLang();const menu=document.getElementById('menuBtn'),panel=document.getElementById('mobileMenu');if(menu&&panel&&!menu.dataset.bound&&!document.querySelector('script[src*="mobile-nav-v15.js"]')){menu.dataset.bound='legacy';menu.onclick=()=>{panel.hidden=!panel.hidden;menu.textContent=panel.hidden?'☰':'×'}}renderSession(getMemberState());subscribeMember(renderSession);document.addEventListener('click',async e=>{if(e.target.closest('[data-global-logout]')){e.preventDefault();localStorage.removeItem('horenova-session-hint-v1');if(getDemoSession()){clearDemoSession();location.assign('/index.html')}else await logout('/index.html')}})}
+function init(){if(document.documentElement.dataset.hnGlobalInit)return;document.documentElement.dataset.hnGlobalInit='r8';initArtSystem();injectLang();const menu=document.getElementById('menuBtn'),panel=document.getElementById('mobileMenu');if(menu&&panel&&!menu.dataset.bound&&!document.querySelector('script[src*="mobile-nav-v15.js"]')){menu.dataset.bound='legacy';menu.onclick=()=>{panel.hidden=!panel.hidden;menu.textContent=panel.hidden?'☰':'×'}}renderSession(getMemberState());subscribeMember(renderSession);document.addEventListener('click',async e=>{
+ const button=e.target?.closest?.('[data-global-logout]');
+ if(!button)return;
+ e.preventDefault();e.stopImmediatePropagation();
+ if(document.documentElement.dataset.hnSigningOut)return;
+ document.documentElement.dataset.hnSigningOut='1';
+ button.disabled=true;button.setAttribute('aria-busy','true');
+ button.textContent=currentLang()==='ar'?'جار تسجيل الخروج…':currentLang()==='en'?'Signing out…':'Déconnexion…';
+ try{localStorage.removeItem('horenova-session-hint-v1')}catch{}
+ try{clearDemoSession();await logout('/enter.html?mode=signin');}
+ catch{
+  try{const {clearTokens}=await import('/js/wix/client.js');clearTokens()}catch{}
+  location.replace('/enter.html?mode=signin');
+ }
+},true)}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 const mo=new MutationObserver(()=>{const l=currentLang();if(l!=='fr')translateLegacy(l)});if(document.body)mo.observe(document.body,{childList:true,subtree:true});else document.addEventListener('DOMContentLoaded',()=>mo.observe(document.body,{childList:true,subtree:true}));
