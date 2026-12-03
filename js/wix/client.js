@@ -110,8 +110,19 @@ export function setTokens(tokens) {
     store.save(tokens);
 }
 /** Drop the current identity (logout): the next call mints a fresh anonymous visitor. */
+let tokenGeneration = 0;
 export function clearTokens() {
+    tokenGeneration++;
+    pending = null;
     store.save({ accessToken: "", refreshToken: "", expiresAt: 0 });
+}
+if (typeof window !== "undefined") {
+    window.addEventListener("storage", event => {
+        if (event.key !== STORAGE_KEY && event.key !== null) return;
+        tokenGeneration++;
+        pending = null;
+        memory = null;
+    });
 }
 // The mint or refresh in flight. Calls that start together on a new session (a page loading the
 // catalog and the cart at once) share it: two anonymous mints are two visitors, two carts.
@@ -121,7 +132,9 @@ export async function accessToken() {
     const t = store.load();
     if (t && t.expiresAt - 60_000 > Date.now())
         return t.accessToken;
-    pending ??= (async () => {
+    if (pending) return pending;
+    const generation = tokenGeneration;
+    const flight = (async () => {
         let fresh;
         if (t?.refreshToken) {
             try {
@@ -130,6 +143,7 @@ export async function accessToken() {
             catch {
                 // Never silently downgrade an authenticated member to an anonymous visitor.
                 // Otherwise private calls can appear to work as the wrong identity.
+                if (generation !== tokenGeneration) throw new Error("Session modifiée.");
                 if (t.role === "member") {
                     store.save({ accessToken: "", refreshToken: "", expiresAt: 0 });
                     throw new Error("Votre session HORENOVA a expiré. Reconnectez-vous pour protéger votre compte.");
@@ -137,12 +151,20 @@ export async function accessToken() {
             }
         }
         fresh ??= await mintTokens({ grantType: "anonymous" });
+        if (generation !== tokenGeneration) throw new Error("Session modifiée.");
+        if (t?.role === "member" && typeof window !== "undefined" && store === browserTokenStore) {
+            let persisted;
+            try { persisted = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null"); }
+            catch { persisted = t; }
+            if (persisted?.role !== "member" && persisted !== null) throw new Error("Session terminée.");
+        }
         store.save(fresh);
         return fresh.accessToken;
     })().finally(() => {
-        pending = null;
+        if (pending === flight) pending = null;
     });
-    return pending;
+    pending = flight;
+    return flight;
 }
 export class WixApiError extends Error {
     status;
