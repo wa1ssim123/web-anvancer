@@ -7,115 +7,101 @@ const products=[
  {
   "id": "service-apron",
   "cat": "SERVICE WEAR",
-  "name": "Signature Service Apron",
+  "name": "Tablier de service Colours",
   "short": "Tablier de service",
-  "image": "https://static.wixstatic.com/media/d0158d_f0de10ebdb1b4f9db01bdcb5b3562dda~mv2.png",
-  "desc": "Tablier noir de service, chemise blanche et poches utilitaires. Concept de collection HORENOVA.",
-  "sizes": [
-   "S",
-   "M",
-   "L",
-   "XL"
-  ],
-  "colors": [
-   [
-    "Noir",
-    "#191b20",
-    "https://static.wixstatic.com/media/d0158d_f0de10ebdb1b4f9db01bdcb5b3562dda~mv2.png",
-    false
-   ],
-   [
-    "Anthracite",
-    "#44484c",
-    "/assets/shop-colorways/service-apron-anthracite.svg",
-    true
-   ],
-   [
-    "Espresso",
-    "#604436",
-    "/assets/shop-colorways/service-apron-espresso.svg",
-    true
-   ]
-  ]
- },
- {
-  "id": "barista-apron",
-  "cat": "BARISTA WEAR",
-  "name": "Signature Barista Apron",
-  "short": "Tablier barista",
-  "image": "https://static.wixstatic.com/media/d0158d_d7684c61777049bca3320eb6588c452c~mv2.png",
-  "desc": "Tablier de barista foncé, brides effet cuir et serviette de service. Concept de collection HORENOVA.",
+  "image": "https://www.vkf-renzel.nl/out/pictures/generated/product/1/624_624_75/r4606023-01.jpg",
+  "desc": "Tablier PR150 à bavette, tour de cou réglable et liens à la taille. Photos de la même référence commerciale.",
   "sizes": [
    "TU"
   ],
   "colors": [
    [
-    "Espresso",
-    "#312b28",
-    "https://static.wixstatic.com/media/d0158d_d7684c61777049bca3320eb6588c452c~mv2.png",
-    false
+    "Noir",
+    "#191b20",
+    "https://www.vkf-renzel.nl/out/pictures/generated/product/1/624_624_75/r4606023-01.jpg"
    ],
+   [
+    "Anthracite",
+    "#44484c",
+    "https://cdn.ecommercedns.uk/files/0/247540/4/19751734/pr150-cha-front.jpg"
+   ],
+   [
+    "Marron",
+    "#604436",
+    "https://workuniformcompany.co.uk/cdn/shop/files/colours-bib-apron-brown_1800x1800.jpg?v=1768300817"
+   ]
+  ],
+  "ref": "Premier Workwear · PR150",
+  "source": "https://www.premierworkwear.com/en-gb/catalogue/product/pr150-colours-collection-bib-apron",
+  "verifiedReference": true
+ },
+ {
+  "id": "barista-apron",
+  "cat": "BARISTA WEAR",
+  "name": "Tablier barista Cross Back",
+  "short": "Tablier barista",
+  "image": "https://cdn.ecommercedns.uk/files/6/263846/2/43335012/pr129-black-ft.jpg",
+  "desc": "Tablier PR129 à bretelles croisées et boucle métallique, poche centrale avec emplacement pour stylo. Photos de la même référence commerciale.",
+  "sizes": [
+   "TU"
+  ],
+  "colors": [
    [
     "Noir",
     "#151718",
-    "/assets/shop-colorways/barista-apron-noir.svg",
-    true
+    "https://cdn.ecommercedns.uk/files/6/263846/2/43335012/pr129-black-ft.jpg"
    ],
    [
-    "Olive",
-    "#51523b",
-    "/assets/shop-colorways/barista-apron-olive.svg",
-    true
+    "Kaki",
+    "#b6a58d",
+    "https://orderuniform.co.uk/uploaded/products/xl/pr129-kha-front.jpg"
+   ],
+   [
+    "Denim gris",
+    "#777f82",
+    "https://uniforms-uk.com/cdn/shop/products/pr129_greydenim_ft_1024x.jpg?v=1646303188"
    ]
-  ]
+  ],
+  "ref": "Premier Workwear · PR129",
+  "source": "https://www.premierworkwear.com/en-gb/catalogue/product/pr129-cross-back-barista-bib-apron",
+  "verifiedReference": true
  },
  {
   "id": "chef-jacket",
   "cat": "CHEF WEAR",
-  "name": "Executive Chef Jacket",
-  "short": "Veste de chef",
-  "image": "https://static.wixstatic.com/media/d0158d_a57fd1bc0b42499580dcf9669520c65d~mv2.png",
-  "desc": "Veste de chef croisée, boutons contrastés et col officier. Concept visuel HORENOVA.",
+  "name": "Veste de chef Springfield",
+  "short": "Veste de chef Springfield",
+  "image": "https://i5.walmartimages.com/seo/Chef-Works-Men-s-Springfield-Chef-Coat-White-X-Large_1ac38c85-ea5d-4dfc-bd62-a7a5cefc3c5e.d9f254c5b77b1e5eec2a1eb51aec15b9.jpeg",
+  "desc": "Veste de chef Springfield BCSZ009, manches courtes, col officier, fermeture zippée et panneaux latéraux ventilés. Photos de la même référence commerciale.",
   "sizes": [
    "XS",
    "S",
    "M",
    "L",
    "XL",
-   "XXL"
+   "XXL",
+   "3XL"
   ],
   "colors": [
    [
     "Blanc",
     "#f8f5ef",
-    "https://static.wixstatic.com/media/d0158d_a57fd1bc0b42499580dcf9669520c65d~mv2.png",
-    false
+    "https://i5.walmartimages.com/seo/Chef-Works-Men-s-Springfield-Chef-Coat-White-X-Large_1ac38c85-ea5d-4dfc-bd62-a7a5cefc3c5e.d9f254c5b77b1e5eec2a1eb51aec15b9.jpeg"
    ],
    [
     "Noir",
     "#151618",
-    "/assets/shop-colorways/chef-jacket-noir.svg",
-    true
+    "https://cdn11.bigcommerce.com/s-tkty0giyo1/images/stencil/1280x1280/products/390910/536340/21801370__67169.1742302749.jpg?c=1"
    ],
    [
-    "Charbon",
-    "#54565a",
-    "/assets/shop-colorways/chef-jacket-charbon.svg",
-    true
-   ],
-   [
-    "Sable",
-    "#b1a18b",
-    "/assets/shop-colorways/chef-jacket-sable.svg",
-    true
-   ],
-   [
-    "Olive",
-    "#8b8a65",
-    "/assets/shop-colorways/chef-jacket-olive.svg",
-    true
+    "Gris",
+    "#99999d",
+    "https://i5.walmartimages.com/seo/Chef-Works-Men-s-Springfield-Chef-Coat-Grey-Small_3959cd46-b0b0-49e6-8a57-5f78c50a381e.d128d9840676cd435e09ef5922ac7e0f.png"
    ]
-  ]
+  ],
+  "ref": "Chef Works · BCSZ009",
+  "source": "https://chefworks.com.au/products/springfield-mens-zipper-chef-jacket",
+  "verifiedReference": true
  },
  {
   "id": "service-vest",
@@ -137,20 +123,9 @@ const products=[
     "#1c1d22",
     "https://static.wixstatic.com/media/d0158d_078d4431c60a4ce89aeca764edcb176e~mv2.png",
     false
-   ],
-   [
-    "Anthracite",
-    "#46484a",
-    "/assets/shop-colorways/service-vest-anthracite.svg",
-    true
-   ],
-   [
-    "Marine",
-    "#252b42",
-    "/assets/shop-colorways/service-vest-marine.svg",
-    true
    ]
-  ]
+  ],
+  "verifiedReference": false
  },
  {
   "id": "housekeeping-tunic",
@@ -172,20 +147,9 @@ const products=[
     "#777f82",
     "https://static.wixstatic.com/media/d0158d_705b282295e84c89bf7c530bf67a4bc1~mv2.png",
     false
-   ],
-   [
-    "Sable",
-    "#b6a58d",
-    "/assets/shop-colorways/housekeeping-tunic-sable.svg",
-    true
-   ],
-   [
-    "Bleu",
-    "#536574",
-    "/assets/shop-colorways/housekeeping-tunic-bleu.svg",
-    true
    ]
-  ]
+  ],
+  "verifiedReference": false
  },
  {
   "id": "housekeeping-jacket",
@@ -208,14 +172,9 @@ const products=[
     "#214a5f",
     "https://static.wixstatic.com/media/d0158d_e888c13a6f594cc3a178074107517dcf~mv2.webp",
     false
-   ],
-   [
-    "Sable",
-    "#bcad98",
-    "/assets/shop-colorways/housekeeping-jacket-sable.svg",
-    true
    ]
-  ]
+  ],
+  "verifiedReference": false
  },
  {
   "id": "housekeeping-duo",
@@ -238,14 +197,9 @@ const products=[
     "#214a5f",
     "https://static.wixstatic.com/media/d0158d_70ce8fe6b2844f1e8e887314d4f80ab5~mv2.webp",
     false
-   ],
-   [
-    "Sable",
-    "#bcad98",
-    "/assets/shop-colorways/housekeeping-duo-sable.svg",
-    true
    ]
-  ]
+  ],
+  "verifiedReference": false
  },
  {
   "id": "reception-blazer",
@@ -267,20 +221,9 @@ const products=[
     "#17191a",
     "https://static.wixstatic.com/media/d0158d_00a5e380f3c240ebbb411a0585e262bc~mv2.png",
     false
-   ],
-   [
-    "Marine",
-    "#30374c",
-    "/assets/shop-colorways/reception-blazer-marine.svg",
-    true
-   ],
-   [
-    "Charbon",
-    "#545356",
-    "/assets/shop-colorways/reception-blazer-charbon.svg",
-    true
    ]
-  ]
+  ],
+  "verifiedReference": false
  },
  {
   "id": "hotel-polo",
@@ -303,24 +246,13 @@ const products=[
     "#efeee8",
     "https://static.wixstatic.com/media/d0158d_7d8857fd321548cdb069c428da8feb24~mv2.png",
     false
-   ],
-   [
-    "Noir",
-    "#222324",
-    "/assets/shop-colorways/hotel-polo-noir.svg",
-    true
-   ],
-   [
-    "Sable",
-    "#b4a28a",
-    "/assets/shop-colorways/hotel-polo-sable.svg",
-    true
    ]
-  ]
+  ],
+  "verifiedReference": false
  }
 ];
 root.style.setProperty('--hn-garment-count',String(products.length));
-const KEY='horenova-wardrobe-2026-cart';
+const KEY='horenova-wardrobe-2026-catalogue-v2';
 const state={index:2,color:0,face:'front',size:null,qty:1,step:0,modal:false};
 let cart=[];
 try{const old=JSON.parse(localStorage.getItem(KEY)||'[]');if(Array.isArray(old)){cart=old.filter(i=>products.some(p=>p.id===i.id)&&Number.isInteger(i.qty)&&i.qty>0).slice(0,70)}}catch{}
@@ -347,8 +279,8 @@ return '<section class="hx26-hero" aria-label="Showroom de mode professionnelle 
 +'</div><div class="hx26-actions"><button type="button" data-hx26="view" aria-label="Voir le vêtement">'+icons.eye+'</button><button type="button" data-hx26="rotate" aria-label="Tourner le vêtement">'+icons.rotate+'</button><button type="button" data-hx26="zoom" aria-label="Agrandir le vêtement">'+icons.zoom+'</button></div></div>'
 +'<div class="hx26-floor"><button type="button" data-hx26="prev" aria-label="Article précédent">‹</button><div class="hx26-pagination"><span data-hx26-position>03 / 09</span><div class="hx26-dots">'+products.map((p,i)=>'<button type="button" data-hx26-dot="'+i+'" aria-label="Afficher '+safe(p.short)+'" class="'+(i===state.index?'is-current':'')+'"></button>').join('')+'</div></div><button type="button" data-hx26="next" aria-label="Article suivant">›</button></div>'
 +'<button type="button" class="hx26-collection" data-hx26="collection">SEE COLLECTION '+arrow+'</button></div>'
-+'<aside class="hx26-card"><div class="hx26-card-top"><span data-hx26-cat></span><button type="button" data-hx26="save" aria-label="Ajouter à ma sélection">♡</button></div><h1 data-hx26-name></h1><p class="hx26-price">PRIX SUR DEMANDE</p><p class="hx26-desc" data-hx26-desc></p><div class="hx26-line"></div><div class="hx26-option-heading">COLORIS <span data-hx26-color-name></span></div><div class="hx26-swatches" data-hx26-swatches></div><div class="hx26-line"></div><div class="hx26-option-heading">VIEW <small>Aperçu conceptuel</small></div><div class="hx26-side"><button type="button" data-hx26-face="front">◫ Front</button><button type="button" data-hx26-face="back">◫ Back</button></div><button type="button" class="hx26-view-btn" data-hx26="view">VIEW PRODUCT '+arrow+'</button><div class="hx26-benefits"><span>✧<small>HOSPITALITY<br>WEAR</small></span><span>◇<small>STUDIO<br>PREVIEW</small></span><span>⌑<small>SIZE<br>SELECTION</small></span></div></aside></div>'
-+'<div class="hx26-bottom-note">COLLECTION CONCEPT · COLORIS ILLUSTRÉS SÉPARÉMENT · DOS SIMULÉ · PRIX ET STOCKS À CONFIRMER</div>'
++'<aside class="hx26-card"><div class="hx26-card-top"><span data-hx26-cat></span><button type="button" data-hx26="save" aria-label="Ajouter à ma sélection">♡</button></div><h1 data-hx26-name></h1><p class="hx26-price">PRIX SUR DEMANDE</p><p class="hx26-desc" data-hx26-desc></p><a data-hx26-source hidden target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#d7ad6e;font-size:12px;margin-bottom:8px"></a><div class="hx26-line"></div><div class="hx26-option-heading">COLORIS <span data-hx26-color-name></span></div><div class="hx26-swatches" data-hx26-swatches></div><div class="hx26-line"></div><div class="hx26-option-heading">VIEW <small>Vue de face</small></div><div class="hx26-side"><button type="button" data-hx26-face="front">◫ Front</button><button type="button" data-hx26-face="back" disabled title="Aucune photographie de dos vérifiée">Dos indisponible</button></div><button type="button" class="hx26-view-btn" data-hx26="view">VIEW PRODUCT '+arrow+'</button><div class="hx26-benefits"><span>✧<small>HOSPITALITY<br>WEAR</small></span><span>◇<small>STUDIO<br>PREVIEW</small></span><span>⌑<small>SIZE<br>SELECTION</small></span></div></aside></div>'
++'<div class="hx26-bottom-note">CATALOGUE · PHOTOS DE RÉFÉRENCE OU CONCEPT IDENTIFIÉ · PRIX ET STOCKS À CONFIRMER</div>'
 +'<div class="hx26-ticker"><div>NEW ARRIVALS&nbsp; ✦ &nbsp; HOSPITALITY ESSENTIALS&nbsp; ✦ &nbsp; CHEF WEAR&nbsp; ✦ &nbsp; BARISTA WEAR&nbsp; ✦ &nbsp; SERVICE UNIFORMS&nbsp; ✦ &nbsp; HOUSEKEEPING WEAR&nbsp; ✦ &nbsp; LIMITED RELEASES&nbsp; ✦ &nbsp;</div></div></section>';
 }
 root.innerHTML=stage();
@@ -371,7 +303,7 @@ function render(){
  if(pos)pos.textContent=String(state.index+1).padStart(2,'0')+' / '+String(products.length).padStart(2,'0');
  $('[data-hx26-cat]').textContent=p.cat+'  /  HORENOVA EDITION';
  $('[data-hx26-name]').textContent=p.name;
- $('[data-hx26-desc]').textContent=p.desc;
+ $('[data-hx26-desc]').textContent=p.desc;const info=$('[data-hx26-source]');if(info){info.hidden=!p.source;info.href=p.source||'#';info.textContent=p.ref||'';}const rotate=$('[data-hx26="rotate"]');if(rotate){rotate.disabled=true;rotate.title='Vue de dos non photographiée';}
  $('[data-hx26-color-name]').textContent=color()[0];
  $('[data-hx26-swatches]').innerHTML=swatches('data-hx26-color');
  els('[data-hx26-face]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.hx26Face===state.face)));
@@ -379,7 +311,7 @@ function render(){
  const favorite=$('[data-hx26="save"]');if(favorite)favorite.textContent=cart.some(v=>v.id===p.id)?'♥':'♡';
 }
 function select(i){const next=(i+products.length)%products.length;if(next===state.index)return;state.index=next;state.color=0;state.face='front';state.size=null;state.qty=1;render();}
-function flip(){state.face=state.face==='front'?'back':'front';render();}
+function flip(){state.face='front';render();}
 function open(step=0){state.step=step;state.modal=true;overlay.hidden=false;document.body.classList.add('hx26-dialog-open');drawDialog();overlay.querySelector('button[data-hx26-close]')?.focus();}
 function close(){state.modal=false;overlay.hidden=true;document.body.classList.remove('hx26-dialog-open');const b=$('.hx26-slot.is-selected');if(b)b.focus();}
 function picture(){const p=item(),src=color()[2];return '<div class="hx26-dialog-photo'+(state.face==='back'?' is-back':'')+'" style="pointer-events:none!important"><div class="hx26-dialog-orbit"></div><img src="'+safe(src)+'" alt="'+safe(p.name+' — '+color()[0])+'" style="pointer-events:none!important" draggable="false"></div>';}
@@ -391,13 +323,13 @@ function drawDialog(){
    +'<button type="button" class="hx26-dialog-cta" data-hx26-step="export" '+(!cart.length?'disabled':'')+'>TÉLÉCHARGER MA DEMANDE '+arrow+'</button>'
    +'<button type="button" class="hx26-dialog-secondary" data-hx26-step="0">CONTINUER LE SHOPPING</button>';
  }else{
-  content='<small>'+safe(p.cat)+' / HORENOVA STUDIO</small><h2>'+safe(p.name)+'</h2><p>'+safe(p.desc)+'</p>'
+  content='<small>'+safe(p.cat)+' / HORENOVA STUDIO</small><h2>'+safe(p.name)+'</h2><p>'+safe(p.desc)+'</p>'+(p.source?'<p><a href="'+safe(p.source)+'" target="_blank" rel="noopener noreferrer" style="color:#d7ad6e">'+safe(p.ref)+'</a></p>':'')
   +'<div class="hx26-progress"><span class="'+(state.step===0?'on':'')+'">01 · COLORIS</span><span class="'+(state.step===1?'on':'')+'">02 · TAILLE</span><span>03 · DEMANDE</span></div>'
-  +(state.step===0?'<label class="hx26-dialog-label">COLORIS · <strong>'+safe(color()[0])+'</strong></label><div class="hx26-dialog-swatches">'+swatches('data-hx26-color')+'</div><p class="hx26-disclaimer">Visuels distincts par coloris. Illustrations de collection, teintes et fabrication à confirmer.</p><button type="button" class="hx26-dialog-cta" data-hx26-step="1">CHOISIR LA TAILLE '+arrow+'</button>':
+  +(state.step===0?'<label class="hx26-dialog-label">COLORIS · <strong>'+safe(color()[0])+'</strong></label><div class="hx26-dialog-swatches">'+swatches('data-hx26-color')+'</div><p class="hx26-disclaimer">'+(p.verifiedReference?'Photos de la même référence. Approvisionnement et teinte à confirmer.':'Modèle conceptuel : seul le coloris illustré est proposé.')+'</p><button type="button" class="hx26-dialog-cta" data-hx26-step="1">CHOISIR LA TAILLE '+arrow+'</button>':
   '<label class="hx26-dialog-label">TAILLE SOUHAITÉE</label><div class="hx26-dialog-sizes">'+p.sizes.map(s=>'<button type="button" data-hx26-size="'+safe(s)+'" aria-pressed="'+(state.size===s)+'">'+safe(s)+'</button>').join('')+'</div><label class="hx26-dialog-label">QUANTITÉ</label><div class="hx26-quantity"><button type="button" data-hx26-qty="-1" aria-label="Diminuer">−</button><span>'+state.qty+'</span><button type="button" data-hx26-qty="1" aria-label="Augmenter">+</button></div><button type="button" class="hx26-dialog-cta" data-hx26-step="add" '+(!state.size?'disabled':'')+'>AJOUTER À MA SÉLECTION '+arrow+'</button><button type="button" class="hx26-dialog-secondary" data-hx26-step="0">← RETOUR AUX COLORIS</button>');
  }
  overlay.innerHTML='<div class="hx26-overlay-bg" data-hx26-close></div><section class="hx26-dialog" role="dialog" aria-modal="true" aria-label="HORENOVA produit" tabindex="-1"><button type="button" data-hx26-close class="hx26-x" aria-label="Fermer">×</button>'
- +(state.step===2?'': '<div class="hx26-dialog-left"><small>HORENOVA / ATELIER PREMIUM</small>'+picture()+'<div class="hx26-dialog-faces"><button type="button" data-hx26-face="front" aria-pressed="'+(state.face==='front')+'">FRONT</button><button type="button" data-hx26-face="back" aria-pressed="'+(state.face==='back')+'">BACK · SIMULÉ</button></div></div>')
+ +(state.step===2?'': '<div class="hx26-dialog-left"><small>HORENOVA / ATELIER PREMIUM</small>'+picture()+'<div class="hx26-dialog-faces"><button type="button" data-hx26-face="front" aria-pressed="'+(state.face==='front')+'">FRONT</button><button type="button" data-hx26-face="back" disabled>Dos indisponible</button></div></div>')
  +'<div class="hx26-dialog-right'+(state.step===2?' hx26-dialog-cart':'')+'">'+content+'</div></section>';
 }
 function add(){
@@ -412,7 +344,7 @@ function exportCart(){
  if(!cart.length)return;
  const lines=['HORENOVA — DEMANDE DE DEVIS','Date : '+new Date().toLocaleDateString('fr-MA'),'Sélection sans prix ni stock confirmés.',''];
  cart.forEach(v=>{const p=products.find(x=>x.id===v.id);lines.push(p.name+' | '+v.color+' | '+v.size+' | Quantité : '+v.qty);});
- lines.push('','Collection conceptuelle : aucune commande ou transaction confirmée.');
+ lines.push('','Références et approvisionnement à confirmer : aucune commande ou transaction confirmée.');
  const url=URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'}));
  const a=document.createElement('a');a.href=url;a.download='horenova-demande-uniformes.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),4000);
 }
@@ -421,7 +353,7 @@ root.addEventListener('click',event=>{
  if(c.hasAttribute('data-hx26-item')){const i=Number(c.dataset.hx26Item);if(state.index!==i){select(i);return;}open(0);return;}
  if(c.hasAttribute('data-hx26-dot')){select(Number(c.dataset.hx26Dot));return;}
  if(c.hasAttribute('data-hx26-color')){state.color=Number(c.dataset.hx26Color);render();return;}
- if(c.hasAttribute('data-hx26-face')){state.face=c.dataset.hx26Face;render();return;}
+ if(c.hasAttribute('data-hx26-face')){state.face='front';render();return;}
  const op=c.dataset.hx26;
  if(op==='prev'||op==='next'){select(state.index+(op==='next'?1:-1));return;}
  if(op==='rotate'){flip();return;}
@@ -434,7 +366,7 @@ root.addEventListener('click',event=>{
 overlay.addEventListener('click',event=>{
  const b=event.target.closest('button');if(event.target.hasAttribute('data-hx26-close')||b?.hasAttribute('data-hx26-close')){close();return;}
  if(!b)return;
- if(b.hasAttribute('data-hx26-face')){state.face=b.dataset.hx26Face;render();drawDialog();return;}
+ if(b.hasAttribute('data-hx26-face')){state.face='front';render();drawDialog();return;}
  if(b.hasAttribute('data-hx26-color')){state.color=Number(b.dataset.hx26Color);render();drawDialog();return;}
  if(b.hasAttribute('data-hx26-size')){state.size=b.dataset.hx26Size;drawDialog();return;}
  if(b.hasAttribute('data-hx26-qty')){state.qty=Math.max(1,Math.min(99,state.qty+Number(b.dataset.hx26Qty)));drawDialog();return;}
