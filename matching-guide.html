@@ -3,35 +3,170 @@
 <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <script>try{var l=localStorage.getItem('hn-lang');if(l&&l!=='fr'){document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');document.documentElement.classList.add('hn-pre');setTimeout(function(){document.documentElement.classList.remove('hn-pre')},1600);}}catch(e){}</script>
+ <style>html.hn-pre body{opacity:0!important}</style>
  <meta name="theme-color" content="#101817">
  <title>Comment fonctionne le matching ? | HORENOVA</title>
  <meta name="description" content="Comprendre HORENOVA de A à Z : créer son compte, découvrir des offres, postuler avec sa photo et suivre sa candidature, sans quiz ni vidéo obligatoires.">
  <link rel="canonical" href="https://horenova.com/matching-guide.html">
  <meta property="og:type" content="website"><meta property="og:title" content="Matching HORENOVA — le guide pas à pas">
  <meta property="og:description" content="Un guide simple pour créer votre compte, choisir une offre et envoyer votre candidature.">
- <link rel="icon" href="/favicon.png">
+ <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+ <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
+ <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
  <link rel="stylesheet" href="/matching-guide.css?v=launch-20261120-v1">
- <script defer src="/matching-guide.js?v=launch-20261120-v1"></script>
+ <style id="gd-world">
+/* ============================================================
+   HORENOVA · GUIDE MATCHING — « La Route des Portes »
+   Le monde propre du Guide : un voyage à l'aube à travers six
+   portes marocaines, une par étape, reliées par un chemin doré.
+   Ni la scène de Jobs/Talents, ni l'atelier de l'Academy :
+   ici on VOYAGE — départ (le compte) → arrivée (la rencontre).
+   Aube : encre profonde, laiton qui chauffe vers l'abricot,
+   menthe « oasis » à l'arrivée, crème des cartes de route.
+   Couche posée APRÈS matching-guide.css : elle re-peint la
+   page, ne retire aucun contenu, n'anime que l'embellissement.
+   ============================================================ */
+:root{--gd-ink:#081009;--gd-deep:#0b1710;--gd-panel:#0e2016;--gd-mint:#8fe3bb;--gd-cream:#f6efdd;--gd-cream-dim:rgba(246,239,221,.74);--gd-brass:#c9a24b;--gd-brass-lt:#ecd28a;--gd-dawn:#f2b879;--gd-line:rgba(201,162,75,.26)}
+body.mg-page{background:radial-gradient(1100px 550px at 88% -5%,rgba(47,125,92,.22),transparent 60%),radial-gradient(900px 520px at -12% 22%,rgba(242,184,121,.10),transparent 55%),linear-gradient(180deg,#0a140d,#060b08 45%,#081009)!important}
+.mg-ambient{background:radial-gradient(ellipse at 82% 4%,rgba(52,105,84,.22),transparent 50%),radial-gradient(ellipse at 4% 68%,rgba(242,184,121,.10),transparent 50%)!important}
+/* — header — */
+body.mg-page .mg-header{background:rgba(8,16,9,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--gd-line)}
+.hn-logo{height:40px;width:auto;display:block;flex:none}
+body.mg-page .mg-signin{background:linear-gradient(135deg,#f3d9a4,#dfa75e);color:#1b1406;border-color:transparent}
+body.mg-page .mg-signin:hover{background:linear-gradient(135deg,#ffe9bd,#eec27f)}
+/* — hero : la première porte — */
+.gd-hero-bg{position:absolute;inset:0;z-index:0;background:url("/assets/hero-guide.webp") center 32%/cover no-repeat;opacity:.16;pointer-events:none}
+body.mg-page .mg-hero::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(8,16,9,.18),rgba(8,16,9,.55) 72%,rgba(8,16,9,.92))}
+body.mg-page .mg-hero-art{z-index:1;border-color:rgba(236,210,138,.4);box-shadow:0 30px 90px rgba(0,0,0,.55)}
+.gd-hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.gd-art-logo{width:42px;height:auto;display:block}
+body.mg-page .mg-art-symbol{background:rgba(10,22,16,.55);backdrop-filter:blur(6px);border-color:rgba(255,240,218,.5)}
+.gd-dust{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.gd-dust span{position:absolute;width:6px;height:6px;border-radius:50%;background:radial-gradient(circle,#ffe9bd,rgba(242,184,121,0) 70%);opacity:0;animation:gd-float 9s ease-in-out infinite}
+.gd-dust span:nth-child(1){left:12%;top:64%;animation-delay:0s}
+.gd-dust span:nth-child(2){left:26%;top:78%;animation-delay:2.2s;animation-duration:11s}
+.gd-dust span:nth-child(3){left:58%;top:70%;animation-delay:4s;animation-duration:10s}
+.gd-dust span:nth-child(4){left:84%;top:82%;animation-delay:1.2s;animation-duration:12s}
+@keyframes gd-float{0%{transform:translateY(14px);opacity:0}25%{opacity:.85}70%{opacity:.55}100%{transform:translateY(-52px);opacity:0}}
+/* — jetons départ / arrivée — */
+.gd-duo{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:26px}
+.gd-chip{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border-radius:999px;font-size:12px;font-weight:700;color:var(--gd-cream);background:rgba(10,22,16,.55);border:1px solid rgba(246,239,221,.22);backdrop-filter:blur(8px)}
+.gd-chip i{width:9px;height:9px;border-radius:50%;flex:0 0 auto}
+.gd-chip.start i{background:var(--gd-dawn);box-shadow:0 0 12px var(--gd-dawn)}
+.gd-chip.dest i{background:var(--gd-mint);box-shadow:0 0 12px var(--gd-mint)}
+.gd-meet{color:var(--gd-brass-lt);font-size:15px}
+body.mg-page .mg-primary{background:linear-gradient(135deg,#f3d9a4,#dfa75e);color:#1b1406}
+body.mg-page .mg-primary:hover{background:linear-gradient(135deg,#ffe9bd,#eec27f)}
+/* — ruban de la route (les six stations) — */
+.gd-marquee{overflow:hidden;border-top:1px solid var(--gd-line);border-bottom:1px solid var(--gd-line);background:rgba(11,23,16,.72);padding:13px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.gd-marquee-in{display:flex;width:max-content;animation:gd-mq 34s linear infinite}
+.gd-marquee-in span{font-family:Georgia,serif;font-style:italic;font-size:16px;color:rgba(246,239,221,.78);padding-right:16px;white-space:nowrap}
+.gd-marquee-in b{color:var(--gd-brass-lt);font-weight:400}
+@keyframes gd-mq{to{transform:translateX(-50%)}}
+/* — le manifeste = la carte de route — */
+body.mg-page .mg-statement-number{border-top-color:var(--gd-dawn);color:var(--gd-dawn)}
+/* — le voyage : la route dorée et ses portes — */
+body.mg-page .mg-journey{background:linear-gradient(180deg,#0d1a12,#081009 30%,#0a140d);color:var(--gd-cream)}
+body.mg-page .mg-journey .mg-section-kicker{color:var(--gd-brass-lt)}
+body.mg-page .mg-section-head h2{color:var(--gd-cream)}
+body.mg-page .mg-section-head h2 em{color:var(--gd-brass-lt)}
+body.mg-page .mg-section-head>p{color:var(--gd-cream-dim)}
+body.mg-page .mg-aside{background:linear-gradient(170deg,rgba(18,36,25,.94),rgba(10,23,16,.94));border-color:var(--gd-line);box-shadow:0 18px 50px rgba(0,0,0,.4)}
+body.mg-page .mg-aside>strong{color:var(--gd-brass-lt)}
+body.mg-page .mg-rail a{color:var(--gd-cream-dim)}
+body.mg-page .mg-rail a:hover,body.mg-page .mg-rail a:focus-visible{background:rgba(143,227,187,.10);color:var(--gd-cream)}
+body.mg-page .mg-rail a span:first-child{color:var(--gd-dawn)}
+body.mg-page .mg-aside-note{border-top-color:rgba(246,239,221,.14)}
+body.mg-page .mg-aside-note p{color:var(--gd-cream-dim)}
+body.mg-page .mg-aside-note a{color:var(--gd-brass-lt)}
+body.mg-page .mg-steps::before{background:repeating-linear-gradient(180deg,var(--gd-brass) 0 7px,transparent 7px 15px);width:2px;opacity:.75}
+body.mg-page .mg-steps::after{content:"";position:absolute;left:38px;top:44px;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle,#fff3d6,var(--gd-dawn) 55%,rgba(242,184,121,0) 75%);box-shadow:0 0 18px 6px rgba(242,184,121,.45);z-index:2;pointer-events:none;animation:gd-travel 10s ease-in-out infinite alternate}
+@keyframes gd-travel{from{top:44px}to{top:calc(100% - 56px)}}
+html[dir="rtl"] body.mg-page .mg-steps::after,html[dir="rtl"] .mg-steps::after{left:auto;right:38px}
+body.mg-page .mg-step{grid-template-columns:76px 232px minmax(0,1fr);gap:22px;background:linear-gradient(165deg,#122419,#0a1710);border-color:var(--gd-line);color:var(--gd-cream);box-shadow:0 22px 55px rgba(0,0,0,.4)}
+body.mg-page .mg-step:nth-child(even){grid-template-columns:76px minmax(0,1fr) 232px}
+body.mg-page .mg-step:nth-child(even) .gd-door{order:3}
+body.mg-page .mg-step:nth-child(even) .mg-step-content{order:2}
+body.mg-page .mg-step:hover{box-shadow:0 28px 70px rgba(0,0,0,.55);border-color:rgba(201,162,75,.55)}
+.gd-door{margin:0;align-self:stretch;position:relative;border-radius:120px 120px 14px 14px;overflow:hidden;border:1px solid rgba(236,210,138,.35);min-height:290px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.35),0 16px 40px rgba(0,0,0,.35)}
+.gd-door::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,12,8,.38),transparent 42%);pointer-events:none}
+.gd-door img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0;transition:transform 1.2s ease}
+body.mg-page .mg-step:hover .gd-door img{transform:scale(1.05)}
+body.mg-page .mg-number{border-radius:50%;background:radial-gradient(circle at 32% 28%,#2a5a44,#173c2d);border:2px solid rgba(246,239,221,.85);box-shadow:0 0 0 5px rgba(201,162,75,.35),0 10px 24px rgba(0,0,0,.35);transform:rotate(-6deg);font-size:25px;color:#fdf3da}
+body.mg-page .mg-step-meta{color:var(--gd-brass-lt)!important}
+body.mg-page .mg-step-meta>span:last-child{color:rgba(246,239,221,.45)}
+body.mg-page .mg-step h3{color:var(--gd-cream)}
+body.mg-page .mg-step p{color:var(--gd-cream-dim)}
+body.mg-page .mg-step-note{background:rgba(143,227,187,.09);border-left-color:var(--gd-mint);color:#d3ecdc}
+body.mg-page .mg-step-note>span:first-child{color:var(--gd-mint)}
+html[dir="rtl"] body.mg-page .mg-step-note{border-right-color:var(--gd-mint)}
+body.mg-page .mg-step-link{background:linear-gradient(135deg,#e8cd85,#c9a24b);color:#171106!important}
+body.mg-page .mg-step-link:hover{background:linear-gradient(135deg,#f3d9a4,#d9b45f)}
+body.mg-page .mg-step-link-ghost{background:rgba(246,239,221,.06)!important;color:var(--gd-cream)!important;border:1px solid rgba(246,239,221,.3)}
+body.mg-page .mg-step-link-ghost:hover{background:rgba(246,239,221,.13)!important}
+body.mg-page .mg-step-featured{background:linear-gradient(150deg,rgba(201,162,75,.18),rgba(10,23,16,.65));border-color:rgba(201,162,75,.6)}
+body.mg-page .mg-step-featured .mg-number{background:radial-gradient(circle at 32% 28%,#f3d9a4,#c99347);color:#241703;border-color:#ffeec4}
+body.mg-page .mg-step-featured .gd-door{border-color:rgba(236,210,138,.75);box-shadow:0 0 44px rgba(242,184,121,.28),0 16px 40px rgba(0,0,0,.35)}
+/* — le croisement (sens du matching) — */
+body.mg-page .mg-meaning{background:linear-gradient(180deg,#0a140d,#081009)}
+body.mg-page .mg-meaning-graphic{border-color:var(--gd-line);background:radial-gradient(circle at 18% 50%,rgba(242,184,121,.14),transparent 55%),radial-gradient(circle at 82% 50%,rgba(143,227,187,.13),transparent 55%),#101f16}
+.gd-meaning-logo{width:54px;height:auto;display:block}
+body.mg-page .mg-meaning-center{background:radial-gradient(circle at 35% 30%,#fdf6e3,#e9d9b8);border-color:var(--gd-brass-lt)}
+body.mg-page .mg-meaning-lines>span{background:linear-gradient(90deg,rgba(238,189,140,.12),rgba(238,189,140,.8),rgba(185,208,187,.12));background-size:200% 100%;animation:gd-flow 5s linear infinite}
+@keyframes gd-flow{from{background-position:0 0}to{background-position:-200% 0}}
+/* — l'auberge (recruteurs) — */
+.gd-auberge{margin:28px 0 0;border-radius:120px 120px 16px 16px;overflow:hidden;border:1px solid rgba(236,210,138,.35);height:250px;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.gd-auberge img{width:100%;height:100%;object-fit:cover;object-position:center 38%;display:block}
+body.mg-page .mg-recruiter-steps{border-color:var(--gd-line)}
+/* — la dernière porte — */
+body.mg-page .mg-last{position:relative;overflow:hidden}
+body.mg-page .mg-last::before{content:"";position:absolute;top:-120px;left:50%;transform:translateX(-50%);width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(242,184,121,.20),transparent 65%);pointer-events:none;animation:gd-pulse 7s ease-in-out infinite alternate}
+@keyframes gd-pulse{from{opacity:.55;transform:translateX(-50%) scale(1)}to{opacity:1;transform:translateX(-50%) scale(1.12)}}
+/* — footer — */
+body.mg-page .mg-footer-brand{display:inline-flex;align-items:center;gap:10px}
+/* — responsive — */
+@media(min-width:991px){
+  body.mg-page .mg-art-symbol{top:74px;right:46px}
+}
+@media(max-width:990px){
+  body.mg-page .mg-step,body.mg-page .mg-step:nth-child(even){grid-template-columns:64px minmax(0,1fr)}
+  .gd-door{grid-column:1/-1;order:3;min-height:0;height:235px;border-radius:105px 105px 14px 14px}
+  body.mg-page .mg-step-content{order:2}
+}
+@media(max-width:650px){
+  body.mg-page .mg-step,body.mg-page .mg-step:nth-child(even){grid-template-columns:1fr}
+  body.mg-page .mg-number{width:48px;height:48px;font-size:20px}
+  body.mg-page .mg-steps::after{display:none}
+  .gd-door{height:205px;border-radius:92px 92px 12px 12px}
+  .gd-marquee-in span{font-size:14px}
+  .gd-duo{gap:8px}
+  .gd-chip{font-size:11px;padding:9px 13px}
+  .gd-auberge{height:200px;border-radius:90px 90px 14px 14px}
+}
+@media(prefers-reduced-motion:reduce){
+  .gd-dust span,.gd-marquee-in,.mg-steps::after,.mg-meaning-lines>span,.mg-last::before{animation:none!important}
+  .gd-door img,body.mg-page .mg-step{transition:none!important}
+}
+
+ </style>
 </head>
 <body class="mg-page">
 <a class="mg-skip" href="#guide-steps" data-msg="skip">Aller aux étapes</a>
 <div class="mg-ambient" aria-hidden="true"></div>
 <header class="mg-header" aria-label="HORENOVA">
   <a class="mg-logo" href="/index.html" aria-label="HORENOVA — accueil">
-    <span class="mg-logo-mark" aria-hidden="true">H<span>.</span></span>
+    <img class="hn-logo" src="/assets/logo-horenova.png" alt="" style="height:40px;width:auto;display:block;flex:none">
     <span class="mg-logo-word">HORENOVA <small>HOSPITALITY, REIMAGINED</small></span>
   </a>
   <nav class="mg-header-actions" aria-label="Navigation principale" data-msg-aria="headerNavLabel">
     <a href="/index.html" class="mg-home-link"><span aria-hidden="true">←</span> <span data-msg="home">Accueil</span></a>
-    <label for="mg-language" class="mg-lang-label" data-msg="languageLabel">Langue</label>
-    <select id="mg-language" name="language" aria-label="Language / Langue / اللغة">
-      <option value="fr">FR</option><option value="en">EN</option><option value="ar">العربية</option>
-    </select>
     <a href="/enter.html?mode=signin" class="mg-signin" data-msg="signIn">Connexion</a>
   </nav>
 </header>
 <main>
   <section class="mg-hero" id="top">
+    <div class="gd-hero-bg" aria-hidden="true"></div><div class="gd-dust" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
     <div class="mg-hero-copy">
       <div class="mg-eyebrow"><span class="mg-pulse" aria-hidden="true"></span><span data-msg="eyebrow">HORENOVA / LE GUIDE MATCHING</span></div>
       <h1 data-msg-html="heroTitle">Le bon talent.<br><em>La bonne rencontre.</em></h1>
@@ -40,14 +175,16 @@
         <a class="mg-primary" href="#guide-steps"><span data-msg="discover">Découvrir les étapes</span><span aria-hidden="true">↓</span></a>
         <a class="mg-secondary" href="/enter.html?mode=signup&amp;returnTo=%2Fjobs.html"><span data-msg="start">Créer mon compte</span><span aria-hidden="true">↗</span></a>
       </div>
+      <div class="gd-duo"><span class="gd-chip start"><i></i>Le départ — votre compte</span><span class="gd-meet" aria-hidden="true">✦</span><span class="gd-chip dest"><i></i>L'arrivée — la bonne rencontre</span></div>
       <div class="mg-hero-foot"><span data-msg="freeGuide">Guide gratuit et accessible à tous</span><span aria-hidden="true">✦</span><span data-msg="noObligation">Quiz et vidéo non obligatoires</span></div>
     </div>
     <div class="mg-hero-art" aria-hidden="true">
-      <div class="mg-art-image"></div><div class="mg-art-glow"></div>
+      <video class="gd-hero-video" autoplay muted loop playsinline preload="metadata" poster="/assets/hero-guide.webp" aria-hidden="true"><source src="/assets/hero-guide-video.mp4" type="video/mp4"><source src="/assets/hero-guide-video.webm" type="video/webm"></video><div class="mg-art-glow"></div>
       <div class="mg-art-caption"><small>HORENOVA MATCHING / 01</small><strong data-msg-html="artTitle">LA RENCONTRE<br>HUMAINE.</strong></div>
-      <div class="mg-art-symbol"><span>H</span><span class="mg-art-point"></span></div>
+      <div class="mg-art-symbol"><img class="gd-art-logo" src="/assets/logo-horenova.png" alt=""><span class="mg-art-point"></span></div>
     </div>
   </section>
+  <div class="gd-marquee" aria-hidden="true"><div class="gd-marquee-in"><span>Créer un compte <b>✦</b></span><span>Vérifier l'e-mail <b>✦</b></span><span>Découvrir les offres <b>✦</b></span><span>Postuler simplement <b>✦</b></span><span>Suivre ma candidature <b>✦</b></span><span>Enrichir mon profil <b>✦</b></span><span>Créer un compte <b>✦</b></span><span>Vérifier l'e-mail <b>✦</b></span><span>Découvrir les offres <b>✦</b></span><span>Postuler simplement <b>✦</b></span><span>Suivre ma candidature <b>✦</b></span><span>Enrichir mon profil <b>✦</b></span></div></div>
   <div class="mg-statement">
    <span class="mg-statement-number">01 — 06</span>
    <p data-msg="introManifesto">Un compte. Une opportunité. Une candidature. Chaque étape doit être claire, parce que le talent mérite un chemin simple.</p>
@@ -73,6 +210,7 @@
       <div class="mg-steps">
         <article class="mg-step" id="step-1">
           <div class="mg-number" aria-hidden="true">01</div>
+          <figure class="gd-door"><img src="/assets/door-etape-1.webp" alt="" loading="lazy"></figure>
           <div class="mg-step-content"><div class="mg-step-meta"><span data-msg="step1Kicker">LE POINT DE DÉPART</span><span>01 / 06</span></div>
             <h3 data-msg="step1Title">Créez votre espace candidat.</h3>
             <p data-msg="step1Text">Cliquez sur « Créer mon compte », choisissez « Je cherche un travail », puis indiquez votre adresse e-mail et un mot de passe. Un seul compte suffit pour accéder à vos candidatures.</p>
@@ -82,6 +220,7 @@
         </article>
         <article class="mg-step" id="step-2">
           <div class="mg-number" aria-hidden="true">02</div>
+          <figure class="gd-door"><img src="/assets/door-etape-2.webp" alt="" loading="lazy"></figure>
           <div class="mg-step-content"><div class="mg-step-meta"><span data-msg="step2Kicker">SÉCURITÉ ET ACCÈS</span><span>02 / 06</span></div>
             <h3 data-msg="step2Title">Confirmez votre e-mail, si nécessaire.</h3>
             <p data-msg="step2Text">Si une vérification est demandée, ouvrez l'e-mail reçu, récupérez le code à six chiffres et saisissez-le sur l'écran de vérification. Ensuite, poursuivez avec le même compte : inutile de créer une nouvelle adresse.</p>
@@ -90,6 +229,7 @@
         </article>
         <article class="mg-step" id="step-3">
           <div class="mg-number" aria-hidden="true">03</div>
+          <figure class="gd-door"><img src="/assets/door-etape-3.webp" alt="" loading="lazy"></figure>
           <div class="mg-step-content"><div class="mg-step-meta"><span data-msg="step3Kicker">À VOUS DE CHOISIR</span><span>03 / 06</span></div>
             <h3 data-msg="step3Title">Explorez les emplois et les shifts.</h3>
             <p data-msg="step3Text">Consultez les offres d'emploi et les missions courtes. Repérez les annonces qui correspondent à votre métier, à votre ville et à vos disponibilités. Vous pouvez aussi explorer l'espace Matching pour voir les opportunités rapprochées de vos critères, puis ouvrir une annonce pour lire ses détails.</p>
@@ -98,6 +238,7 @@
         </article>
         <article class="mg-step mg-step-featured" id="step-4">
           <div class="mg-number" aria-hidden="true">04</div>
+          <figure class="gd-door"><img src="/assets/door-etape-4.webp" alt="" loading="lazy"></figure>
           <div class="mg-step-content"><div class="mg-step-meta"><span data-msg="step4Kicker">LE MOMENT ESSENTIEL</span><span>04 / 06</span></div>
             <h3 data-msg="step4Title">Postulez en toute simplicité.</h3>
             <p data-msg="step4Text">Depuis l'offre choisie, cliquez sur « Postuler ». Indiquez vos coordonnées, ajoutez une photo privée si elle n'est pas déjà enregistrée et acceptez le partage de votre dossier avec les personnes autorisées. Envoyez votre candidature, sans quiz ni vidéo obligatoires.</p>
@@ -107,6 +248,7 @@
         </article>
         <article class="mg-step" id="step-5">
           <div class="mg-number" aria-hidden="true">05</div>
+          <figure class="gd-door"><img src="/assets/door-etape-5.webp" alt="" loading="lazy"></figure>
           <div class="mg-step-content"><div class="mg-step-meta"><span data-msg="step5Kicker">RESTEZ INFORMÉ</span><span>05 / 06</span></div>
             <h3 data-msg="step5Title">Suivez votre candidature.</h3>
             <p data-msg="step5Text">Retrouvez vos candidatures depuis votre espace. L'équipe HORENOVA et les recruteurs autorisés peuvent examiner les dossiers et faire évoluer leur statut. Chaque candidature dépend des besoins de l'établissement et de l'étude du dossier.</p>
@@ -116,6 +258,7 @@
         </article>
         <article class="mg-step" id="step-6">
           <div class="mg-number" aria-hidden="true">06</div>
+          <figure class="gd-door"><img src="/assets/door-etape-6.webp" alt="" loading="lazy"></figure>
           <div class="mg-step-content"><div class="mg-step-meta"><span data-msg="step6Kicker">POUR ALLER PLUS LOIN</span><span>06 / 06</span></div>
             <h3 data-msg="step6Title">Enrichissez votre profil à votre rythme.</h3>
             <p data-msg="step6Text">Ajoutez plus tard vos expériences, langues et compétences pour mieux vous présenter. Une vidéo de présentation ou un quiz métier peuvent compléter votre profil, mais ne sont pas indispensables pour envoyer une candidature.</p>
@@ -128,12 +271,12 @@
   <section class="mg-meaning" aria-labelledby="mg-meaning-title">
     <div class="mg-meaning-header"><span data-msg="meaningKicker">DERRIÈRE LE MOT « MATCHING »</span><h2 id="mg-meaning-title" data-msg-html="meaningTitle">Une technologie qui rapproche.<br><em>Des humains qui décident.</em></h2></div>
     <div class="mg-meaning-grid">
-      <div class="mg-meaning-graphic" aria-hidden="true"><span class="mg-meaning-person" data-msg="talentLabel">TALENT</span><span class="mg-meaning-lines"><span></span><span></span><span></span></span><span class="mg-meaning-center">H<span>.</span></span><span class="mg-meaning-lines"><span></span><span></span><span></span></span><span class="mg-meaning-person" data-msg="missionLabel">MISSION</span></div>
+      <div class="mg-meaning-graphic" aria-hidden="true"><span class="mg-meaning-person" data-msg="talentLabel">TALENT</span><span class="mg-meaning-lines"><span></span><span></span><span></span></span><span class="mg-meaning-center"><img class="gd-meaning-logo" src="/assets/logo-horenova.png" alt=""></span><span class="mg-meaning-lines"><span></span><span></span><span></span></span><span class="mg-meaning-person" data-msg="missionLabel">MISSION</span></div>
       <div class="mg-meaning-copy"><p data-msg="meaningText">Le matching HORENOVA aide à rapprocher des métiers, des villes, des disponibilités et des opportunités. Il facilite la découverte et l'étude de profils, sans remplacer le choix du candidat ni la décision du recruteur.</p><p class="mg-meaning-quote" data-msg="meaningQuote">Une belle rencontre commence souvent par une porte facile à ouvrir.</p></div>
     </div>
   </section>
   <section class="mg-recruiter" aria-labelledby="mg-recruiter-title">
-    <div class="mg-recruiter-copy"><span class="mg-section-kicker" data-msg="recruiterKicker">ET SI VOUS RECRUTEZ ?</span><h2 id="mg-recruiter-title" data-msg-html="recruiterTitle">Le bon regard.<br><em>Sur le bon talent.</em></h2><p data-msg="recruiterText">Créez un compte recruteur, présentez votre établissement, puis publiez une demande ou une offre. HORENOVA vous accompagne dans le suivi des candidatures et la mise en relation, selon les validations et autorisations applicables.</p><a class="mg-secondary" href="/enter.html?mode=signup"><span data-msg="recruiterLink">Créer un espace recruteur</span><span aria-hidden="true">↗</span></a></div>
+    <div class="mg-recruiter-copy"><span class="mg-section-kicker" data-msg="recruiterKicker">ET SI VOUS RECRUTEZ ?</span><h2 id="mg-recruiter-title" data-msg-html="recruiterTitle">Le bon regard.<br><em>Sur le bon talent.</em></h2><p data-msg="recruiterText">Créez un compte recruteur, présentez votre établissement, puis publiez une demande ou une offre. HORENOVA vous accompagne dans le suivi des candidatures et la mise en relation, selon les validations et autorisations applicables.</p><a class="mg-secondary" href="/enter.html?mode=signup"><span data-msg="recruiterLink">Créer un espace recruteur</span><span aria-hidden="true">↗</span></a><figure class="gd-auberge"><img src="/assets/hero-matching-jobs.webp" alt="La maison qui recrute" loading="lazy"></figure></div>
     <div class="mg-recruiter-steps"><div><b>01</b><span data-msg="rstep1">Choisir « Je recrute »</span></div><div><b>02</b><span data-msg="rstep2">Présenter son établissement</span></div><div><b>03</b><span data-msg="rstep3">Publier une offre et suivre les candidatures</span></div></div>
   </section>
   <section class="mg-last" aria-label="Commencer">
@@ -142,6 +285,9 @@
     <div class="mg-last-actions"><a class="mg-primary" href="/enter.html?mode=signup&amp;returnTo=%2Fjobs.html"><span data-msg="endSignUp">Créer mon compte</span><span aria-hidden="true">↗</span></a><a class="mg-secondary" href="/jobs.html"><span data-msg="endJobs">Découvrir les offres</span><span aria-hidden="true">↗</span></a></div>
   </section>
 </main>
-<footer class="mg-footer"><a href="/index.html" class="mg-footer-brand">HORENOVA<span>.</span></a><p data-msg="footerText">La technologie rapproche. L'humain fait la différence.</p><div><a href="/index.html" data-msg="home">Accueil</a><a href="/jobs.html" data-msg="jobs">Offres</a><a href="/support.html" data-msg="support">Assistance</a></div></footer>
+<footer class="mg-footer"><a href="/index.html" class="mg-footer-brand"><img class="hn-logo" src="/assets/logo-horenova.png" alt="" style="height:30px;width:auto">HORENOVA<span>.</span></a><p data-msg="footerText">La technologie rapproche. L'humain fait la différence.</p><div><a href="/index.html" data-msg="home">Accueil</a><a href="/jobs.html" data-msg="jobs">Offres</a><a href="/support.html" data-msg="support">Assistance</a></div></footer>
+<script>if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){var v=document.querySelector('.gd-hero-video');if(v){v.removeAttribute('autoplay');v.pause();}}</script>
+<script src="/assets/i18n-dict.js"></script>
+<script src="/assets/i18n.js"></script>
 </body>
 </html>
