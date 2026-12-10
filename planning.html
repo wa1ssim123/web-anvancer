@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#091117">
+<link rel="icon" href="data:,">
+<title>Planning du personnel — Offert par HORENOVA TECH</title>
+<meta name="description" content="Outil gratuit offert aux clients Horenova : composez le planning hebdomadaire de votre équipe, avec photo, rôle et horaires de chaque employé. Tout s'enregistre sur votre ordinateur.">
+<style>
+:root{
+  --ink:#091117; --ink2:#0d181e; --panel:#101f24; --panel2:#13262b;
+  --pine2:#183b37; --line:rgba(245,230,199,.14); --line2:rgba(168,243,187,.18);
+  --cream:#f5e6c7; --paper:#f5f2ed; --muted:#a9bdb4; --muted2:#7e948a;
+  --mint:#a8f3bb; --sage:#9fc4aa; --gold:#e2ac5e; --gold2:#f3d6b9; --ember:#ff8750; --red:#ff7a6b;
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--ink);color:var(--paper);font-family:var(--sans);-webkit-font-smoothing:antialiased;min-height:100vh}
+button{font-family:inherit;cursor:pointer}
+input,select,textarea{font-family:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400}
+.wrap{width:min(1380px,96vw);margin:0 auto}
+
+/* Header */
+.topbar{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#0c1a20,var(--ink2));padding:1.1rem 0 1rem}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.65rem;letter-spacing:.14em}
+.brand .mark{width:36px;height:36px;border:1px solid var(--line);border-radius:10px;display:grid;place-items:center;font-family:var(--serif);color:var(--cream);background:rgba(20,45,49,.6);font-size:1.05rem}
+.brand strong{color:var(--cream)} .brand .dot{color:var(--gold)}
+.free-badge{background:linear-gradient(120deg,var(--gold),var(--gold2));color:#241703;font-weight:800;font-size:.72rem;letter-spacing:.12em;padding:.4rem .8rem;border-radius:999px}
+.biz-name{background:transparent;border:none;border-bottom:1px dashed rgba(245,230,199,.35);color:var(--cream);font-family:var(--serif);font-size:1.25rem;padding:.2rem .1rem;min-width:230px;outline:none}
+.biz-name:focus{border-color:var(--gold)}
+.top-sub{color:var(--muted);font-size:.85rem;margin-top:.35rem}
+
+/* Toolbar */
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1.1rem 0 .9rem}
+.week-nav{display:flex;align-items:center;gap:.55rem}
+.week-nav button,.tool-btn{background:var(--panel);border:1px solid var(--line);color:var(--cream);border-radius:12px;padding:.6rem 1rem;font-size:.88rem;font-weight:600;transition:.25s}
+.week-nav button:hover,.tool-btn:hover{border-color:var(--mint);color:var(--mint)}
+.week-label{font-family:var(--serif);font-size:1.15rem;color:var(--cream);padding:0 .4rem;white-space:nowrap}
+.tools{display:flex;gap:.55rem;flex-wrap:wrap}
+.tool-btn.gold{background:linear-gradient(120deg,var(--gold),var(--gold2));color:#241703;border-color:transparent}
+.tool-btn.gold:hover{color:#241703;filter:brightness(1.06)}
+.tool-btn.danger:hover{border-color:var(--red);color:var(--red)}
+
+/* Summary */
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.9rem;margin-bottom:1.1rem}
+.sum-card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:.95rem 1.1rem}
+.sum-card small{font-size:.66rem;letter-spacing:.24em;color:var(--sage);text-transform:uppercase}
+.sum-card b{display:block;font-family:var(--serif);font-weight:400;font-size:1.55rem;color:var(--cream);margin-top:.3rem}
+.sum-card span{font-size:.78rem;color:var(--muted)}
+
+/* Grid */
+.grid-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:20px;background:var(--panel)}
+table.plan{border-collapse:separate;border-spacing:0;min-width:1060px;width:100%}
+table.plan th,table.plan td{border-bottom:1px solid rgba(245,230,199,.07);border-right:1px solid rgba(245,230,199,.05);padding:.55rem;vertical-align:top}
+table.plan th:last-child,table.plan td:last-child{border-right:none}
+table.plan thead th{background:var(--ink2);text-align:left;padding:.7rem .55rem;position:sticky;top:0;z-index:2}
+table.plan thead th .dow{font-size:.7rem;letter-spacing:.22em;color:var(--sage);text-transform:uppercase}
+table.plan thead th .dnum{font-family:var(--serif);font-size:1.25rem;color:var(--cream);display:block;margin-top:.15rem}
+table.plan thead th.today .dow,table.plan thead th.today .dnum{color:var(--gold2)}
+table.plan thead th.today{box-shadow:inset 0 -3px 0 var(--gold)}
+table.plan td.today{background:rgba(226,172,94,.045)}
+.emp-cell{min-width:196px;width:196px}
+.emp{display:flex;gap:.7rem;align-items:center}
+.emp .avatar{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--line);background:var(--pine2)}
+.emp .ini{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.92rem;color:#10131a;flex:none}
+.emp .nm{font-weight:700;font-size:.93rem;color:var(--paper);line-height:1.25}
+.emp .rl{font-size:.74rem;color:var(--muted);display:flex;align-items:center;gap:.35rem;margin-top:.1rem}
+.emp .rl i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.emp .hrs{font-size:.74rem;color:var(--gold2);margin-top:.15rem}
+.emp .edit{background:none;border:none;color:var(--muted2);font-size:.78rem;padding:.15rem 0;text-align:left}
+.emp .edit:hover{color:var(--mint)}
+.shift{display:block;width:100%;text-align:left;border:none;border-radius:10px;padding:.42rem .55rem;margin-bottom:.4rem;color:#10131a;transition:.2s;position:relative}
+.shift:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.shift b{font-size:.83rem;letter-spacing:.01em}
+.shift small{display:block;font-size:.7rem;opacity:.75;font-weight:600}
+.shift .note-i{font-style:normal}
+.add-shift{width:100%;border:1px dashed rgba(245,230,199,.25);background:transparent;color:var(--muted2);border-radius:10px;padding:.34rem;font-size:.78rem;transition:.25s}
+.add-shift:hover{color:var(--mint);border-color:var(--mint)}
+.day-total{font-size:.76rem;color:var(--muted);text-align:center;padding-top:.3rem}
+tfoot td{background:var(--ink2);font-size:.8rem;color:var(--muted)}
+tfoot td b{color:var(--cream)}
+.empty-state{padding:3rem 1.5rem;text-align:center;color:var(--muted)}
+.empty-state h3{font-size:1.5rem;color:var(--cream);margin-bottom:.6rem}
+.help{margin:1.2rem 0 2.6rem;color:var(--muted2);font-size:.85rem;line-height:1.7;max-width:88ch}
+.help b{color:var(--sage)}
+
+/* Modals */
+.modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:1rem}
+.modal.open{display:flex}
+.modal .veil{position:absolute;inset:0;background:rgba(4,8,10,.75);backdrop-filter:blur(3px)}
+.modal .box{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:22px;width:min(480px,94vw);max-height:92vh;overflow:auto;padding:1.6rem;animation:pop .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}}
+.modal h3{font-size:1.45rem;margin-bottom:.3rem}
+.modal .sub{color:var(--muted);font-size:.88rem;margin-bottom:1.2rem}
+.field{margin-bottom:.95rem}
+.field label{display:block;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);margin-bottom:.4rem}
+.field input,.field select,.field textarea{width:100%;background:var(--ink2);border:1px solid var(--line);border-radius:12px;color:var(--paper);padding:.72rem .9rem;font-size:.95rem;outline:none}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--mint)}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.photo-row{display:flex;gap:1rem;align-items:center;margin-bottom:1.1rem}
+.photo-prev{width:74px;height:74px;border-radius:50%;object-fit:cover;border:2px solid var(--line);background:var(--pine2)}
+.photo-ini{width:74px;height:74px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:1.4rem;color:#10131a}
+.photo-btns{display:grid;gap:.45rem}
+.photo-btns label,.photo-btns button{background:var(--ink2);border:1px solid var(--line);color:var(--cream);border-radius:10px;padding:.5rem .9rem;font-size:.83rem;font-weight:600;cursor:pointer;text-align:center}
+.photo-btns label:hover,.photo-btns button:hover{border-color:var(--mint);color:var(--mint)}
+.modal .actions{display:flex;gap:.6rem;margin-top:1.3rem;flex-wrap:wrap}
+.btn{border-radius:999px;padding:.8rem 1.35rem;font-size:.92rem;font-weight:700;border:1px solid transparent;transition:.3s}
+.btn.main{background:var(--cream);color:var(--ink)} .btn.main:hover{background:var(--mint)}
+.btn.ghost{background:transparent;border-color:var(--line);color:var(--cream)}
+.btn.danger{background:transparent;border-color:rgba(255,122,107,.5);color:var(--red)}
+.btn.danger:hover{background:rgba(255,122,107,.12)}
+.toast{position:fixed;bottom:1.4rem;left:50%;transform:translate(-50%,80px);background:var(--cream);color:var(--ink);font-weight:700;padding:.8rem 1.4rem;border-radius:999px;z-index:120;transition:.45s;box-shadow:0 18px 40px rgba(0,0,0,.45);max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+.print-head{display:none}
+
+/* Print */
+@media print{
+  @page{size:landscape;margin:10mm}
+  body{background:#fff;color:#111}
+  .topbar,.toolbar,.summary,.help,.toast,.modal{display:none !important}
+  .print-head{display:block;margin-bottom:10px}
+  .print-head h1{font-size:20pt;color:#111}
+  .print-head p{color:#444;font-size:10.5pt}
+  .grid-scroll{overflow:visible;border:1px solid #bbb;border-radius:0;background:#fff}
+  table.plan{min-width:0}
+  table.plan td{background:#fff}
+  table.plan td.today{background:#fff}
+  table.plan thead th .dow,table.plan thead th .dnum{color:#111 !important}
+  table.plan th,table.plan td{border-bottom:1px solid #ccc;border-right:1px solid #ddd;padding:4px}
+  table.plan thead th{background:#f2efe9 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  table.plan thead th .dnum,table.plan thead th .dow{color:#111}
+  .emp .nm{color:#111}.emp .rl,.emp .hrs{color:#555}
+  .emp .edit,.add-shift{display:none}
+  .shift{border:1px solid #999;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  tfoot td{background:#f2efe9 !important;color:#333;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  tfoot td b{color:#111}
+  td.today{background:transparent}
+}
+</style>
+</head>
+<body>
+
+<div class="print-head">
+  <h1 id="printTitle">Planning de la semaine</h1>
+  <p id="printSub"></p>
+</div>
+
+<header class="topbar">
+  <div class="wrap">
+    <div>
+      <div class="brand"><span class="mark">H</span><span>HORENOVA <strong>PLANNING<span class="dot">.</span></strong></span> <span class="free-badge">OFFERT PAR HORENOVA TECH</span></div>
+      <p class="top-sub">Le planning hebdomadaire de votre équipe — offert aux clients Horenova. Tout s'enregistre automatiquement sur cet ordinateur.</p>
+    </div>
+    <div>
+      <label style="font-size:.7rem;letter-spacing:.2em;color:var(--sage);text-transform:uppercase;display:block;margin-bottom:.3rem">Votre établissement</label>
+      <input class="biz-name" id="bizName" placeholder="Nom de votre établissement" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="toolbar">
+    <div class="week-nav">
+      <button type="button" id="prevWeek" aria-label="Semaine précédente">←</button>
+      <button type="button" id="thisWeek">Cette semaine</button>
+      <button type="button" id="nextWeek" aria-label="Semaine suivante">→</button>
+      <span class="week-label" id="weekLabel"></span>
+    </div>
+    <div class="tools">
+      <button class="tool-btn gold" type="button" id="addEmp">+ Ajouter un employé</button>
+      <button class="tool-btn" type="button" id="printBtn">🖨 Imprimer</button>
+      <button class="tool-btn" type="button" id="exportBtn">Exporter</button>
+      <button class="tool-btn" type="button" id="importBtn">Importer</button>
+      <input type="file" id="importFile" accept="application/json" hidden>
+      <button class="tool-btn danger" type="button" id="resetBtn">Réinitialiser</button>
+    </div>
+  </div>
+
+  <div class="summary">
+    <div class="sum-card"><small>Heures planifiées</small><b id="sumHours">0 h</b><span>Cette semaine, toute l'équipe</span></div>
+    <div class="sum-card"><small>Services</small><b id="sumShifts">0</b><span>Services composés</span></div>
+    <div class="sum-card"><small>Équipe</small><b id="sumTeam">0</b><span>Personnes au planning</span></div>
+    <div class="sum-card"><small>Masse salariale estimée</small><b id="sumCost">—</b><span>Renseignez les taux horaires pour l'estimation</span></div>
+  </div>
+
+  <div class="grid-scroll">
+    <table class="plan" id="planTable" aria-label="Planning hebdomadaire"></table>
+    <div class="empty-state" id="emptyState" hidden>
+      <h3>Votre équipe commence ici</h3>
+      <p>Ajoutez votre premier employé — avec sa photo et son rôle — puis touchez le « + » d'un jour pour composer son premier service.</p>
+      <button class="btn main" type="button" id="addEmp2" style="margin-top:1.1rem">+ Ajouter un employé</button>
+    </div>
+  </div>
+
+  <p class="help">
+    <b>Comment ça marche.</b> Touchez le nom d'un employé pour modifier sa fiche (photo, rôle, téléphone, taux horaire). Touchez un service pour le modifier ou le supprimer ; le « + » sous chaque jour ajoute un service (heure d'arrivée → heure de départ, pause déduite automatiquement des totaux).
+    <b>Vos données restent chez vous :</b> tout est enregistré dans ce navigateur, sur ce PC — aucun compte, aucun envoi. Pensez à <b>Exporter</b> de temps en temps pour garder une copie de sauvegarde, et à <b>Imprimer</b> le planning de la semaine pour l'afficher à l'équipe.
+  </p>
+</main>
+
+<!-- Employee modal -->
+<div class="modal" id="empModal" aria-hidden="true">
+  <div class="veil" data-close></div>
+  <div class="box">
+    <h3 id="empModalTitle">Nouvel employé</h3>
+    <p class="sub">La fiche de votre collaborateur — la photo aide toute l'équipe à reconnaître qui travaille.</p>
+    <div class="photo-row">
+      <img class="photo-prev" id="empPhotoPrev" alt="" hidden>
+      <div class="photo-ini" id="empPhotoIni" style="background:#9fc4aa">?</div>
+      <div class="photo-btns">
+        <label for="empPhotoFile">📷 Ajouter une photo</label>
+        <input type="file" id="empPhotoFile" accept="image/*" hidden>
+        <button type="button" id="empPhotoRemove">Retirer la photo</button>
+      </div>
+    </div>
+    <div class="field"><label for="empName">Nom complet</label><input id="empName" placeholder="Ex. Yasmine El Fassi" autocomplete="off"></div>
+    <div class="field-row">
+      <div class="field"><label for="empRole">Rôle</label>
+        <select id="empRole">
+          <option>Manager</option><option>Serveur</option><option>Cuisine</option><option>Bar</option>
+          <option>Réception</option><option>Ménage</option><option>Livraison</option><option>Autre</option>
+        </select></div>
+      <div class="field"><label for="empRate">Taux horaire (DH, optionnel)</label><input id="empRate" type="number" min="0" step="0.5" placeholder="Ex. 25"></div>
+    </div>
+    <div class="field"><label for="empPhone">Téléphone (optionnel)</label><input id="empPhone" placeholder="Ex. 06 12 34 56 78" autocomplete="off"></div>
+    <div class="actions">
+      <button class="btn main" type="button" id="empSave">Enregistrer</button>
+      <button class="btn ghost" type="button" data-close>Annuler</button>
+      <button class="btn danger" type="button" id="empDelete" hidden>Supprimer l'employé</button>
+    </div>
+  </div>
+</div>
+
+<!-- Shift modal -->
+<div class="modal" id="shiftModal" aria-hidden="true">
+  <div class="veil" data-close></div>
+  <div class="box">
+    <h3 id="shiftModalTitle">Nouveau service</h3>
+    <p class="sub" id="shiftModalSub"></p>
+    <div class="field-row">
+      <div class="field"><label for="shStart">Arrivée</label><input id="shStart" type="time" value="09:00"></div>
+      <div class="field"><label for="shEnd">Départ</label><input id="shEnd" type="time" value="17:00"></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label for="shBreak">Pause (minutes)</label><input id="shBreak" type="number" min="0" step="5" value="0"></div>
+      <div class="field"><label for="shDur">Durée comptée</label><input id="shDur" disabled value="8 h 00"></div>
+    </div>
+    <div class="field"><label for="shNote">Note (optionnel)</label><input id="shNote" placeholder="Ex. Terrasse, service du soir, inventaire…" autocomplete="off"></div>
+    <div class="actions">
+      <button class="btn main" type="button" id="shiftSave">Enregistrer le service</button>
+      <button class="btn ghost" type="button" data-close>Annuler</button>
+      <button class="btn danger" type="button" id="shiftDelete" hidden>Supprimer</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+  "use strict";
+  var KEY="horenova_planning_v1";
+  var ROLE_COLORS={"Manager":"#e2ac5e","Serveur":"#a8f3bb","Cuisine":"#ff8750","Bar":"#7fd1c0","Réception":"#f3d6b9","Ménage":"#b8c4ce","Livraison":"#e8e07a","Autre":"#9fc4aa"};
+  var DOW=["Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi","Dimanche"];
+
+  function uid(){ return "id"+Date.now().toString(36)+Math.random().toString(36).slice(2,7); }
+  function seed(){
+    var mon=mondayOf(new Date());
+    function d(offset){ return iso(addDays(mon,offset)); }
+    var emps=[
+      {id:uid(),name:"Yasmine El Fassi",role:"Serveur",phone:"",rate:25,photo:""},
+      {id:uid(),name:"Omar Benali",role:"Serveur",phone:"",rate:25,photo:""},
+      {id:uid(),name:"Sara Khadiri",role:"Cuisine",phone:"",rate:30,photo:""},
+      {id:uid(),name:"Mehdi Rami",role:"Bar",phone:"",rate:26,photo:""},
+      {id:uid(),name:"Lina Mansouri",role:"Manager",phone:"",rate:40,photo:""}
+    ];
+    var shifts=[];
+    function sh(e,date,s,e2,br,note){ shifts.push({id:uid(),empId:e,date:date,start:s,end:e2,breakMin:br||0,note:note||""}); }
+    // Yasmine: lun-mar 9-17, jeu-ven 12-20, sam 10-18
+    sh(emps[0].id,d(0),"09:00","17:00",60); sh(emps[0].id,d(1),"09:00","17:00",60);
+    sh(emps[0].id,d(3),"12:00","20:00",30); sh(emps[0].id,d(4),"12:00","20:00",30); sh(emps[0].id,d(5),"10:00","18:00",60);
+    // Omar: soir lun-mer + ven-sam 17-01
+    sh(emps[1].id,d(0),"17:00","01:00",30); sh(emps[1].id,d(1),"17:00","01:00",30); sh(emps[1].id,d(2),"17:00","01:00",30);
+    sh(emps[1].id,d(4),"17:00","01:00",30); sh(emps[1].id,d(5),"17:00","01:00",30);
+    // Sara: cuisine lun-ven 8-16 sauf ven
+    sh(emps[2].id,d(0),"08:00","16:00",45); sh(emps[2].id,d(1),"08:00","16:00",45); sh(emps[2].id,d(2),"08:00","16:00",45); sh(emps[2].id,d(3),"08:00","16:00",45); sh(emps[2].id,d(5),"08:00","16:00",45);
+    // Mehdi: bar mer-dim 16-00
+    sh(emps[3].id,d(2),"16:00","00:00",30); sh(emps[3].id,d(3),"16:00","00:00",30); sh(emps[3].id,d(4),"16:00","00:00",30); sh(emps[3].id,d(5),"16:00","00:00",30); sh(emps[3].id,d(6),"16:00","00:00",30);
+    // Lina: manager lun-ven 10-18
+    for(var i=0;i<5;i++) sh(emps[4].id,d(i),"10:00","18:00",60);
+    return {biz:"", employees:emps, shifts:shifts, seeded:true};
+  }
+  function load(){
+    try{ var raw=localStorage.getItem(KEY); if(raw){ var d=JSON.parse(raw); if(d&&Array.isArray(d.employees)&&Array.isArray(d.shifts)) return d; } }catch(e){}
+    var s=seed(); save(s); return s;
+  }
+  function save(s){ try{ localStorage.setItem(KEY, JSON.stringify(s||DB)); }catch(e){ showToast("Stockage plein : retirez une photo ou exportez vos données."); } }
+
+  function mondayOf(dt){ var x=new Date(dt.getFullYear(),dt.getMonth(),dt.getDate()); var day=(x.getDay()+6)%7; x.setDate(x.getDate()-day); return x; }
+  function addDays(dt,n){ var x=new Date(dt); x.setDate(x.getDate()+n); return x; }
+  function iso(dt){ return dt.getFullYear()+"-"+String(dt.getMonth()+1).padStart(2,"0")+"-"+String(dt.getDate()).padStart(2,"0"); }
+  function parseIso(s){ var p=s.split("-"); return new Date(+p[0],+p[1]-1,+p[2]); }
+  function fmtDate(dt){ return dt.toLocaleDateString("fr-FR",{day:"numeric",month:"short"}); }
+  function mins(t){ var p=t.split(":"); return (+p[0])*60+(+p[1]); }
+  function shiftMinutes(sh){ var d=mins(sh.end)-mins(sh.start); if(d<=0) d+=1440; return Math.max(0, d-(sh.breakMin||0)); }
+  function fmtH(min){ var h=Math.floor(min/60), m=min%60; return m? (h+" h "+String(m).padStart(2,"0")) : (h+" h"); }
+  function initials(name){ return name.trim().split(/\s+/).slice(0,2).map(function(w){return w[0]||""}).join("").toUpperCase()||"?"; }
+  function esc(s){ return String(s||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]}); }
+
+  var DB=load();
+  var weekOffset=0;
+  var toast=document.getElementById("toast"), toastT=null;
+  function showToast(m){ toast.textContent=m; toast.classList.add("show"); clearTimeout(toastT); toastT=setTimeout(function(){toast.classList.remove("show")},2800); }
+
+  var bizInput=document.getElementById("bizName");
+  bizInput.value=DB.biz||"";
+  bizInput.addEventListener("input",function(){ DB.biz=bizInput.value; save(); });
+
+  function weekDates(){ var mon=addDays(mondayOf(new Date()), weekOffset*7); var out=[]; for(var i=0;i<7;i++) out.push(addDays(mon,i)); return out; }
+  function empById(id){ for(var i=0;i<DB.employees.length;i++) if(DB.employees[i].id===id) return DB.employees[i]; return null; }
+  function empWeekMinutes(empId, dates){ var set={}; dates.forEach(function(d){ set[iso(d)]=1; }); var t=0; DB.shifts.forEach(function(s){ if(s.empId===empId&&set[s.date]) t+=shiftMinutes(s); }); return t; }
+
+  function render(){
+    var dates=weekDates(), todayIso=iso(new Date());
+    var mon=dates[0], sun=dates[6];
+    document.getElementById("weekLabel").textContent="Semaine du "+fmtDate(mon)+" au "+fmtDate(sun)+" "+sun.getFullYear();
+    document.getElementById("printTitle").textContent="Planning — "+(DB.biz||"Mon établissement");
+    document.getElementById("printSub").textContent="Semaine du "+mon.toLocaleDateString("fr-FR",{day:"numeric",month:"long"})+" au "+sun.toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"})+" · Offert par Horenova Tech";
+
+    var table=document.getElementById("planTable");
+    var empty=document.getElementById("emptyState");
+    if(!DB.employees.length){
+      table.innerHTML=""; empty.hidden=false;
+      document.getElementById("sumHours").textContent="0 h";
+      document.getElementById("sumShifts").textContent="0";
+      document.getElementById("sumTeam").textContent="0";
+      document.getElementById("sumCost").textContent="—";
+    }
+    else{
+      empty.hidden=true;
+      var html="<thead><tr><th class='emp-cell'>Équipe</th>";
+      dates.forEach(function(d,i){ html+="<th class='"+(iso(d)===todayIso?"today":"")+"'><span class='dow'>"+DOW[i]+"</span><span class='dnum'>"+d.getDate()+"</span></th>"; });
+      html+="</tr></thead><tbody>";
+      var dayTotals=[0,0,0,0,0,0,0], grandMin=0, grandCost=0, nShifts=0, anyRate=false;
+      DB.employees.forEach(function(emp){
+        var color=ROLE_COLORS[emp.role]||"#9fc4aa";
+        var wMin=empWeekMinutes(emp.id, dates);
+        grandMin+=wMin; if(emp.rate){ anyRate=true; grandCost+=wMin/60*emp.rate; }
+        html+="<tr><td class='emp-cell'><div class='emp'>"+
+          (emp.photo? "<img class='avatar' src='"+emp.photo+"' alt=''>":"<span class='ini' style='background:"+color+"'>"+esc(initials(emp.name))+"</span>")+
+          "<div><div class='nm'>"+esc(emp.name)+"</div><div class='rl'><i style='background:"+color+"'></i>"+esc(emp.role)+(emp.phone?" · "+esc(emp.phone):"")+"</div>"+
+          "<div class='hrs'>"+fmtH(wMin)+" cette semaine</div>"+
+          "<button class='edit' type='button' data-edit-emp='"+emp.id+"'>Modifier la fiche ✎</button></div></div></td>";
+        dates.forEach(function(d,di){
+          var ds=iso(d);
+          var dayShifts=DB.shifts.filter(function(s){return s.empId===emp.id&&s.date===ds}).sort(function(a,b){return a.start<b.start?-1:1});
+          html+="<td class='"+(ds===todayIso?"today":"")+"'>";
+          dayShifts.forEach(function(s){
+            var m=shiftMinutes(s); dayTotals[di]+=m; nShifts++;
+            html+="<button class='shift' type='button' data-shift='"+s.id+"' style='background:"+color+"'><b>"+s.start.replace(":","h")+" – "+s.end.replace(":","h")+"</b><small>"+fmtH(m)+(s.note?" · <i class='note-i'>"+esc(s.note)+"</i>":"")+"</small></button>";
+          });
+          html+="<button class='add-shift' type='button' data-add-shift='"+emp.id+"|"+ds+"'>+ service</button></td>";
+        });
+        html+="</tr>";
+      });
+      html+="</tbody><tfoot><tr><td><b>Total par jour</b></td>";
+      dayTotals.forEach(function(t){ html+="<td style='text-align:center'><b>"+fmtH(t)+"</b></td>"; });
+      html+="</tr></tfoot>";
+      table.innerHTML=html;
+      document.getElementById("sumHours").textContent=fmtH(grandMin);
+      document.getElementById("sumShifts").textContent=nShifts;
+      document.getElementById("sumTeam").textContent=DB.employees.length;
+      document.getElementById("sumCost").textContent=anyRate? Math.round(grandCost).toLocaleString("fr-FR")+" DH" : "—";
+    }
+    table.querySelectorAll("[data-edit-emp]").forEach(function(b){ b.addEventListener("click",function(){ openEmp(b.dataset.editEmp); }); });
+    table.querySelectorAll("[data-add-shift]").forEach(function(b){ b.addEventListener("click",function(){ var p=b.dataset.addShift.split("|"); openShift(null, p[0], p[1]); }); });
+    table.querySelectorAll("[data-shift]").forEach(function(b){ b.addEventListener("click",function(){ openShift(b.dataset.shift); }); });
+  }
+
+  /* Week nav */
+  document.getElementById("prevWeek").addEventListener("click",function(){ weekOffset--; render(); });
+  document.getElementById("nextWeek").addEventListener("click",function(){ weekOffset++; render(); });
+  document.getElementById("thisWeek").addEventListener("click",function(){ weekOffset=0; render(); });
+
+  /* Modals */
+  function openModal(id){ var m=document.getElementById(id); m.classList.add("open"); m.setAttribute("aria-hidden","false"); }
+  function closeModal(el){ var m=el.closest(".modal"); m.classList.remove("open"); m.setAttribute("aria-hidden","true"); }
+  document.querySelectorAll("[data-close]").forEach(function(el){ el.addEventListener("click",function(){ closeModal(el); }); });
+
+  /* Employee modal */
+  var editingEmp=null, pendingPhoto="";
+  var empName=document.getElementById("empName"), empRole=document.getElementById("empRole"),
+      empRate=document.getElementById("empRate"), empPhone=document.getElementById("empPhone"),
+      photoPrev=document.getElementById("empPhotoPrev"), photoIni=document.getElementById("empPhotoIni");
+  function refreshPhotoPrev(){
+    if(pendingPhoto){ photoPrev.src=pendingPhoto; photoPrev.hidden=false; photoIni.style.display="none"; }
+    else{ photoPrev.hidden=true; photoIni.style.display="grid"; photoIni.textContent=initials(empName.value||"?"); photoIni.style.background=ROLE_COLORS[empRole.value]||"#9fc4aa"; }
+  }
+  function openEmp(id){
+    editingEmp=id? empById(id) : null;
+    document.getElementById("empModalTitle").textContent=editingEmp? "Modifier la fiche" : "Nouvel employé";
+    document.getElementById("empDelete").hidden=!editingEmp;
+    empName.value=editingEmp? editingEmp.name : "";
+    empRole.value=editingEmp? editingEmp.role : "Serveur";
+    empRate.value=editingEmp&&editingEmp.rate? editingEmp.rate : "";
+    empPhone.value=editingEmp? (editingEmp.phone||"") : "";
+    pendingPhoto=editingEmp? (editingEmp.photo||"") : "";
+    refreshPhotoPrev();
+    openModal("empModal");
+    setTimeout(function(){ empName.focus(); },60);
+  }
+  empName.addEventListener("input",refreshPhotoPrev);
+  empRole.addEventListener("change",refreshPhotoPrev);
+  document.getElementById("empPhotoFile").addEventListener("change",function(ev){
+    var f=ev.target.files[0]; if(!f) return;
+    var rd=new FileReader();
+    rd.onload=function(){
+      var img=new Image();
+      img.onload=function(){
+        var max=256, r=Math.min(1, max/Math.max(img.width,img.height));
+        var cv=document.createElement("canvas"); cv.width=Math.round(img.width*r); cv.height=Math.round(img.height*r);
+        cv.getContext("2d").drawImage(img,0,0,cv.width,cv.height);
+        pendingPhoto=cv.toDataURL("image/jpeg",.82); refreshPhotoPrev();
+      };
+      img.src=rd.result;
+    };
+    rd.readAsDataURL(f);
+    ev.target.value="";
+  });
+  document.getElementById("empPhotoRemove").addEventListener("click",function(){ pendingPhoto=""; refreshPhotoPrev(); });
+  document.getElementById("empSave").addEventListener("click",function(){
+    var name=empName.value.trim();
+    if(!name){ showToast("Donnez un nom à l'employé"); empName.focus(); return; }
+    var data={name:name, role:empRole.value, rate:parseFloat(empRate.value)||0, phone:empPhone.value.trim(), photo:pendingPhoto};
+    if(editingEmp){ Object.assign(editingEmp, data); showToast("Fiche de "+name+" mise à jour"); }
+    else{ data.id=uid(); DB.employees.push(data); showToast(name+" rejoint l'équipe"); }
+    save(); render(); closeModal(this);
+  });
+  document.getElementById("empDelete").addEventListener("click",function(){
+    if(!editingEmp) return;
+    if(!confirm("Supprimer "+editingEmp.name+" et tous ses services planifiés ?")) return;
+    DB.employees=DB.employees.filter(function(e){return e.id!==editingEmp.id});
+    DB.shifts=DB.shifts.filter(function(s){return s.empId!==editingEmp.id});
+    save(); render(); closeModal(this); showToast("Employé supprimé");
+  });
+  document.getElementById("addEmp").addEventListener("click",function(){ openEmp(null); });
+  document.getElementById("addEmp2").addEventListener("click",function(){ openEmp(null); });
+
+  /* Shift modal */
+  var editingShift=null, shiftEmpId=null, shiftDate=null;
+  var shStart=document.getElementById("shStart"), shEnd=document.getElementById("shEnd"),
+      shBreak=document.getElementById("shBreak"), shNote=document.getElementById("shNote"), shDur=document.getElementById("shDur");
+  function updDur(){ shDur.value=fmtH(shiftMinutes({start:shStart.value||"09:00",end:shEnd.value||"17:00",breakMin:+shBreak.value||0})); }
+  [shStart,shEnd,shBreak].forEach(function(el){ el.addEventListener("input",updDur); el.addEventListener("change",updDur); });
+  function openShift(shiftId, empId, date){
+    editingShift=shiftId? DB.shifts.filter(function(s){return s.id===shiftId})[0] : null;
+    if(editingShift){ shiftEmpId=editingShift.empId; shiftDate=editingShift.date; }
+    else{ shiftEmpId=empId; shiftDate=date; }
+    var emp=empById(shiftEmpId);
+    document.getElementById("shiftModalTitle").textContent=editingShift? "Modifier le service" : "Nouveau service";
+    document.getElementById("shiftModalSub").textContent=(emp? emp.name+" · ":"")+parseIso(shiftDate).toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"});
+    document.getElementById("shiftDelete").hidden=!editingShift;
+    shStart.value=editingShift? editingShift.start : "09:00";
+    shEnd.value=editingShift? editingShift.end : "17:00";
+    shBreak.value=editingShift? (editingShift.breakMin||0) : 0;
+    shNote.value=editingShift? (editingShift.note||"") : "";
+    updDur();
+    openModal("shiftModal");
+  }
+  document.getElementById("shiftSave").addEventListener("click",function(){
+    if(!shStart.value||!shEnd.value){ showToast("Renseignez l'arrivée et le départ"); return; }
+    var data={start:shStart.value, end:shEnd.value, breakMin:Math.max(0,+shBreak.value||0), note:shNote.value.trim()};
+    if(editingShift){ Object.assign(editingShift, data); showToast("Service mis à jour"); }
+    else{ data.id=uid(); data.empId=shiftEmpId; data.date=shiftDate; DB.shifts.push(data); showToast("Service ajouté au planning"); }
+    save(); render(); closeModal(this);
+  });
+  document.getElementById("shiftDelete").addEventListener("click",function(){
+    if(!editingShift) return;
+    DB.shifts=DB.shifts.filter(function(s){return s.id!==editingShift.id});
+    save(); render(); closeModal(this); showToast("Service supprimé");
+  });
+
+  /* Tools */
+  document.getElementById("printBtn").addEventListener("click",function(){ window.print(); });
+  document.getElementById("exportBtn").addEventListener("click",function(){
+    var blob=new Blob([JSON.stringify(DB,null,2)],{type:"application/json"});
+    var a=document.createElement("a"); a.href=URL.createObjectURL(blob);
+    a.download="planning-horenova-"+iso(new Date())+".json"; a.click();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); },2000);
+    showToast("Planning exporté — gardez ce fichier en sauvegarde");
+  });
+  var importFile=document.getElementById("importFile");
+  document.getElementById("importBtn").addEventListener("click",function(){ importFile.click(); });
+  importFile.addEventListener("change",function(){
+    var f=importFile.files[0]; if(!f) return;
+    var rd=new FileReader();
+    rd.onload=function(){
+      try{
+        var d=JSON.parse(rd.result);
+        if(!d||!Array.isArray(d.employees)||!Array.isArray(d.shifts)) throw new Error("format");
+        if(!confirm("Importer ce fichier remplacera le planning actuel. Continuer ?")) return;
+        DB=d; bizInput.value=DB.biz||""; save(); render(); showToast("Planning importé");
+      }catch(e){ showToast("Fichier illisible — import annulé"); }
+    };
+    rd.readAsText(f); importFile.value="";
+  });
+  document.getElementById("resetBtn").addEventListener("click",function(){
+    if(!confirm("Tout effacer (équipe et services) et repartir de zéro ? Pensez à exporter d'abord si besoin.")) return;
+    DB={biz:DB.biz, employees:[], shifts:[]}; save(); render(); showToast("Planning réinitialisé");
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
