@@ -3216,5 +3216,2225 @@ window.HN_DICT = {
 "Mon devis <b>10<\/b>": [
 "My quote <b>10<\/b>",
 "طلبي <b>10<\/b>"
+],
+"＋ Déposer mon offre": [
+"＋ Post my offer",
+"＋ انشر عرضي"
+],
+"<b>HORENOVA · MATCHING<\/b> <br> La maison rencontre le talent, partout au Maroc.": [
+"<b>HORENOVA · MATCHING<\/b> <br> The house meets the talent, all across Morocco.",
+"<b>HORENOVA · MATCHING<\/b> <br> حيث تلتقي المؤسسة بالموهبة، في كل أنحاء المغرب."
+],
+"<i><\/i>La maison — elle cherche sa perle": [
+"<i><\/i>The house — looking for its gem",
+"<i><\/i>المؤسسة — تبحث عن لؤلؤتها"
+],
+"<i><\/i>La maison — elle ouvre ses portes": [
+"<i><\/i>The house — it opens its doors",
+"<i><\/i>المؤسسة — تفتح أبوابها"
+],
+"<i><\/i>Le talent — il entre en scène": [
+"<i><\/i>The talent — steps onto the stage",
+"<i><\/i>الموهبة — تصعد إلى المسرح"
+],
+"<i><\/i>Le talent — il monte sur scène": [
+"<i><\/i>The talent — takes the stage",
+"<i><\/i>الموهبة — تصعد إلى المسرح"
+],
+"◇ NovaTicket <b>↗<\/b>": [
+"◇ NovaTicket <b>↗<\/b>",
+"◇ نوفاتيكت <b>↗<\/b>"
+],
+"◉ Explore le Maroc <b>↗<\/b>": [
+"◉ Explore Morocco <b>↗<\/b>",
+"◉ استكشف المغرب <b>↗<\/b>"
+],
+"◉ HORENOVA · ACTUALITÉS": [
+"◉ HORENOVA · NEWS",
+"◉ HORENOVA · الأخبار"
+],
+"Academy <span>↗<\/span>": [
+"Academy <span>↗<\/span>",
+"الأكاديمية <span>↗<\/span>"
+],
+"Actualités · WhatsApp & Telegram <span>↗<\/span>": [
+"News · WhatsApp & Telegram <span>↗<\/span>",
+"الأخبار · واتساب وتيليغرام <span>↗<\/span>"
+],
+"Annonces des candidats disponibles ↗": [
+"Available candidates' posts ↗",
+"إعلانات المرشحين المتاحين ↗"
+],
+"Aucun profil dans cette sélection.": [
+"No profile in this selection.",
+"لا يوجد أي ملف في هذا الاختيار."
+],
+"Aucune offre dans ce métier actuellement.": [
+"No offers in this trade at the moment.",
+"لا توجد عروض في هذه المهنة حالياً."
+],
+"Aucune offre vérifiée publiée pour le moment.": [
+"No verified offer published yet.",
+"لا يوجد أي عرض موثّق منشور في الوقت الحالي."
+],
+"Candidats disponibles ↗": [
+"Available candidates ↗",
+"المرشحون المتاحون ↗"
+],
+"CASTING WALL": [
+"CASTING WALL",
+"جدار الكاستينغ"
+],
+"Comment la maison <br> <em>rencontre son talent.<\/em>": [
+"How the house <br> <em>meets its talent.<\/em>",
+"كيف تلتقي المؤسسة <br> <em>بموهبتها.<\/em>"
+],
+"Comment le talent <br> <em>rencontre sa maison.<\/em>": [
+"How the talent <br> <em>meets its house.<\/em>",
+"كيف تلتقي الموهبة <br> <em>بمؤسستها.<\/em>"
+],
+"Consultez les autres offres publiées par HORENOVA.": [
+"Browse the other offers published by HORENOVA.",
+"تصفح العروض الأخرى المنشورة من طرف HORENOVA."
+],
+"Créez votre profil": [
+"Create your profile",
+"أنشئ ملفك الشخصي"
+],
+"Cuisine <b>✦<\/b> Service <b>✦<\/b> Barista <b>✦<\/b> Réception <b>✦<\/b> Pâtisserie <b>✦<\/b> Housekeeping <b>✦<\/b> Bar <b>✦<\/b> Conciergerie <b>✦<\/b>": [
+"Kitchen <b>✦<\/b> Service <b>✦<\/b> Barista <b>✦<\/b> Reception <b>✦<\/b> Pastry <b>✦<\/b> Housekeeping <b>✦<\/b> Bar <b>✦<\/b> Concierge <b>✦<\/b>",
+"المطبخ <b>✦<\/b> الخدمة <b>✦<\/b> باريستا <b>✦<\/b> الاستقبال <b>✦<\/b> الحلويات <b>✦<\/b> التدبير المنزلي <b>✦<\/b> البار <b>✦<\/b> الكونسيرج <b>✦<\/b>"
+],
+"Cuisine, café, service, hôtellerie : chaque offre devient une scène à explorer.": [
+"Kitchen, coffee, service, hospitality: every offer becomes a stage to explore.",
+"المطبخ، القهوة، الخدمة، الضيافة: كل عرض يصبح مسرحاً لاكتشافه."
+],
+"Découvrez les nouvelles offres et notre futur canal WhatsApp officiel.": [
+"Discover the latest offers and our future official WhatsApp channel.",
+"اكتشف أحدث العروض وقناتنا الرسمية المقبلة على واتساب."
+],
+"Découvrir les talents": [
+"Discover the talents",
+"اكتشف المواهب"
+],
+"Déposer mon offre ↗": [
+"Post my offer ↗",
+"أودع عرضي ↗"
+],
+"Des postes à visualiser comme des lieux où vous pourriez réellement travailler.": [
+"Positions to picture as places where you could actually work.",
+"مناصب تتخيلها كأماكن يمكن أن تعمل فيها فعلاً."
+],
+"Des profils <br> qui ont une présence.": [
+"Profiles <br> with real presence.",
+"ملفات <br> لها حضور حقيقي."
+],
+"Discuter sur WhatsApp ↗": [
+"Chat on WhatsApp ↗",
+"تحدث عبر واتساب ↗"
+],
+"Emplois · Maroc — Matching Horenova": [
+"Jobs · Morocco — Horenova Matching",
+"الوظائف · المغرب — ماتشينغ هورينوفا"
+],
+"Entrer dans le casting ↗": [
+"Enter the casting ↗",
+"ادخل إلى الكاستينغ ↗"
+],
+"Entrez dans le casting": [
+"Step into the casting",
+"ادخل إلى الكاستينغ"
+],
+"Essayez un autre métier ou une autre ville.": [
+"Try another trade or another city.",
+"جرّب مهنة أخرى أو مدينة أخرى."
+],
+"Filtrer les emplois par métier": [
+"Filter jobs by trade",
+"تصفية الوظائف حسب المهنة"
+],
+"L’autre côté de la scène": [
+"The other side of the stage",
+"الجانب الآخر من المسرح"
+],
+"La maison publie": [
+"The house posts",
+"المؤسسة تنشر"
+],
+"La rencontre": [
+"The encounter",
+"اللقاء"
+],
+"La rencontre se fait": [
+"The meeting happens",
+"يتم اللقاء"
+],
+"Le casting wall Horenova : des profils professionnels dont le métier, la ville et le savoir-faire se voient immédiatement.": [
+"The Horenova casting wall: professional profiles whose trade, city and know-how are visible at a glance.",
+"جدار الكاستينغ هورينوفا: ملفات مهنية تظهر مهنتها ومدينتها وخبرتها من أول نظرة."
+],
+"Le contact passe par Horenova, en toute confiance — puis le talent entre en scène, dans la maison.": [
+"Contact goes through Horenova, in complete trust — then the talent steps onto the stage, inside the house.",
+"يمر التواصل عبر هورينوفا، بكل ثقة — ثم تصعد الموهبة إلى المسرح، داخل المؤسسة."
+],
+"Le métier, la ville, la note, les langues et le savoir-faire doivent se voir immédiatement.": [
+"Trade, city, rating, languages and know-how must be visible immediately.",
+"يجب أن تظهر المهنة والمدينة والتقييم واللغات والخبرة فوراً."
+],
+"Les établissements vous découvrent — la prise de contact passe exclusivement par Horenova, en toute confiance.": [
+"Establishments discover you — contact goes exclusively through Horenova, in complete trust.",
+"المؤسسات تكتشفك — ويمر التواصل حصرياً عبر هورينوفا، بكل ثقة."
+],
+"Les maisons vous remarquent": [
+"Houses notice you",
+"المؤسسات تلاحظك"
+],
+"Les métiers du ménage ont leur place dans HORENOVA.": [
+"Housekeeping trades have their place in HORENOVA.",
+"مهن التدبير المنزلي لها مكانها في هورينوفا."
+],
+"Les offres des maisons du Maroc : cuisine, café, service, hôtellerie — trouvez le lieu où votre talent compte.": [
+"Offers from Morocco's houses: kitchen, coffee, service, hospitality — find the place where your talent counts.",
+"عروض مؤسسات المغرب: المطبخ، القهوة، الخدمة، الضيافة — اعثر على المكان الذي تُقدَّر فيه موهبتك."
+],
+"Les profils qualifiés entrent dans le casting : métier, ville, langues et savoir-faire visibles d’un coup d’œil.": [
+"Qualified profiles enter the casting: trade, city, languages and know-how visible at a glance.",
+"الملفات المؤهلة تدخل الكاستينغ: المهنة والمدينة واللغات والخبرة ظاهرة من أول نظرة."
+],
+"Les talents de l’hôtellerie-restauration sous les projecteurs — le casting Horenova": [
+"Hospitality talents in the spotlight — the Horenova casting",
+"مواهب الضيافة والمطاعم تحت الأضواء — كاستينغ هورينوفا"
+],
+"Les talents se présentent": [
+"Talents introduce themselves",
+"المواهب تقدّم نفسها"
+],
+"Offres d'emploi en hôtellerie et restauration au Maroc | HORENOVA": [
+"Hospitality and catering jobs in Morocco | HORENOVA",
+"وظائف الضيافة والمطاعم في المغرب | HORENOVA"
+],
+"OPPORTUNITÉS": [
+"OPPORTUNITIES",
+"الفرص"
+],
+"Publier mon annonce de recherche d’emploi": [
+"Publish my job-search post",
+"انشر إعلان بحثي عن عمل"
+],
+"Rechercher ↗": [
+"Search ↗",
+"ابحث ↗"
+],
+"Rechercher un métier": [
+"Search a trade",
+"ابحث عن مهنة"
+],
+"Rechercher une ville": [
+"Search a city",
+"ابحث عن مدينة"
+],
+"Talents · Réputation — Matching Horenova": [
+"Talents · Reputation — Horenova Matching",
+"المواهب · السمعة — ماتشينغ هورينوفا"
+],
+"Talents et profils en hôtellerie-restauration | HORENOVA": [
+"Talents and profiles in hospitality & catering | HORENOVA",
+"المواهب والملفات في الضيافة والمطاعم | HORENOVA"
+],
+"Tous les métiers": [
+"All trades",
+"كل المهن"
+],
+"Toutes les villes du Maroc": [
+"All cities in Morocco",
+"كل مدن المغرب"
+],
+"Trouver un lieu <br> <em>où votre talent compte.<\/em>": [
+"Find a place <br> <em>where your talent counts.<\/em>",
+"اعثر على مكان <br> <em>تُقدَّر فيه موهبتك.<\/em>"
+],
+"Un annuaire pensé comme un casting professionnel, pas comme une liste de CV.": [
+"A directory designed like a professional casting, not a list of CVs.",
+"دليل مصمم ككاستينغ مهني، لا كقائمة سير ذاتية."
+],
+"Un directeur de restaurant accueille un chef — la rencontre Horenova": [
+"A restaurant manager welcoming a chef — the Horenova encounter",
+"مدير مطعم يستقبل طاهياً — لقاء هورينوفا"
+],
+"Un établissement dépose son offre : métier, ville, horaires, rémunération — tout est écrit noir sur blanc.": [
+"An establishment posts its offer: trade, city, hours, pay — everything in black and white.",
+"تنشر المؤسسة عرضها: المهنة والمدينة وساعات العمل والأجر — كل شيء مكتوب بوضوح."
+],
+"Un mur d’offres, <br> pas une liste froide.": [
+"A wall of offers, <br> not a cold list.",
+"جدار من العروض، <br> لا قائمة باردة."
+],
+"Voir le métier <br> <em>dans la personne.<\/em>": [
+"See the trade <br> <em>in the person.<\/em>",
+"شاهد المهنة <br> <em>في الشخص.<\/em>"
+],
+"Voir les annonces des candidats et choisir un talent": [
+"See candidates' posts and choose a talent",
+"شاهد إعلانات المرشحين واختر موهبة"
+],
+"Voir les offres": [
+"See the offers",
+"شاهد العروض"
+],
+"Voir les offres ↗": [
+"See the offers ↗",
+"شاهد العروض ↗"
+],
+"Votre métier, votre ville, vos langues et votre savoir-faire : présentez ce que vous savez faire, simplement.": [
+"Your trade, your city, your languages and your know-how: present what you can do, simply.",
+"مهنتك ومدينتك ولغاتك وخبرتك: قدّم ما تجيده، ببساطة."
+],
+"Votre profil prend place sur le mur des talents, sous les projecteurs, aux côtés des professionnels du Maroc entier.": [
+"Your profile takes its place on the talent wall, in the spotlight, alongside professionals from all over Morocco.",
+"يأخذ ملفك مكانه على جدار المواهب، تحت الأضواء، إلى جانب مهنيين من كل أنحاء المغرب."
+],
+"Vous cherchez <br> <em>votre scène ?<\/em>": [
+"Looking for <br> <em>your stage?<\/em>",
+"تبحث عن <br> <em>مسرحك؟<\/em>"
+],
+"Vous recrutez ? <br> <em>Rencontrez les talents.<\/em>": [
+"Recruiting? <br> <em>Meet the talents.<\/em>",
+"هل توظّف؟ <br> <em>قابل المواهب.<\/em>"
+],
+"Explore Touriste <span>◉<\/span>": [
+"Explore Tourist <span>◉<\/span>",
+"استكشف كسائح <span>◉<\/span>"
+],
+"Fermer le menu": [
+"Close the menu",
+"إغلاق القائمة"
+],
+"Guide séjour": [
+"Stay guide",
+"دليل الإقامة"
+],
+"Je recrute ↗": [
+"I'm hiring ↗",
+"أوظّف ↗"
+],
+"Mon espace <span>↗<\/span>": [
+"My space <span>↗<\/span>",
+"فضائي <span>↗<\/span>"
+],
+"Navigation mobile": [
+"Mobile navigation",
+"التنقل على الهاتف"
+],
+"Offres <span>↗<\/span>": [
+"Offers <span>↗<\/span>",
+"العروض <span>↗<\/span>"
+],
+"Ouvrir le menu": [
+"Open the menu",
+"فتح القائمة"
+],
+"Profil": [
+"Profile",
+"الملف الشخصي"
+],
+"Sécurité / anti-arnaques": [
+"Safety / anti-scam",
+"السلامة / مكافحة النصب"
+],
+"Shifts <span>↗<\/span>": [
+"Shifts <span>↗<\/span>",
+"الورديات <span>↗<\/span>"
+],
+"Shop <span>↗<\/span>": [
+"Shop <span>↗<\/span>",
+"المتجر <span>↗<\/span>"
+],
+"Talents <span>↗<\/span>": [
+"Talents <span>↗<\/span>",
+"المواهب <span>↗<\/span>"
+],
+"Tech <span>↗<\/span>": [
+"Tech <span>↗<\/span>",
+"التكنولوجيا <span>↗<\/span>"
+],
+"Écrire au support": [
+"Write to support",
+"مراسلة الدعم"
+],
+"HORENOVA · Assistance": [
+"HORENOVA · Support",
+"HORENOVA · المساعدة"
+],
+"HORENOVA EXPLORE · TOUT LE SÉJOUR": [
+"HORENOVA EXPLORE · THE WHOLE STAY",
+"HORENOVA EXPLORE · الإقامة كاملة"
+],
+"All shifts": [
+"All shifts",
+"كل الورديات"
+],
+"Check a price": [
+"Check a price",
+"التحقق من سعر"
+],
+"Experiences": [
+"Experiences",
+"التجارب"
+],
+"Hospitality, reimagined in Morocco.": [
+"Hospitality, reimagined in Morocco.",
+"الضيافة، برؤية جديدة في المغرب."
+],
+"Itinerary": [
+"Itinerary",
+"خط الرحلة"
+],
+"Main navigation": [
+"Main navigation",
+"التنقل الرئيسي"
+],
+"Maroc": [
+"Morocco",
+"المغرب"
+],
+"My space": [
+"My space",
+"فضائي"
+],
+"News · WhatsApp & Telegram <span>↗<\/span>": [
+"News · WhatsApp & Telegram <span>↗<\/span>",
+"الأخبار · واتساب وتيليغرام <span>↗<\/span>"
+],
+"Next week": [
+"Next week",
+"الأسبوع التالي"
+],
+"Offers": [
+"Offers",
+"العروض"
+],
+"Previous week": [
+"Previous week",
+"الأسبوع السابق"
+],
+"SCROLL TO ENTER THE UNIVERSE": [
+"SCROLL TO ENTER THE UNIVERSE",
+"مرر للدخول إلى العالم"
+],
+"STAY CONNECTED": [
+"STAY CONNECTED",
+"ابق على اتصال"
+],
+"Support": [
+"Support",
+"الدعم"
+],
+"Telegram soon": [
+"Telegram soon",
+"تيليغرام قريباً"
+],
+"استكشف": [
+"Explore",
+"استكشف"
+],
+"الأسبوع التالي": [
+"Next week",
+"الأسبوع التالي"
+],
+"الأسبوع السابق": [
+"Previous week",
+"الأسبوع السابق"
+],
+"الأكاديمية": [
+"Academy",
+"الأكاديمية"
+],
+"التجارب": [
+"Experiences",
+"التجارب"
+],
+"التحقق من سعر": [
+"Check a price",
+"التحقق من سعر"
+],
+"التكنولوجيا": [
+"Tech",
+"التكنولوجيا"
+],
+"التنقل الرئيسي": [
+"Main navigation",
+"التنقل الرئيسي"
+],
+"الدار البيضاء": [
+"Casablanca",
+"الدار البيضاء"
+],
+"الرباط": [
+"Rabat",
+"الرباط"
+],
+"الصويرة": [
+"Essaouira",
+"الصويرة"
+],
+"العروض": [
+"Offers",
+"العروض"
+],
+"المتجر": [
+"Shop",
+"المتجر"
+],
+"المساعدة": [
+"Support",
+"المساعدة"
+],
+"المواهب": [
+"Talents",
+"المواهب"
+],
+"الورديات": [
+"Shifts",
+"الورديات"
+],
+"باريستا": [
+"Barista",
+"باريستا"
+],
+"تابع جديدنا": [
+"Follow our news",
+"تابع جديدنا"
+],
+"تيليغرام": [
+"Telegram",
+"تيليغرام"
+],
+"تيليغرام قريباً": [
+"Telegram soon",
+"تيليغرام قريباً"
+],
+"خط الرحلة": [
+"Itinerary",
+"خط الرحلة"
+],
+"شفشاون": [
+"Chefchaouen",
+"شفشاون"
+],
+"طنجة": [
+"Tangier",
+"طنجة"
+],
+"فاس": [
+"Fès",
+"فاس"
+],
+"فضائي": [
+"My space",
+"فضائي"
+],
+"قنوات واتساب وتيليغرام وأخبار هورينوفا <span>↗<\/span>": [
+"WhatsApp & Telegram channels and Horenova news <span>↗<\/span>",
+"قنوات واتساب وتيليغرام وأخبار هورينوفا <span>↗<\/span>"
+],
+"قنواتنا": [
+"Our channels",
+"قنواتنا"
+],
+"مراكش": [
+"Marrakech",
+"مراكش"
+],
+"واتساب": [
+"WhatsApp",
+"واتساب"
+],
+"Aujourd’hui": [
+"Today",
+"اليوم"
+],
+"Calendrier des shifts": [
+"Shifts calendar",
+"تقويم الورديات"
+],
+"Choisissez un jour. <br> Prenez votre place.": [
+"Pick a day. <br> Take your place.",
+"اختر يوماً. <br> خذ مكانك."
+],
+"Essayez une autre date ou un autre métier.": [
+"Try another date or another trade.",
+"جرّب تاريخاً آخر أو مهنة أخرى."
+],
+"Filtrer les shifts par métier": [
+"Filter shifts by trade",
+"تصفية الورديات حسب المهنة"
+],
+"Missions et extras en restauration au Maroc | HORENOVA": [
+"Missions and extras in catering in Morocco | HORENOVA",
+"مهام وأعمال إضافية في المطاعم بالمغرب | HORENOVA"
+],
+"Pas de shift ce jour.": [
+"No shift on this day.",
+"لا توجد وردية في هذا اليوم."
+],
+"Quelques heures libres peuvent devenir une expérience, un contact, une nouvelle porte.": [
+"A few free hours can become an experience, a contact, a new door.",
+"بضع ساعات حرة يمكن أن تصبح تجربة وتواصلاً وباباً جديداً."
+],
+"SHIFTS": [
+"SHIFTS",
+"الورديات"
+],
+"SHIFTS · FLEXIBILITÉ": [
+"SHIFTS · FLEXIBILITY",
+"الورديات · المرونة"
+],
+"TIME BOARD": [
+"TIME BOARD",
+"لوحة الأوقات"
+],
+"Today": [
+"Today",
+"اليوم"
+],
+"Tous les shifts": [
+"All shifts",
+"كل الورديات"
+],
+"Un agenda vivant pour les missions ponctuelles.": [
+"A living calendar for one-off missions.",
+"أجندة حية للمهام الظرفية."
+],
+"Votre temps devient <br> <em>une opportunité.<\/em>": [
+"Your time becomes <br> <em>an opportunity.<\/em>",
+"وقتك يصبح <br> <em>فرصة.<\/em>"
+],
+"01 · MAROC": [
+"01 · MOROCCO",
+"01 · المغرب"
+],
+"02 · MAROC": [
+"02 · MOROCCO",
+"02 · المغرب"
+],
+"03 · MAROC": [
+"03 · MOROCCO",
+"03 · المغرب"
+],
+"04 · MAROC": [
+"04 · MOROCCO",
+"04 · المغرب"
+],
+"05 · MAROC": [
+"05 · MOROCCO",
+"05 · المغرب"
+],
+"06 · MAROC": [
+"06 · MOROCCO",
+"06 · المغرب"
+],
+"07 · MAROC": [
+"07 · MOROCCO",
+"07 · المغرب"
+],
+"Anti-arnaques & bons réflexes": [
+"Anti-scam & smart reflexes",
+"مكافحة النصب وردود الفعل الصحيحة"
+],
+"Architecture · corniche · restaurants": [
+"Architecture · corniche · restaurants",
+"العمارة · الكورنيش · المطاعم"
+],
+"ASSISTANCE": [
+"ASSISTANCE",
+"المساعدة"
+],
+"Avant. Pendant. <br> <em>Jusqu’au départ.<\/em>": [
+"Before. During. <br> <em>Right up to departure.<\/em>",
+"قبل. أثناء. <br> <em>حتى المغادرة.<\/em>"
+],
+"Besoin d’aide pendant le séjour ?": [
+"Need help during your stay?",
+"تحتاج مساعدة أثناء إقامتك؟"
+],
+"Calme & élégance": [
+"Calm & elegance",
+"الهدوء والأناقة"
+],
+"Choisir une ville. <br> <em>Commencer une histoire.<\/em>": [
+"Choose a city. <br> <em>Start a story.<\/em>",
+"اختر مدينة. <br> <em>ابدأ قصة.<\/em>"
+],
+"Conseils sécurité voyage ↗": [
+"Travel safety tips ↗",
+"نصائح سلامة السفر ↗"
+],
+"Construisez une demande selon les villes, la durée et le type d’expérience.": [
+"Build a request based on cities, duration and type of experience.",
+"كوّن طلباً حسب المدن والمدة ونوع التجربة."
+],
+"Créer un itinéraire ↗": [
+"Create an itinerary ↗",
+"أنشئ خط رحلة ↗"
+],
+"Demander mon guide ↗": [
+"Request my guide ↗",
+"اطلب مرشدي ↗"
+],
+"Demandez un accompagnement humain selon vos dates, votre langue et vos envies.": [
+"Request human support based on your dates, your language and your wishes.",
+"اطلب مرافقة بشرية حسب تواريخك ولغتك ورغباتك."
+],
+"Des conseils sérieux, pas des promesses vagues.": [
+"Serious advice, not vague promises.",
+"نصائح جدية، لا وعود غامضة."
+],
+"Des villes très différentes, chacune avec son rythme, sa cuisine, ses quartiers et ses rencontres.": [
+"Very different cities, each with its rhythm, its cuisine, its districts and its encounters.",
+"مدن مختلفة جداً، لكل منها إيقاعها ومطبخها وأحياؤها ولقاءاتها."
+],
+"DESTINATIONS HORENOVA": [
+"HORENOVA DESTINATIONS",
+"وجهات هورينوفا"
+],
+"Entre deux mers": [
+"Between two seas",
+"بين بحرين"
+],
+"Entrer dans HORENOVA EXPLORE": [
+"Enter HORENOVA EXPLORE",
+"ادخل إلى HORENOVA EXPLORE"
+],
+"Envoyez un prix ou un service à vérifier plutôt que d’afficher de faux tarifs.": [
+"Send a price or a service to be checked rather than displaying fake rates.",
+"أرسل سعراً أو خدمة للتحقق بدل عرض أسعار وهمية."
+],
+"EXPÉRIENCES": [
+"EXPERIENCES",
+"التجارب"
+],
+"Gastronomie, artisanat, désert, océan, montagnes et vie locale.": [
+"Gastronomy, crafts, desert, ocean, mountains and local life.",
+"الطبخ والحرف والصحراء والمحيط والجبال والحياة المحلية."
+],
+"Gastronomie. <br> <em>Rencontres. Lieux.<\/em>": [
+"Gastronomy. <br> <em>Encounters. Places.<\/em>",
+"الطبخ. <br> <em>لقاءات. أماكن.<\/em>"
+],
+"Guide Horenova": [
+"Horenova Guide",
+"مرشد هورينوفا"
+],
+"GUIDE HORENOVA": [
+"HORENOVA GUIDE",
+"مرشد هورينوفا"
+],
+"Guides, taxis, paiements, médinas, objets de valeur et situations à éviter.": [
+"Guides, taxis, payments, medinas, valuables and situations to avoid.",
+"المرشدون وسيارات الأجرة والمدفوعات والمدن القديمة والأشياء الثمينة والمواقف الواجب تجنبها."
+],
+"HORENOVA Explore — Découvrez le Maroc": [
+"HORENOVA Explore — Discover Morocco",
+"HORENOVA Explore — اكتشف المغرب"
+],
+"Horenova Explore est conçu pour accompagner le voyageur plutôt que simplement lui montrer des lieux.": [
+"Horenova Explore is designed to accompany the traveller rather than simply show them places.",
+"صُمم هورينوفا إكسبلور لمرافقة المسافر بدل مجرد عرض الأماكن عليه."
+],
+"Itinéraire, guide humain, sécurité, arnaques, repères de prix, gastronomie et expériences locales — dans un seul espace.": [
+"Itinerary, human guide, safety, scams, price benchmarks, gastronomy and local experiences — in one single space.",
+"خط الرحلة والمرشد البشري والسلامة والنصب ومرجعيات الأسعار والطبخ والتجارب المحلية — في فضاء واحد."
+],
+"Kasbah · vue mer · culture": [
+"Kasbah · sea view · culture",
+"القصبة · إطلالة على البحر · الثقافة"
+],
+"L’Atlantique bohème": [
+"The bohemian Atlantic",
+"الأطلسي البوهيمي"
+],
+"L’océan & l’énergie": [
+"The ocean & the energy",
+"المحيط والطاقة"
+],
+"La mémoire vivante": [
+"The living memory",
+"الذاكرة الحية"
+],
+"La partie Explore ne doit pas être un catalogue touristique : elle doit raconter le pays à travers les personnes et les savoir-faire.": [
+"The Explore section must not be a tourist catalogue: it must tell the country through its people and know-how.",
+"لا يجب أن يكون قسم الاستكشاف كتالوجاً سياحياً: بل أن يروي البلد عبر ناسه ومهاراتهم."
+],
+"La perle bleue": [
+"The blue pearl",
+"اللؤلؤة الزرقاء"
+],
+"La ville ocre": [
+"The ochre city",
+"المدينة الحمراء"
+],
+"LE MAROC PAR LES GENS": [
+"MOROCCO THROUGH ITS PEOPLE",
+"المغرب عبر ناسه"
+],
+"Les contenus sécurité s’appuient sur des ressources officielles et sont séparés des services commerciaux Horenova.": [
+"Safety content relies on official resources and is kept separate from Horenova's commercial services.",
+"تعتمد محتويات السلامة على مصادر رسمية وهي منفصلة عن خدمات هورينوفا التجارية."
+],
+"Médina · artisanat · patrimoine": [
+"Medina · crafts · heritage",
+"المدينة القديمة · الحرف · التراث"
+],
+"Médina · montagne · artisanat": [
+"Medina · mountain · crafts",
+"المدينة القديمة · الجبل · الحرف"
+],
+"Office National Marocain du Tourisme ↗": [
+"Moroccan National Tourist Office ↗",
+"المكتب الوطني المغربي للسياحة ↗"
+],
+"Oudayas · culture · côte": [
+"Oudayas · culture · coast",
+"الأوداية · الثقافة · الساحل"
+],
+"PRIX": [
+"PRICES",
+"الأسعار"
+],
+"Remparts · océan · art": [
+"Ramparts · ocean · art",
+"الأسوار · المحيط · الفن"
+],
+"Rencontrer le vrai Maroc": [
+"Meet the real Morocco",
+"قابل المغرب الحقيقي"
+],
+"Riad · médina · gastronomie": [
+"Riad · medina · gastronomy",
+"الرياض · المدينة القديمة · الطبخ"
+],
+"SAHARA / MAROC": [
+"SAHARA / MOROCCO",
+"الصحراء / المغرب"
+],
+"SÉCURITÉ": [
+"SAFETY",
+"السلامة"
+],
+"SOURCES PRATIQUES": [
+"PRACTICAL SOURCES",
+"مصادر عملية"
+],
+"Un guide pour le séjour. <br> <em>Une présence quand vous en avez besoin.<\/em>": [
+"A guide for your stay. <br> <em>A presence when you need one.<\/em>",
+"مرشد لإقامتك. <br> <em>حضور عندما تحتاجه.<\/em>"
+],
+"Un point unique pour poser une question ou demander une aide Horenova non urgente.": [
+"One single point to ask a question or request non-urgent Horenova help.",
+"نقطة واحدة لطرح سؤال أو طلب مساعدة غير عاجلة من هورينوفا."
+],
+"Vérifier avant de payer": [
+"Check before you pay",
+"تحقق قبل أن تدفع"
+],
+"VOTRE COMPAGNON DE SÉJOUR": [
+"YOUR STAY COMPANION",
+"رفيق إقامتك"
+],
+"Votre guide pour le séjour": [
+"Your guide for the stay",
+"مرشدك للإقامة"
+],
+"Votre voyage, votre rythme": [
+"Your trip, your pace",
+"رحلتك، إيقاعك"
+],
+"<i><\/i> Analyse & IA": [
+"<i><\/i> Analytics & AI",
+"<i><\/i> التحليل والذكاء الاصطناعي"
+],
+"<i><\/i> Approvisionnement": [
+"<i><\/i> Procurement",
+"<i><\/i> التموين"
+],
+"<i><\/i> Caisse & ventes": [
+"<i><\/i> POS & sales",
+"<i><\/i> الكاشير والمبيعات"
+],
+"<i><\/i> Fiches techniques": [
+"<i><\/i> Recipe sheets",
+"<i><\/i> البطاقات التقنية"
+],
+"ACHATS": [
+"PURCHASING",
+"المشتريات"
+],
+"AI": [
+"AI",
+"AI"
+],
+"Analyse & agent IA": [
+"Analytics & AI agent",
+"التحليل ووكيل الذكاء الاصطناعي"
+],
+"Besoins, commandes, historiques et coûts.": [
+"Needs, orders, histories and costs.",
+"الاحتياجات والطلبات والسجلات والتكاليف."
+],
+"Boutique Horenova Tech ↗": [
+"Horenova Tech Shop ↗",
+"متجر هورينوفا تيك ↗"
+],
+"BUSINESS": [
+"BUSINESS",
+"الأعمال"
+],
+"CA AUJOURD’HUI": [
+"REVENUE TODAY",
+"مداخيل اليوم"
+],
+"Caisse & commandes": [
+"POS & orders",
+"الكاشير والطلبات"
+],
+"Chaque geste produit <br> <em>une information utile.<\/em>": [
+"Every action produces <br> <em>useful information.<\/em>",
+"كل حركة تنتج <br> <em>معلومة مفيدة.<\/em>"
+],
+"Coût matière, portions et consommation théorique.": [
+"Ingredient cost, portions and theoretical consumption.",
+"تكلفة المواد والحِصص والاستهلاك النظري."
+],
+"Demander un accès pilote ↗": [
+"Request pilot access ↗",
+"اطلب وصولاً تجريبياً ↗"
+],
+"Données réelles à connecter": [
+"Real data to connect",
+"بيانات حقيقية للربط"
+],
+"DU SERVICE À LA DÉCISION.": [
+"FROM SERVICE TO DECISION.",
+"من الخدمة إلى القرار."
+],
+"DU TERRAIN AU TABLEAU DE BORD": [
+"FROM THE FLOOR TO THE DASHBOARD",
+"من الميدان إلى لوحة القيادة"
+],
+"Entrées, sorties, écarts, alertes et inventaires.": [
+"Ins, outs, variances, alerts and inventories.",
+"المدخلات والمخرجات والفروقات والتنبيهات والجرد."
+],
+"ÉQUIPE": [
+"TEAM",
+"الفريق"
+],
+"Équipe · performance": [
+"Team · performance",
+"الفريق · الأداء"
+],
+"Équipe en action": [
+"Team in action",
+"الفريق في العمل"
+],
+"Équipes": [
+"Teams",
+"الفرق"
+],
+"Fiches techniques": [
+"Recipe sheets",
+"البطاقات التقنية"
+],
+"Fournisseurs": [
+"Suppliers",
+"الموردون"
+],
+"Gestion restaurant": [
+"Restaurant management",
+"تسيير المطاعم"
+],
+"HORENOVA Business — Solutions pour restaurants et hôtels": [
+"HORENOVA Business — Solutions for restaurants and hotels",
+"HORENOVA Business — حلول للمطاعم والفنادق"
+],
+"HORENOVA BUSINESS · BIENTÔT DISPONIBLE": [
+"HORENOVA BUSINESS · COMING SOON",
+"HORENOVA BUSINESS · قريباً"
+],
+"Intérêt enregistré ✓": [
+"Interest saved ✓",
+"تم تسجيل الاهتمام ✓"
+],
+"Je veux tester Horenova Business ↗": [
+"I want to try Horenova Business ↗",
+"أريد تجربة هورينوفا بيزنس ↗"
+],
+"Le but : faire remonter les informations importantes sans obliger le gérant à chercher partout.": [
+"The goal: surface the important information without forcing the manager to hunt everywhere.",
+"الهدف: إبراز المعلومات المهمة دون إجبار المسير على البحث في كل مكان."
+],
+"Le cockpit <br> <em>de l’établissement.<\/em>": [
+"The cockpit <br> <em>of the establishment.<\/em>",
+"قمرة قيادة <br> <em>المؤسسة.<\/em>"
+],
+"Moins de chaos. <br> <em>Plus de maîtrise.<\/em>": [
+"Less chaos. <br> <em>More control.<\/em>",
+"فوضى أقل. <br> <em>تحكم أكبر.<\/em>"
+],
+"OPERATIONS FILM": [
+"OPERATIONS FILM",
+"فيلم العمليات"
+],
+"Point de vente café": [
+"Coffee point of sale",
+"نقطة بيع قهوة"
+],
+"POS": [
+"POS",
+"الكاشير"
+],
+"POS · café": [
+"POS · coffee",
+"الكاشير · قهوة"
+],
+"POS, stock, achats, fournisseurs, équipes et IA dans un seul univers.": [
+"POS, inventory, purchasing, suppliers, teams and AI in one universe.",
+"الكاشير والمخزون والمشتريات والموردون والفرق والذكاء الاصطناعي في عالم واحد."
+],
+"Présence & shifts": [
+"Attendance & shifts",
+"الحضور والورديات"
+],
+"Présence, planning, rôles et préparation paie.": [
+"Attendance, scheduling, roles and payroll preparation.",
+"الحضور والتخطيط والأدوار وتحضير الأجور."
+],
+"Production · stock": [
+"Production · inventory",
+"الإنتاج · المخزون"
+],
+"Production cuisine": [
+"Kitchen production",
+"إنتاج المطبخ"
+],
+"RECETTES": [
+"RECIPES",
+"الوصفات"
+],
+"Résumé des anomalies, recommandations et pilotage.": [
+"Summary of anomalies, recommendations and steering.",
+"ملخص الاختلالات والتوصيات والقيادة."
+],
+"STOCK": [
+"STOCK",
+"المخزون"
+],
+"Stock & inventaire": [
+"Inventory & stock",
+"المخزون والجرد"
+],
+"TEAM": [
+"TEAM",
+"الفريق"
+],
+"TECH": [
+"TECH",
+"التكنولوجيا"
+],
+"Tout ce qu’un établissement <br> doit piloter.": [
+"Everything an establishment <br> must steer.",
+"كل ما يجب على المؤسسة <br> قيادته."
+],
+"Un cockpit pour la restauration et l’hospitalité : caisse, stocks, achats, recettes, équipes, analyses et intelligence opérationnelle.": [
+"A cockpit for catering and hospitality: POS, inventory, purchasing, recipes, teams, analytics and operational intelligence.",
+"قمرة قيادة للمطاعم والضيافة: الكاشير والمخزون والمشتريات والوصفات والفرق والتحليلات والذكاء التشغيلي."
+],
+"UN SEUL SYSTÈME": [
+"ONE SINGLE SYSTEM",
+"نظام واحد"
+],
+"Une base modulaire qui pourra évoluer selon le restaurant, café, hôtel ou complexe.": [
+"A modular base that can evolve with the restaurant, café, hotel or resort.",
+"قاعدة قابلة للتطور حسب المطعم أو المقهى أو الفندق أو المجمع."
+],
+"Valeur & alertes": [
+"Value & alerts",
+"القيمة والتنبيهات"
+],
+"Ventes, tickets, tables, produits et clôtures.": [
+"Sales, tickets, tables, products and closings.",
+"المبيعات والتذاكر والطاولات والمنتجات والإغلاقات."
+],
+"Voir les modules →": [
+"See the modules →",
+"عرض الوحدات ←"
+],
+"Votre établissement. <br> <em>Enfin sous contrôle.<\/em>": [
+"Your establishment. <br> <em>Finally under control.<\/em>",
+"مؤسستك. <br> <em>أخيراً تحت السيطرة.<\/em>"
+],
+"© 2026 HORENOVA · Maroc": [
+"© 2026 HORENOVA · Morocco",
+"© 2026 HORENOVA · المغرب"
+],
+"◉ TAP MENU / NFC": [
+"◉ TAP MENU / NFC",
+"◉ TAP MENU / NFC"
+],
+"♛ NOVATICKET BY HORENOVA": [
+"♛ NOVATICKET BY HORENOVA",
+"♛ نوفاتيكت من هورينوفا"
+],
+"01 · DEUX CULTURES": [
+"01 · TWO CULTURES",
+"01 · ثقافتان"
+],
+"02 · LE PARCOURS": [
+"02 · THE JOURNEY",
+"02 · المسار"
+],
+"02 · NOTRE MISSION": [
+"02 · OUR MISSION",
+"02 · مهمتنا"
+],
+"03 · LE GESTE AVANT LE CV": [
+"03 · THE CRAFT BEFORE THE CV",
+"03 · الحرفة قبل السيرة الذاتية"
+],
+"03 · NOTRE PROMESSE": [
+"03 · OUR PROMISE",
+"03 · وعدنا"
+],
+"04 · APRÈS LE MATCH, L’UNIVERS S’OUVRE": [
+"04 · AFTER THE MATCH, THE UNIVERSE OPENS",
+"04 · بعد اللقاء، ينفتح العالم"
+],
+"05 / NOUVEL UNIVERS · HORENOVA TECH": [
+"05 / NEW UNIVERSE · HORENOVA TECH",
+"05 / عالم جديد · HORENOVA TECH"
+],
+"06 / HORENOVA · NOVATICKET": [
+"06 / HORENOVA · NOVATICKET",
+"06 / HORENOVA · NOVATICKET"
+],
+"ACADEMY": [
+"ACADEMY",
+"الأكاديمية"
+],
+"Accès direct aux univers HORENOVA": [
+"Direct access to the HORENOVA universes",
+"وصول مباشر إلى عوالم HORENOVA"
+],
+"Apprendre <br> <em>par le geste.<\/em>": [
+"Learn <br> <em>through the craft.<\/em>",
+"تعلّم <br> <em>بالحرفة.<\/em>"
+],
+"Assistance en ligne": [
+"Online support",
+"المساعدة عبر الإنترنت"
+],
+"Avis des membres": [
+"Member reviews",
+"آراء الأعضاء"
+],
+"Avis des membres HORENOVA": [
+"HORENOVA member reviews",
+"آراء أعضاء HORENOVA"
+],
+"BARISTA": [
+"BARISTA",
+"باريستا"
+],
+"Besoin d’aide ?": [
+"Need help?",
+"تحتاج مساعدة؟"
+],
+"Billetterie": [
+"Ticketing",
+"التذاكر"
+],
+"Billetterie & événements": [
+"Ticketing & events",
+"التذاكر والفعاليات"
+],
+"Brigade": [
+"Brigade",
+"فريق المطبخ"
+],
+"BY HORENOVA": [
+"BY HORENOVA",
+"من هورينوفا"
+],
+"CAFÉ <br> <b>02<\/b>": [
+"COFFEE <br> <b>02<\/b>",
+"القهوة <br> <b>02<\/b>"
+],
+"Caisses tactiles, logiciels de gestion, menus NFC et QR, accessoires professionnels. Découvrez la nouvelle collection technologique de Horenova, avec un aperçu interactif de la caisse et du stock.": [
+"Touchscreen POS, management software, NFC and QR menus, professional accessories. Discover Horenova's new technology collection, with an interactive preview of the POS and inventory.",
+"كاشير باللمس وبرامج تسيير وقوائم NFC وQR وإكسسوارات مهنية. اكتشف مجموعة هورينوفا التكنولوجية الجديدة، مع معاينة تفاعلية للكاشير والمخزون."
+],
+"CANADA": [
+"CANADA",
+"كندا"
+],
+"CANAUX": [
+"CHANNELS",
+"القنوات"
+],
+"CHANNELS": [
+"CHANNELS",
+"القنوات"
+],
+"Chef": [
+"Chef",
+"طاهٍ"
+],
+"CHEF": [
+"CHEF",
+"طاهٍ"
+],
+"Chef de partie": [
+"Chef de partie",
+"طاهي قسم"
+],
+"Chef en cuisine": [
+"Chef in the kitchen",
+"طاهٍ في المطبخ"
+],
+"Connexion": [
+"Sign in",
+"تسجيل الدخول"
+],
+"CONTACT & COMMUNAUTÉ": [
+"CONTACT & COMMUNITY",
+"التواصل والمجتمع"
+],
+"Créer mon compte <b>↗<\/b>": [
+"Create my account <b>↗<\/b>",
+"أنشئ حسابي <b>↗<\/b>"
+],
+"Créer mon profil <b>↗<\/b>": [
+"Create my profile <b>↗<\/b>",
+"أنشئ ملفي <b>↗<\/b>"
+],
+"Créer un compte": [
+"Create an account",
+"إنشاء حساب"
+],
+"CUISINE / 01": [
+"KITCHEN / 01",
+"المطبخ / 01"
+],
+"Découvrez les avis de vrais membres, publiés après modération. Partagez votre expérience et aidez HORENOVA à progresser.": [
+"Discover reviews from real members, published after moderation. Share your experience and help HORENOVA improve.",
+"اكتشف آراء أعضاء حقيقيين، منشورة بعد المراجعة. شارك تجربتك وساعد HORENOVA على التقدم."
+],
+"Découvrir <br> <em>par les gens.<\/em>": [
+"Discover <br> <em>through people.<\/em>",
+"اكتشف <br> <em>عبر الناس.<\/em>"
+],
+"Découvrir Horenova Tech ↗": [
+"Discover Horenova Tech ↗",
+"اكتشف هورينوفا تيك ↗"
+],
+"Découvrir les opportunités ↗": [
+"Discover the opportunities ↗",
+"اكتشف الفرص ↗"
+],
+"Découvrir NovaTicket ↗": [
+"Discover NovaTicket ↗",
+"اكتشف نوفاتيكت ↗"
+],
+"Découvrir Shop ↗": [
+"Discover the Shop ↗",
+"اكتشف المتجر ↗"
+],
+"Découvrir Tech ↗": [
+"Discover Tech ↗",
+"اكتشف التكنولوجيا ↗"
+],
+"Demander un guide": [
+"Request a guide",
+"اطلب مرشداً"
+],
+"Des formats courts où l’on voit vraiment le métier : service, café, cuisine, ménage hôtelier, hygiène et posture.": [
+"Short formats where you really see the trade: service, coffee, kitchen, hotel housekeeping, hygiene and posture.",
+"صيغ قصيرة ترى فيها المهنة فعلاً: الخدمة والقهوة والمطبخ والتدبير الفندقي والنظافة والوضعية."
+],
+"Des racines. Un regard ouvert.": [
+"Roots. An open outlook.",
+"جذور. نظرة منفتحة."
+],
+"Deux horizons. <br> <em>Une même envie d’élever les autres.<\/em>": [
+"Two horizons. <br> <em>One same drive to lift others up.<\/em>",
+"أفقان. <br> <em>رغبة واحدة في الارتقاء بالآخرين.<\/em>"
+],
+"Drapeau du Canada": [
+"Flag of Canada",
+"علم كندا"
+],
+"Drapeau du Maroc": [
+"Flag of Morocco",
+"علم المغرب"
+],
+"Du premier emploi à la formation et aux équipements, accompagner chaque étape d’une histoire professionnelle.": [
+"From the first job to training and equipment, support every step of a professional story.",
+"من أول وظيفة إلى التكوين والمعدات، مرافقة كل مرحلة من قصة مهنية."
+],
+"Emploi & recrutement": [
+"Jobs & recruitment",
+"التوظيف وفرص العمل"
+],
+"Emploi, hôtellerie, restauration, tourisme et équipements professionnels.": [
+"Jobs, hospitality, catering, tourism and professional equipment.",
+"الوظائف والضيافة والمطاعم والسياحة والمعدات المهنية."
+],
+"ENTRER <span>→<\/span>": [
+"ENTER <span>→<\/span>",
+"ادخل <span>←<\/span>"
+],
+"Entrer dans Explore ↗": [
+"Enter Explore ↗",
+"ادخل إلى الاستكشاف ↗"
+],
+"Entrer dans l’Academy ↗": [
+"Enter the Academy ↗",
+"ادخل إلى الأكاديمية ↗"
+],
+"Équipement professionnel Horenova": [
+"Horenova professional equipment",
+"معدات هورينوفا المهنية"
+],
+"Équipements": [
+"Equipment",
+"المعدات"
+],
+"ESSENTIAL": [
+"ESSENTIAL",
+"ESSENTIAL"
+],
+"EXEMPLE DE BILLET <br> 200 DH · Paiement sur place <br> MAQUETTE NON VALABLE": [
+"SAMPLE TICKET <br> 200 DH · Pay on site <br> INVALID MOCKUP",
+"نموذج تذكرة <br> 200 درهم · الدفع في عين المكان <br> نموذج غير صالح"
+],
+"EXPLORE": [
+"EXPLORE",
+"استكشف"
+],
+"Explore & guides": [
+"Explore & guides",
+"الاستكشاف والمرشدون"
+],
+"Explorer Academy ↗": [
+"Explore the Academy ↗",
+"استكشف الأكاديمية ↗"
+],
+"Faire simple. Faire juste.": [
+"Keep it simple. Keep it right.",
+"البساطة. والدقة."
+],
+"Formation": [
+"Training",
+"التكوين"
+],
+"Formation professionnelle": [
+"Professional training",
+"التكوين المهني"
+],
+"Grandir ensemble.": [
+"Grow together.",
+"ننمو معاً."
+],
+"Guide matching": [
+"Matching guide",
+"دليل المطابقة"
+],
+"Guides & tourisme": [
+"Guides & tourism",
+"المرشدون والسياحة"
+],
+"HORENOVA — Emploi, recrutement et tourisme au Maroc": [
+"HORENOVA — Jobs, recruitment and tourism in Morocco",
+"HORENOVA — التوظيف وفرص العمل والسياحة في المغرب"
+],
+"HORENOVA · Accueil": [
+"HORENOVA · Home",
+"HORENOVA · الرئيسية"
+],
+"HORENOVA · L’EXIGENCE AU SERVICE DE L’HUMAIN": [
+"HORENOVA · EXCELLENCE IN THE SERVICE OF PEOPLE",
+"HORENOVA · الدقة في خدمة الإنسان"
+],
+"HORENOVA · NOVATICKET": [
+"HORENOVA · NOVATICKET",
+"HORENOVA · NOVATICKET"
+],
+"HORENOVA · NOVATICKET PRO": [
+"HORENOVA · NOVATICKET PRO",
+"HORENOVA · NOVATICKET PRO"
+],
+"HORENOVA · POS + GESTION": [
+"HORENOVA · POS + MANAGEMENT",
+"HORENOVA · الكاشير + التسيير"
+],
+"HORENOVA · VOUS AVEZ LA PAROLE": [
+"HORENOVA · THE FLOOR IS YOURS",
+"HORENOVA · الكلمة لكم"
+],
+"HORENOVA / NOVATICKET PRO": [
+"HORENOVA / NOVATICKET PRO",
+"HORENOVA / NOVATICKET PRO"
+],
+"HORENOVA ACADEMY": [
+"HORENOVA ACADEMY",
+"أكاديمية هورينوفا"
+],
+"Horenova Business": [
+"Horenova Business",
+"هورينوفا بيزنس"
+],
+"HORENOVA BUSINESS": [
+"HORENOVA BUSINESS",
+"هورينوفا بيزنس"
+],
+"Horenova connecte les personnes qui font vivre l’hospitalité : trouver un emploi, recruter, travailler quelques heures, se former, s’équiper et évoluer dans un seul univers.": [
+"Horenova connects the people who bring hospitality to life: find a job, recruit, work a few hours, train, gear up and grow in a single universe.",
+"تربط هورينوفا الأشخاص الذين يحيون الضيافة: اعثر على عمل، وظّف، اعمل بضع ساعات، تدرّب، تجهّز وتطوّر في عالم واحد."
+],
+"HORENOVA est née d’une conviction : <strong>un talent ne devrait jamais attendre qu’une porte s’ouvre par hasard.<\/strong> Derrière chaque service, chaque cuisine, chaque chambre entretenue et chaque accueil, il y a une personne, un geste, un avenir qui mérite d’être reconnu.": [
+"HORENOVA was born of a conviction: <strong>a talent should never have to wait for a door to open by chance.<\/strong> Behind every service, every kitchen, every cleaned room and every welcome, there is a person, a craft, a future that deserves to be recognised.",
+"وُلدت HORENOVA من قناعة: <strong>لا يجب أن تنتظر الموهبة أبداً أن يفتح باب بالصدفة.<\/strong> خلف كل خدمة وكل مطبخ وكل غرفة مرتبة وكل استقبال، هناك شخص وحرفة ومستقبل يستحق الاعتراف."
+],
+"HORENOVA EXPLORE": [
+"HORENOVA EXPLORE",
+"هورينوفا إكسبلور"
+],
+"HORENOVA N’EST PAS UNE APP DE PLUS.": [
+"HORENOVA IS NOT JUST ANOTHER APP.",
+"HORENOVA ليست مجرد تطبيق آخر."
+],
+"HORENOVA PROFILE": [
+"HORENOVA PROFILE",
+"ملف هورينوفا"
+],
+"HORENOVA SHOP": [
+"HORENOVA SHOP",
+"متجر هورينوفا"
+],
+"Horenova Tech": [
+"Horenova Tech",
+"هورينوفا تيك"
+],
+"Horenova utilise le mouvement comme langage : transitions, parallaxe, objets flottants, stories et micro-interactions — sans sacrifier la lisibilité.": [
+"Horenova uses movement as a language: transitions, parallax, floating objects, stories and micro-interactions — without sacrificing readability.",
+"تستخدم هورينوفا الحركة كلغة: انتقالات وبارالاكس وعناصر عائمة وقصص وتفاعلات دقيقة — دون التضحية بالوضوح."
+],
+"hospitality universe": [
+"hospitality universe",
+"عالم الضيافة"
+],
+"HOSPITALITY, REIMAGINED": [
+"HOSPITALITY, REIMAGINED",
+"الضيافة، برؤية جديدة"
+],
+"Installer HORENOVA": [
+"Install HORENOVA",
+"ثبّت HORENOVA"
+],
+"Installer HORENOVA sur téléphone ou ordinateur ↗": [
+"Install HORENOVA on phone or computer ↗",
+"ثبّت HORENOVA على الهاتف أو الحاسوب ↗"
+],
+"L’énergie du Maroc, une inspiration canadienne et une ambition commune : donner davantage de portée aux talents.": [
+"Morocco's energy, a Canadian inspiration and a shared ambition: give talents a wider reach.",
+"طاقة المغرب وإلهام كندي وطموح مشترك: منح المواهب مدى أوسع."
+],
+"L’HUMAIN AVANT L’ALGORITHME": [
+"PEOPLE BEFORE THE ALGORITHM",
+"الإنسان قبل الخوارزمية"
+],
+"La cuisine bouge. <br> Le café coule. <br> <em>Le site aussi.<\/em>": [
+"The kitchen moves. <br> The coffee flows. <br> <em>So does the site.<\/em>",
+"المطبخ يتحرك. <br> القهوة تتدفق. <br> <em>والموقع أيضاً.<\/em>"
+],
+"La grandeur d’une innovation ne se mesure pas à ce qu’elle montre, mais aux portes qu’elle ouvre.": [
+"The greatness of an innovation is not measured by what it shows, but by the doors it opens.",
+"عظمة الابتكار لا تُقاس بما يعرضه، بل بالأبواب التي يفتحها."
+],
+"LANGUES": [
+"LANGUAGES",
+"اللغات"
+],
+"Le geste devient signature.": [
+"The craft becomes a signature.",
+"الحرفة تصبح توقيعاً."
+],
+"LE MANIFESTE HORENOVA": [
+"THE HORENOVA MANIFESTO",
+"بيان هورينوفا"
+],
+"Le Maroc à travers l’hospitalité, la gastronomie, les guides et les rencontres.": [
+"Morocco through hospitality, gastronomy, guides and encounters.",
+"المغرب عبر الضيافة والطبخ والمرشدين واللقاءات."
+],
+"Le meilleur retour, <br> <em>c’est le vôtre.<\/em>": [
+"The best feedback <br> <em>is yours.<\/em>",
+"أفضل تقييم <br> <em>هو تقييمكم.<\/em>"
+],
+"Le métier est vivant. La plateforme doit l’être aussi.": [
+"The trade is alive. The platform must be too.",
+"المهنة حية. ويجب أن تكون المنصة كذلك."
+],
+"Le profil Horenova montre plus que des lignes : langues, réputation, vidéo privée, quiz métier, progression et disponibilité. Le recruteur découvre une personne, pas une pièce jointe.": [
+"The Horenova profile shows more than lines: languages, reputation, private video, trade quiz, progression and availability. The recruiter discovers a person, not an attachment.",
+"يُظهر ملف هورينوفا أكثر من سطور: اللغات والسمعة وفيديو خاص واختبار المهنة والتقدم والتوفر. يكتشف الموظِّف شخصاً، لا ملفاً مرفقاً."
+],
+"Le talent n’est pas <br> une fiche. <br> <em>C’est une scène.<\/em>": [
+"Talent is not <br> a file. <br> <em>It is a stage.<\/em>",
+"الموهبة ليست <br> بطاقة. <br> <em>إنها مسرح.<\/em>"
+],
+"Lire les avis <span>↗<\/span>": [
+"Read the reviews <span>↗<\/span>",
+"اقرأ الآراء <span>↗<\/span>"
+],
+"LIVE": [
+"LIVE",
+"مباشر"
+],
+"LIVE PREVIEW": [
+"LIVE PREVIEW",
+"معاينة مباشرة"
+],
+"Logiciels": [
+"Software",
+"البرمجيات"
+],
+"Logiciels & solutions": [
+"Software & solutions",
+"البرمجيات والحلول"
+],
+"Maquette de billet non valable": [
+"Invalid ticket mockup",
+"نموذج تذكرة غير صالحة"
+],
+"MAROC": [
+"MOROCCO",
+"المغرب"
+],
+"MAROC · RESTAURATION · HÔTELLERIE · TOURISME": [
+"MOROCCO · CATERING · HOSPITALITY · TOURISM",
+"المغرب · المطاعم · الضيافة · السياحة"
+],
+"MATCH": [
+"MATCH",
+"المطابقة"
+],
+"Matcher": [
+"Match",
+"طابِق"
+],
+"Matching": [
+"Matching",
+"الماتشينغ"
+],
+"MATCHING": [
+"MATCHING",
+"الماتشينغ"
+],
+"MÉNAGE & ÉTAGE": [
+"HOUSEKEEPING & FLOORS",
+"التدبير المنزلي"
+],
+"Menu": [
+"Menu",
+"القائمة"
+],
+"Montrer": [
+"Show",
+"أظهِر"
+],
+"MOROCCO <br> <b>34°N<\/b>": [
+"MOROCCO <br> <b>34°N<\/b>",
+"المغرب <br> <b>34°N<\/b>"
+],
+"Navigation de bas de page": [
+"Footer navigation",
+"تنقل أسفل الصفحة"
+],
+"NOTRE HISTOIRE · QUI SOMMES-NOUS ?": [
+"OUR STORY · WHO ARE WE?",
+"قصتنا · من نحن؟"
+],
+"Notre philosophie": [
+"Our philosophy",
+"فلسفتنا"
+],
+"Nous ne construisons pas seulement un site pour chercher un emploi. Nous imaginons un lieu où l’on peut <strong>être découvert, recruter avec confiance, apprendre avec fierté et s’équiper avec élégance.<\/strong> Parce que la technologie est à sa meilleure place lorsqu’elle s’efface pour laisser l’humain avancer.": [
+"We are not just building a site to look for a job. We imagine a place where you can <strong>be discovered, recruit with trust, learn with pride and gear up with elegance.<\/strong> Because technology is at its best when it steps aside to let people move forward.",
+"لا نبني مجرد موقع للبحث عن عمل. نتخيل مكاناً يمكن فيه <strong>أن تُكتشف، وأن توظّف بثقة، وأن تتعلم بفخر، وأن تتجهز بأناقة.<\/strong> لأن التكنولوجيا تكون في أفضل حالاتها عندما تتنحى لتترك الإنسان يتقدم."
+],
+"NOVATICKET": [
+"NOVATICKET",
+"نوفاتيكت"
+],
+"NovaTicket · Billetterie": [
+"NovaTicket · Ticketing",
+"نوفاتيكت · التذاكر"
+],
+"Offres d’emploi": [
+"Job offers",
+"عروض العمل"
+],
+"On ne “cherche pas un job”. <br> <em>On entre dans un métier.<\/em>": [
+"You don't “look for a job”. <br> <em>You step into a trade.<\/em>",
+"لا «نبحث عن عمل». <br> <em>ندخل مهنة.<\/em>"
+],
+"Organisez votre gala, concert, festival ou conférence avec un service dédié : réservations, billets nominatifs élégants, QR uniques, contrôle d’accès et encaissements sur place.": [
+"Organise your gala, concert, festival or conference with a dedicated service: bookings, elegant named tickets, unique QR codes, access control and on-site payments.",
+"نظّم حفلتك أو حفلك الموسيقي أو مهرجانك أو مؤتمرك بخدمة مخصصة: الحجوزات وتذاكر اسمية أنيقة ورموز QR فريدة ومراقبة الدخول والمدفوعات في عين المكان."
+],
+"Partager mon expérience <span>↗<\/span>": [
+"Share my experience <span>↗<\/span>",
+"شارك تجربتي <span>↗<\/span>"
+],
+"Pas quatre cartes identiques : chaque univers Horenova a son propre rythme, ses images et son langage.": [
+"Not four identical cards: each Horenova universe has its own rhythm, its images and its language.",
+"لا أربع بطاقات متطابقة: لكل عالم من عوالم هورينوفا إيقاعه وصوره ولغته."
+],
+"Piloter <br> <em>en temps réel.<\/em>": [
+"Steer <br> <em>in real time.<\/em>",
+"قُد <br> <em>في الوقت الحقيقي.<\/em>"
+],
+"PLAY": [
+"PLAY",
+"تشغيل"
+],
+"Portée par une vision d’ingénieurs maroco-canadiens, notre démarche fait dialoguer <strong>l’ingéniosité marocaine et la rigueur de l’ingénierie canadienne.<\/strong> Nous voulons mettre cette rencontre de cultures et de savoir-faire au service de ceux qui font vivre l’hôtellerie, la restauration et le tourisme.": [
+"Carried by a vision of Moroccan-Canadian engineers, our approach makes <strong>Moroccan ingenuity and Canadian engineering rigour<\/strong> converse. We want to put this meeting of cultures and know-how at the service of those who bring hospitality, catering and tourism to life.",
+"بدفع من رؤية مهندسين مغاربة كنديين، تجعل مقاربتنا <strong>البراعة المغربية ودقة الهندسة الكندية<\/strong> تتحاوران. نريد وضع هذا اللقاء بين الثقافات والمهارات في خدمة من يحيون الضيافة والمطاعم والسياحة."
+],
+"POS / STOCK / ACHATS / IA / ANALYTICS": [
+"POS / INVENTORY / PURCHASING / AI / ANALYTICS",
+"الكاشير / المخزون / المشتريات / الذكاء الاصطناعي / التحليلات"
+],
+"POUR RESTER CONNECTÉ": [
+"TO STAY CONNECTED",
+"للبقاء على اتصال"
+],
+"PRO KIT / 2026": [
+"PRO KIT / 2026",
+"PRO KIT / 2026"
+],
+"PROFIL": [
+"PROFILE",
+"الملف"
+],
+"Proposer un événement ↗": [
+"Propose an event ↗",
+"اقترح فعالية ↗"
+],
+"Quatre mondes. <br> <em>Quatre expériences.<\/em>": [
+"Four worlds. <br> <em>Four experiences.<\/em>",
+"أربعة عوالم. <br> <em>أربع تجارب.<\/em>"
+],
+"Qui sommes-nous ?": [
+"Who are we?",
+"من نحن؟"
+],
+"Qui sommes-nous ? <b>↗<\/b>": [
+"Who are we? <b>↗<\/b>",
+"من نحن؟ <b>↗<\/b>"
+],
+"QUIZ": [
+"QUIZ",
+"اختبار"
+],
+"Rapprocher les personnes et les opportunités avec des parcours clairs, respectueux et accessibles.": [
+"Bring people and opportunities closer with clear, respectful and accessible journeys.",
+"تقريب الأشخاص والفرص بمسارات واضحة ومحترمة وفي المتناول."
+],
+"Restaurant": [
+"Restaurant",
+"مطعم"
+],
+"S’équiper, <br> <em>mais avec style.<\/em>": [
+"Gear up, <br> <em>but with style.<\/em>",
+"تجهّز، <br> <em>لكن بأناقة.<\/em>"
+],
+"Sahara": [
+"Sahara",
+"الصحراء"
+],
+"SAHARA / 07": [
+"SAHARA / 07",
+"الصحراء / 07"
+],
+"Scroll. <br> <em>Chaque étape révèle la suivante.<\/em>": [
+"Scroll. <br> <em>Each step reveals the next.<\/em>",
+"مرر. <br> <em>كل مرحلة تكشف التي بعدها.<\/em>"
+],
+"Se connecter <b>→<\/b>": [
+"Sign in <b>→<\/b>",
+"تسجيل الدخول <b>←<\/b>"
+],
+"Se présenter": [
+"Introduce yourself",
+"قدّم نفسك"
+],
+"SERVICE": [
+"SERVICE",
+"الخدمة"
+],
+"SERVICE <br> <b>03<\/b>": [
+"SERVICE <br> <b>03<\/b>",
+"الخدمة <br> <b>03<\/b>"
+],
+"Service client": [
+"Customer service",
+"خدمة العملاء"
+],
+"SHOP": [
+"SHOP",
+"المتجر"
+],
+"Shop · Uniformes": [
+"Shop · Uniforms",
+"المتجر · الأزياء الموحدة"
+],
+"Suivre Horenova": [
+"Follow Horenova",
+"تابع هورينوفا"
+],
+"Suivre le canal officiel HORENOVA sur Telegram": [
+"Follow the official HORENOVA channel on Telegram",
+"تابع قناة HORENOVA الرسمية على تيليغرام"
+],
+"Suivre le canal officiel HORENOVA sur WhatsApp": [
+"Follow the official HORENOVA channel on WhatsApp",
+"تابع قناة HORENOVA الرسمية على واتساب"
+],
+"Suivre les actualités ↗": [
+"Follow the news ↗",
+"تابع الأخبار ↗"
+],
+"Telegram": [
+"Telegram",
+"تيليغرام"
+],
+"Telegram bientôt": [
+"Telegram soon",
+"تيليغرام قريباً"
+],
+"Tenues, accessoires et outils pensés par métier, pas une boutique générique.": [
+"Outfits, accessories and tools designed by trade, not a generic shop.",
+"أزياء وإكسسوارات وأدوات مصممة حسب المهنة، لا متجر عام."
+],
+"Tester la démo ↗": [
+"Try the demo ↗",
+"جرّب العرض التجريبي ↗"
+],
+"Tourisme & guides": [
+"Tourism & guides",
+"السياحة والمرشدون"
+],
+"Trois questions d’entrée, puis un profil qui va à l’essentiel.": [
+"Three entry questions, then a profile that goes straight to the point.",
+"ثلاثة أسئلة للدخول، ثم ملف يذهب إلى الأساسيات."
+],
+"Un futur cockpit pour la caisse, les stocks, les achats, les équipes et les décisions.": [
+"A future cockpit for the POS, inventory, purchasing, teams and decisions.",
+"قمرة قيادة مستقبلية للكاشير والمخزون والمشتريات والفرق والقرارات."
+],
+"Un geste au comptoir. <br> <em>Tout se connecte.<\/em>": [
+"One action at the counter. <br> <em>Everything connects.<\/em>",
+"حركة واحدة عند الكاشير. <br> <em>كل شيء متصل.<\/em>"
+],
+"Un mini quiz métier pour confirmer les bases, sans transformer le recrutement en examen.": [
+"A mini trade quiz to confirm the basics, without turning recruitment into an exam.",
+"اختبار مهني صغير لتأكيد الأساسيات، دون تحويل التوظيف إلى امتحان."
+],
+"Un pont entre le Maroc et le Canada": [
+"A bridge between Morocco and Canada",
+"جسر بين المغرب وكندا"
+],
+"UNE PLATEFORME, PAS UN PORTAIL D’ANNONCES": [
+"A PLATFORM, NOT A LISTINGS PORTAL",
+"منصة، لا بوابة إعلانات"
+],
+"Une vidéo privée et confidentielle pour donner une voix au profil.": [
+"A private, confidential video to give the profile a voice.",
+"فيديو خاص وسري لمنح الملف صوتاً."
+],
+"Uniformes <br> + outils": [
+"Uniforms <br> + tools",
+"أزياء موحدة <br> + أدوات"
+],
+"UNIVERS": [
+"UNIVERSES",
+"العوالم"
+],
+"Univers Horenova": [
+"Horenova universes",
+"عوالم هورينوفا"
+],
+"Vérifier": [
+"Check",
+"تحقق"
+],
+"VIDÉO": [
+"VIDEO",
+"فيديو"
+],
+"Ville, métier, disponibilité, réputation : moins de hasard, plus de sens.": [
+"City, trade, availability, reputation: less chance, more meaning.",
+"المدينة والمهنة والتوفر والسمعة: حظ أقل، معنى أكبر."
+],
+"Voir Business ↗": [
+"See Business ↗",
+"شاهد الأعمال ↗"
+],
+"Voir les collections ↗": [
+"See the collections ↗",
+"شاهد المجموعات ↗"
+],
+"Voir les offres ménage et entretien ↗": [
+"See housekeeping and maintenance offers ↗",
+"شاهد عروض التدبير والصيانة ↗"
+],
+"Vos événements. <br> <em>Notre billetterie.<\/em>": [
+"Your events. <br> <em>Our ticketing.<\/em>",
+"فعالياتكم. <br> <em>تذاكرنا.<\/em>"
+],
+"WhatsApp": [
+"WhatsApp",
+"واتساب"
+],
+"WhatsApp, Telegram & actualités": [
+"WhatsApp, Telegram & news",
+"واتساب وتيليغرام والأخبار"
+],
+"← Retour": [
+"← Back",
+"→ رجوع"
+],
+"Accès privés pour les collaborateurs NovaTicket : administration, commissions, contrôle et caisse.": [
+"Private access for NovaTicket collaborators: administration, commissions, control and POS.",
+"ولوج خاص لمتعاوني نوفاتيكت: الإدارة والعمولات والمراقبة والكاشير."
+],
+"Actualiser les places": [
+"Refresh seats",
+"تحديث المقاعد"
+],
+"Administration privée": [
+"Private administration",
+"الإدارة الخاصة"
+],
+"APERÇU NON VALABLE": [
+"INVALID PREVIEW",
+"معاينة غير صالحة"
+],
+"Contrôle d’accès": [
+"Access control",
+"مراقبة الدخول"
+],
+"Découvrir les événements →": [
+"Discover the events →",
+"اكتشف الفعاليات ←"
+],
+"Déposer mon projet": [
+"Submit my project",
+"أودع مشروعي"
+],
+"Des formats pour tous vos projets": [
+"Formats for all your projects",
+"صيغ لكل مشاريعكم"
+],
+"Disponibilité à confirmer en direct": [
+"Availability to be confirmed live",
+"التوفر يُؤكَّد مباشرة"
+],
+"Émission des billets": [
+"Ticket issuing",
+"إصدار التذاكر"
+],
+"Envoyer ma demande →": [
+"Send my request →",
+"أرسل طلبي ←"
+],
+"Espace équipe": [
+"Team space",
+"فضاء الفريق"
+],
+"Événements": [
+"Events",
+"الفعاليات"
+],
+"Horenova": [
+"Horenova",
+"Horenova"
+],
+"La billetterie qui fait": [
+"Ticketing that brings",
+"تذاكر تُحيي"
+],
+"Langue": [
+"Language",
+"اللغة"
+],
+"Notre équipe étudie votre projet, définit avec vous les conditions commerciales et prépare votre billetterie. La demande ne constitue pas une commande ferme.": [
+"Our team studies your project, defines the commercial terms with you and prepares your ticketing. The request does not constitute a firm order.",
+"يدرس فريقنا مشروعكم ويحدد معكم الشروط التجارية ويحضّر تذاكركم. الطلب لا يشكل طلباً مؤكداً."
+],
+"NovaTicket — Horenova": [
+"NovaTicket — Horenova",
+"NovaTicket — Horenova"
+],
+"NovaTicket by Horenova · Maroc · <a href=\"/\">Horenova<\/a> · <a href=\"https://www.pexels.com/\">Pexels — photos d’ambiance<\/a>": [
+"NovaTicket by Horenova · Morocco · <a href=\"/\">Horenova<\/a> · <a href=\"https://www.pexels.com/\">Pexels — ambience photos<\/a>",
+"NovaTicket من هورينوفا · المغرب · <a href=\"/\">Horenova<\/a> · <a href=\"https://www.pexels.com/\">Pexels — صور أجواء<\/a>"
+],
+"Organiser un événement": [
+"Organise an event",
+"نظّم فعالية"
+],
+"Paiement à confirmer par l’équipe": [
+"Payment to be confirmed by the team",
+"الدفع يُؤكَّد من طرف الفريق"
+],
+"Photo d’ambiance illustrative": [
+"Illustrative ambience photo",
+"صورة أجواء توضيحية"
+],
+"Queen Event — Gala 100 % femmes": [
+"Queen Event — 100% women's gala",
+"Queen Event — حفلة 100٪ نساء"
+],
+"Réservez en ligne, recevez votre billet nominatif et payez sur place. Organisateurs : confiez-nous votre billetterie et le contrôle des accès.": [
+"Book online, receive your named ticket and pay on site. Organisers: entrust us with your ticketing and access control.",
+"احجز عبر الإنترنت وتسلّم تذكرتك الاسمية وادفع في عين المكان. المنظمون: عهدوا إلينا بتذاكركم ومراقبة الدخول."
+],
+"vivre vos événements.": [
+"your events to life.",
+"فعالياتكم."
+],
+"Voir l’événement →": [
+"See the event →",
+"شاهد الفعالية ←"
+],
+"ITINÉRAIRE": [
+"ITINERARY",
+"خط الرحلة"
+],
+"Salle · opérations": [
+"Dining room · operations",
+"القاعة · العمليات"
+],
+"Aller aux étapes": [
+"Skip to steps",
+"الانتقال إلى الخطوات"
+],
+"HORENOVA / LE GUIDE MATCHING": [
+"HORENOVA / MATCHING GUIDE",
+"هورينوفا / دليل المطابقة المهنية"
+],
+"Le bon talent. <br> <em>La bonne rencontre.<\/em>": [
+"The right talent.<br><em>The right connection.<\/em>",
+"الموهبة المناسبة.<br><em>والفرصة التي تليق بها.<\/em>"
+],
+"Chez HORENOVA, tout commence par une rencontre. Nous vous guidons, étape par étape, de la création de votre compte jusqu'au suivi de votre candidature.": [
+"At HORENOVA, everything begins with a connection. This guide takes you step by step from creating your account to tracking your job application.",
+"في هورينوفا تبدأ كل فرصة بلقاء. نرافقك خطوة بخطوة، من إنشاء حسابك إلى متابعة طلب التوظيف."
+],
+"Découvrir les étapes": [
+"Explore the steps",
+"اكتشف الخطوات"
+],
+"Créer mon compte": [
+"Create my account",
+"إنشاء حسابي"
+],
+"<i><\/i>Le départ — votre compte": [
+"<i><\/i>The start — your account",
+"<i><\/i>الانطلاق — حسابك"
+],
+"<i><\/i>L'arrivée — la bonne rencontre": [
+"<i><\/i>The destination — the right connection",
+"<i><\/i>الوصول — اللقاء المناسب"
+],
+"Guide gratuit et accessible à tous": [
+"Free guide, open to everyone",
+"دليل مجاني ومتاح للجميع"
+],
+"Quiz et vidéo non obligatoires": [
+"Quiz and video are not required",
+"الاختبار والفيديو غير إلزاميين"
+],
+"LA RENCONTRE <br> HUMAINE.": [
+"THE HUMAN<br>CONNECTION.",
+"اللقاء<br>الإنساني."
+],
+"Créer un compte <b>✦<\/b>": [
+"Create an account <b>✦<\/b>",
+"إنشاء حساب <b>✦<\/b>"
+],
+"Vérifier l'e-mail <b>✦<\/b>": [
+"Verify your email <b>✦<\/b>",
+"تأكيد البريد الإلكتروني <b>✦<\/b>"
+],
+"Découvrir les offres <b>✦<\/b>": [
+"Discover jobs <b>✦<\/b>",
+"اكتشف الوظائف <b>✦<\/b>"
+],
+"Postuler simplement <b>✦<\/b>": [
+"Apply easily <b>✦<\/b>",
+"التقديم بسهولة <b>✦<\/b>"
+],
+"Suivre ma candidature <b>✦<\/b>": [
+"Track my application <b>✦<\/b>",
+"متابعة ترشحي <b>✦<\/b>"
+],
+"Enrichir mon profil <b>✦<\/b>": [
+"Enhance my profile <b>✦<\/b>",
+"تطوير ملفي الشخصي <b>✦<\/b>"
+],
+"Un compte. Une opportunité. Une candidature. Chaque étape doit être claire, parce que le talent mérite un chemin simple.": [
+"One account. One opportunity. One application. Every step should be clear, because talent deserves a simpler path.",
+"حساب واحد. فرصة واحدة. طلب ترشح واحد. كل خطوة يجب أن تكون واضحة، لأن الموهبة تستحق طريقاً سهلاً."
+],
+"VOTRE PARCOURS, DE A À Z": [
+"YOUR JOURNEY, FROM A TO Z",
+"رحلتك من البداية إلى النهاية"
+],
+"Six étapes. <br> <em>Une trajectoire.<\/em>": [
+"Six steps.<br><em>One journey.<\/em>",
+"ست خطوات.<br><em>ومسار واحد.<\/em>"
+],
+"Pas besoin de tout préparer avant de commencer. Suivez les étapes à votre rythme.": [
+"You do not need to prepare everything before you start. Follow the steps at your own pace.",
+"لست بحاجة إلى تجهيز كل شيء قبل البداية. اتبع الخطوات بالوتيرة التي تناسبك."
+],
+"VOTRE FEUILLE DE ROUTE": [
+"YOUR ROADMAP",
+"دليل مسارك"
+],
+"Vérifier l'e-mail": [
+"Verify your email",
+"تأكيد البريد الإلكتروني"
+],
+"Découvrir les offres": [
+"Discover jobs",
+"اكتشف الوظائف"
+],
+"Postuler simplement": [
+"Apply easily",
+"التقديم بسهولة"
+],
+"Suivre ma candidature": [
+"Track my application",
+"متابعة ترشحي"
+],
+"Enrichir mon profil": [
+"Enhance my profile",
+"تطوير ملفي الشخصي"
+],
+"Vous avez déjà un compte ? Connectez-vous et passez directement aux offres.": [
+"Already have an account? Sign in and go straight to the job listings.",
+"هل لديك حساب بالفعل؟ سجّل الدخول وانتقل مباشرة إلى عروض العمل."
+],
+"Me connecter ↗": [
+"Sign in ↗",
+"تسجيل الدخول ↗"
+],
+"LE POINT DE DÉPART": [
+"YOUR STARTING POINT",
+"نقطة الانطلاق"
+],
+"Créez votre espace candidat.": [
+"Create your candidate account.",
+"أنشئ حسابك كمرشح."
+],
+"Cliquez sur « Créer mon compte », choisissez « Je cherche un travail », puis indiquez votre adresse e-mail et un mot de passe. Un seul compte suffit pour accéder à vos candidatures.": [
+"Select “Create my account,” choose “I'm looking for work,” then enter your email address and a password. You only need one account to access your applications.",
+"اضغط على «إنشاء حسابي»، ثم اختر «أبحث عن عمل»، وأدخل بريدك الإلكتروني وكلمة مرور. حساب واحد يكفي للوصول إلى طلبات ترشحك."
+],
+"Si vous avez déjà un compte, connectez-vous au lieu de recommencer votre inscription.": [
+"If you already have an account, sign in instead of registering again.",
+"إذا كان لديك حساب، فسجّل الدخول بدلاً من إعادة التسجيل."
+],
+"SÉCURITÉ ET ACCÈS": [
+"SECURE ACCESS",
+"حماية الحساب"
+],
+"Confirmez votre e-mail, si nécessaire.": [
+"Verify your email, if requested.",
+"أكّد بريدك الإلكتروني عند الطلب."
+],
+"Si une vérification est demandée, ouvrez l'e-mail reçu, récupérez le code à six chiffres et saisissez-le sur l'écran de vérification. Ensuite, poursuivez avec le même compte : inutile de créer une nouvelle adresse.": [
+"If verification is requested, open the email you receive, copy the six-digit code and enter it on the verification screen. Then continue with the same account; there is no need to register again.",
+"إذا طُلب منك التحقق، افتح الرسالة التي وصلتك وانسخ الرمز المكوّن من ستة أرقام، ثم أدخله في صفحة التأكيد. تابع بالحساب نفسه دون إنشاء حساب جديد."
+],
+"L'e-mail peut arriver dans les courriers indésirables. Si vous êtes déjà vérifié, utilisez simplement « Se connecter ».": [
+"The email may be in your spam folder. If your address is already verified, simply choose “Sign in.”",
+"قد تجد الرسالة في البريد غير المرغوب فيه. وإذا كنت قد أكّدت بريدك من قبل، فاختر «تسجيل الدخول»."
+],
+"À VOUS DE CHOISIR": [
+"THE CHOICE IS YOURS",
+"الاختيار لك"
+],
+"Explorez les emplois et les shifts.": [
+"Explore jobs and short shifts.",
+"اكتشف الوظائف والمناوبات القصيرة."
+],
+"Consultez les offres d'emploi et les missions courtes. Repérez les annonces qui correspondent à votre métier, à votre ville et à vos disponibilités. Vous pouvez aussi explorer l'espace Matching pour voir les opportunités rapprochées de vos critères, puis ouvrir une annonce pour lire ses détails.": [
+"Browse job listings and short shifts that suit your occupation, city and availability. You can also explore the Matching space to discover opportunities that fit your criteria, then open a listing for the full details.",
+"تصفّح عروض العمل والمناوبات القصيرة التي تناسب مهنتك ومدينتك وأوقات تفرغك. ويمكنك أيضاً استكشاف مساحة المطابقة لاكتشاف الفرص الأقرب إلى اختياراتك، ثم فتح الإعلان لقراءة تفاصيله."
+],
+"Voir les shifts": [
+"Browse shifts",
+"عرض المناوبات"
+],
+"Découvrir mes matchs": [
+"Explore my matches",
+"اكتشف الفرص المطابقة"
+],
+"LE MOMENT ESSENTIEL": [
+"THE KEY MOMENT",
+"الخطوة الأساسية"
+],
+"Postulez en toute simplicité.": [
+"Apply in a few simple steps.",
+"قدّم طلبك بكل سهولة."
+],
+"Depuis l'offre choisie, cliquez sur « Postuler ». Indiquez vos coordonnées, ajoutez une photo privée si elle n'est pas déjà enregistrée et acceptez le partage de votre dossier avec les personnes autorisées. Envoyez votre candidature, sans quiz ni vidéo obligatoires.": [
+"Open the job you want and select “Apply.” Enter your contact information, add a private photo if you have not saved one yet, and consent to sharing your application with authorized people. Submit without any mandatory quiz or video.",
+"من الإعلان الذي اخترته، اضغط على «التقديم». أدخل بيانات التواصل، وأضف صورة خاصة إذا لم تكن محفوظة من قبل، ووافق على مشاركة ملفك مع الأشخاص المخوّلين. أرسل طلبك دون اختبار أو فيديو إلزاميين."
+],
+"Les informations enregistrées peuvent être réutilisées pour une prochaine candidature. Votre photo n'est pas publiée sur le site.": [
+"Saved information can be reused in your next application. Your photo is not made public on the site.",
+"يمكن إعادة استخدام المعلومات المحفوظة في ترشحك المقبل. صورتك لا تُنشر للعموم على الموقع."
+],
+"Trouver une offre pour postuler": [
+"Find a job and apply",
+"ابحث عن فرصة وقدّم طلبك"
+],
+"RESTEZ INFORMÉ": [
+"STAY INFORMED",
+"تابع المستجدات"
+],
+"Suivez votre candidature.": [
+"Track your application.",
+"تابع حالة ترشحك."
+],
+"Retrouvez vos candidatures depuis votre espace. L'équipe HORENOVA et les recruteurs autorisés peuvent examiner les dossiers et faire évoluer leur statut. Chaque candidature dépend des besoins de l'établissement et de l'étude du dossier.": [
+"Access your applications from your account. The HORENOVA team and authorized recruiters can review applications and update their status. Each outcome depends on the employer's needs and the review process.",
+"ستجد طلباتك في مساحتك الخاصة. يمكن لفريق هورينوفا ومسؤولي التوظيف المخوّلين مراجعة الملفات وتحديث حالتها. وتعتمد النتيجة على احتياجات المؤسسة وتقييم الملف."
+],
+"Une candidature envoyée ne garantit pas un entretien ou une embauche.": [
+"Submitting an application does not guarantee an interview or a job offer.",
+"إرسال الطلب لا يضمن مقابلة عمل أو توظيفاً."
+],
+"Accéder à mon espace": [
+"Open my account",
+"الدخول إلى مساحتي"
+],
+"POUR ALLER PLUS LOIN": [
+"TAKE THE NEXT STEP",
+"للتقدم أكثر"
+],
+"Enrichissez votre profil à votre rythme.": [
+"Build your profile at your own pace.",
+"طوّر ملفك الشخصي بالوتيرة التي تناسبك."
+],
+"Ajoutez plus tard vos expériences, langues et compétences pour mieux vous présenter. Une vidéo de présentation ou un quiz métier peuvent compléter votre profil, mais ne sont pas indispensables pour envoyer une candidature.": [
+"You can add your experience, languages and skills later to present yourself better. An introduction video or a job quiz may enhance your profile, but neither is required to submit an application.",
+"يمكنك لاحقاً إضافة خبراتك ولغاتك ومهاراتك لتقديم نفسك بشكل أفضل. وقد يُثري فيديو تعريفي أو اختبار مهني ملفك، لكنهما غير مطلوبين لإرسال طلب التوظيف."
+],
+"Compléter mon profil": [
+"Complete my profile",
+"إكمال ملفي الشخصي"
+],
+"DERRIÈRE LE MOT « MATCHING »": [
+"WHAT “MATCHING” REALLY MEANS",
+"ماذا تعني «المطابقة المهنية»؟"
+],
+"Une technologie qui rapproche. <br> <em>Des humains qui décident.<\/em>": [
+"Technology brings people together.<br><em>People make the decisions.<\/em>",
+"تكنولوجيا تقرّب الفرص.<br><em>والقرار يبقى للإنسان.<\/em>"
+],
+"TALENT": [
+"TALENT",
+"موهبة"
+],
+"MISSION": [
+"OPPORTUNITY",
+"فرصة"
+],
+"Le matching HORENOVA aide à rapprocher des métiers, des villes, des disponibilités et des opportunités. Il facilite la découverte et l'étude de profils, sans remplacer le choix du candidat ni la décision du recruteur.": [
+"HORENOVA matching helps connect occupations, locations, availability and opportunities. It makes it easier to discover and review candidates without replacing the applicant's choice or the recruiter's decision.",
+"تساعد المطابقة في هورينوفا على ربط المهن والمدن وأوقات التفرغ بالفرص المتاحة. وهي تسهّل اكتشاف الملفات ومراجعتها، دون أن تحل محل اختيار المرشح أو قرار صاحب العمل."
+],
+"Une belle rencontre commence souvent par une porte facile à ouvrir.": [
+"A meaningful connection often begins with an easier door to open.",
+"تبدأ اللقاءات الجميلة غالباً بباب يسهل فتحه."
+],
+"ET SI VOUS RECRUTEZ ?": [
+"HIRING SOMEONE?",
+"هل تبحث عن موظفين؟"
+],
+"Le bon regard. <br> <em>Sur le bon talent.<\/em>": [
+"The right perspective.<br><em>On the right talent.<\/em>",
+"رؤية أوضح.<br><em>للموهبة المناسبة.<\/em>"
+],
+"Créez un compte recruteur, présentez votre établissement, puis publiez une demande ou une offre. HORENOVA vous accompagne dans le suivi des candidatures et la mise en relation, selon les validations et autorisations applicables.": [
+"Create a recruiter account, introduce your business, and publish a hiring request or job listing. HORENOVA helps with application tracking and introductions, subject to the applicable review and access permissions.",
+"أنشئ حساباً لصاحب العمل، وقدّم مؤسستك، ثم انشر طلب توظيف أو عرض عمل. تساعدك هورينوفا على متابعة الترشيحات والتواصل، وفق الموافقات والصلاحيات المعمول بها."
+],
+"Créer un espace recruteur": [
+"Create a recruiter account",
+"إنشاء حساب لصاحب العمل"
+],
+"Choisir « Je recrute »": [
+"Choose “I'm hiring”",
+"اختر «أبحث عن موظفين»"
+],
+"Présenter son établissement": [
+"Introduce your business",
+"قدّم معلومات مؤسستك"
+],
+"Publier une offre et suivre les candidatures": [
+"Post a job and track applications",
+"انشر عرضاً وتابع الترشيحات"
+],
+"PRÊT À COMMENCER ?": [
+"READY TO BEGIN?",
+"هل أنت مستعد للبدء؟"
+],
+"L'avenir n'attend pas. <br> <em>Votre prochain pas est ici.<\/em>": [
+"The future won't wait.<br><em>Your next step starts here.<\/em>",
+"المستقبل لا ينتظر.<br><em>وخطوتك التالية تبدأ هنا.<\/em>"
+],
+"La technologie rapproche. L'humain fait la différence.": [
+"Technology connects. People make the difference.",
+"التكنولوجيا تقرّب. والإنسان يصنع الفرق."
+],
+"HORENOVA — accueil": [
+"HORENOVA — home",
+"هورينوفا — الرئيسية"
+],
+"Navigation entre les étapes": [
+"Navigation between steps",
+"التنقل بين الخطوات"
+],
+"La maison qui recrute": [
+"The house that is hiring",
+"المؤسسة التي توظّف"
+],
+"Commencer": [
+"Get started",
+"ابدأ"
+],
+"Comment fonctionne le matching ? | HORENOVA": [
+"How does matching work? | HORENOVA",
+"كيف تعمل المطابقة المهنية؟ | HORENOVA"
 ]
 };
