@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>(function(){try{var l=localStorage.getItem('hn-lang');if(l&&l!=='fr'){document.documentElement.lang=l;if(l==='ar')document.documentElement.dir='rtl';document.documentElement.classList.add('hn-pre');setTimeout(function(){document.documentElement.classList.remove('hn-pre')},1600);}}catch(e){}})();</script>
+<style>html.hn-pre body{opacity:0!important}</style>
 <meta name="theme-color" content="#091117">
-<link rel="icon" href="data:,">
+<link rel="icon" type="image/x-icon" href="assets/favicon.ico"><link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <title>HORENOVA TECH — Caisse, gestion, menus NFC et équipements pour restaurants</title>
 <meta name="description" content="HORENOVA TECH : la caisse connectée, la gestion des stocks, les menus de table NFC & QR et les équipements professionnels pour restaurants, cafés et hôtels. Démos interactives et planning du personnel offert.">
 <style>
@@ -200,12 +202,12 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.4rem;background:var(--i
 .toast{position:fixed;bottom:1.4rem;left:50%;transform:translate(-50%,80px);background:var(--cream);color:var(--ink);font-weight:700;padding:.8rem 1.4rem;border-radius:999px;z-index:90;transition:.45s;box-shadow:0 18px 40px rgba(0,0,0,.45)}
 .toast.show{transform:translate(-50%,0)}
 </style>
-</head>
+<style>.hn-logo{height:38px;width:auto;display:block;flex:none}</style></head>
 <body>
 
 <header>
   <a class="brand" href="index.html" aria-label="Horenova, retour à l'accueil">
-    <span class="mark">H</span><span>HORENOVA <strong>TECH<span class="dot">.</span></strong></span>
+    <img class="hn-logo" src="assets/logo-horenova.png" alt="Horenova"><span>HORENOVA <strong>TECH<span class="dot">.</span></strong></span>
   </a>
   <nav class="main" aria-label="Navigation principale">
     <a href="#solutions">Solutions</a>
@@ -540,7 +542,7 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.4rem;background:var(--i
 <footer>
   <div class="wrap">
     <div class="foot">
-      <a class="brand" href="index.html"><span class="mark">H</span><span>HORENOVA <strong>TECH<span class="dot">.</span></strong></span></a>
+      <a class="brand" href="index.html"><img class="hn-logo" src="assets/logo-horenova.png" alt="Horenova"><span>HORENOVA <strong>TECH<span class="dot">.</span></strong></span></a>
       <nav>
         <a href="https://horenova.com/">Accueil</a>
         <a href="#solutions">Solutions</a>
@@ -636,5 +638,7 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.4rem;background:var(--i
   });
 })();
 </script>
+<script src="assets/i18n-dict.js"></script>
+<script src="assets/i18n.js"></script>
 </body>
 </html>

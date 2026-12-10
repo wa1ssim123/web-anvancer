@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>(function(){try{var l=localStorage.getItem('hn-lang');if(l&&l!=='fr'){document.documentElement.lang=l;if(l==='ar')document.documentElement.dir='rtl';document.documentElement.classList.add('hn-pre');setTimeout(function(){document.documentElement.classList.remove('hn-pre')},1600);}}catch(e){}})();</script>
+<style>html.hn-pre body{opacity:0!important}</style>
 <meta name="theme-color" content="#091117">
-<link rel="icon" href="data:,">
+<link rel="icon" type="image/x-icon" href="assets/favicon.ico"><link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <title>Planning du personnel — Offert par HORENOVA TECH</title>
 <meta name="description" content="Outil gratuit offert aux clients Horenova : composez le planning hebdomadaire de votre équipe, avec photo, rôle et horaires de chaque employé. Tout s'enregistre sur votre ordinateur.">
 <style>
@@ -145,7 +147,7 @@ tfoot td b{color:var(--cream)}
   td.today{background:transparent}
 }
 </style>
-</head>
+<style>.hn-logo{height:38px;width:auto;display:block;flex:none}</style></head>
 <body>
 
 <div class="print-head">
@@ -156,7 +158,7 @@ tfoot td b{color:var(--cream)}
 <header class="topbar">
   <div class="wrap">
     <div>
-      <a class="brand" href="index.html"><span class="mark">H</span><span>HORENOVA <strong>PLANNING<span class="dot">.</span></strong></span> <span class="free-badge">OFFERT PAR HORENOVA TECH</span></a>
+      <a class="brand" href="index.html"><img class="hn-logo" src="assets/logo-horenova.png" alt="Horenova"><span>HORENOVA <strong>PLANNING<span class="dot">.</span></strong></span> <span class="free-badge">OFFERT PAR HORENOVA TECH</span></a>
       <p class="top-sub">Le planning hebdomadaire de votre équipe — offert aux clients Horenova. Tout s'enregistre automatiquement sur cet ordinateur.</p>
     </div>
     <div>
@@ -521,5 +523,7 @@ tfoot td b{color:var(--cream)}
   render();
 })();
 </script>
+<script src="assets/i18n-dict.js"></script>
+<script src="assets/i18n.js"></script>
 </body>
 </html>

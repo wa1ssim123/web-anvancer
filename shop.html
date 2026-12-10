@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>(function(){try{var l=localStorage.getItem('hn-lang');if(l&&l!=='fr'){document.documentElement.lang=l;if(l==='ar')document.documentElement.dir='rtl';document.documentElement.classList.add('hn-pre');setTimeout(function(){document.documentElement.classList.remove('hn-pre')},1600);}}catch(e){}})();</script>
+<style>html.hn-pre body{opacity:0!important}</style>
 <meta name="theme-color" content="#091117">
-<link rel="icon" href="data:,">
+<link rel="icon" type="image/x-icon" href="assets/favicon.ico"><link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <title>HORENOVA SHOP — L'expérience : sept pièces, sept mondes</title>
 <meta name="description" content="HORENOVA SHOP : une expérience immersive — sept pièces professionnelles de l'hospitalité, chacune dans son monde cinématographique. Vestes de chef, tabliers barista, service, réception, étage et accessoires. Concepts studio, prix sur demande.">
 <script>document.documentElement.classList.add('js');</script>
@@ -161,12 +163,12 @@ footer small{display:block;margin-top:1.6rem;color:#7e948a;line-height:1.7;font-
   .world-layer,.product-box img,.txt{transition-duration:.01s}
 }
 </style>
-</head>
+<style>.hn-logo{height:38px;width:auto;display:block;flex:none}</style></head>
 <body>
 
 <header>
   <a class="brand" href="index.html" aria-label="Horenova, retour à l'accueil">
-    <span class="mark">H</span><span>HORENOVA <strong>SHOP<span class="dot">.</span></strong></span>
+    <img class="hn-logo" src="assets/logo-horenova.png" alt="Horenova"><span>HORENOVA <strong>SHOP<span class="dot">.</span></strong></span>
   </a>
   <div class="head-right">
     <span class="shop-tag">L'expérience</span>
@@ -269,7 +271,7 @@ footer small{display:block;margin-top:1.6rem;color:#7e948a;line-height:1.7;font-
 <footer>
   <div class="wrap">
     <div class="foot">
-      <a class="brand" href="index.html"><span class="mark">H</span><span>HORENOVA <strong>SHOP<span class="dot">.</span></strong></span></a>
+      <a class="brand" href="index.html"><img class="hn-logo" src="assets/logo-horenova.png" alt="Horenova"><span>HORENOVA <strong>SHOP<span class="dot">.</span></strong></span></a>
       <nav>
         <a href="https://horenova.com/">Accueil</a>
         <a href="https://horenova.com/tech.html">Tech</a>
@@ -557,5 +559,7 @@ EXTRA.forEach(function(s){
 fillText(SCENES[0], 0);
 })();
 </script>
+<script src="assets/i18n-dict.js"></script>
+<script src="assets/i18n.js"></script>
 </body>
 </html>
