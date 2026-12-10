@@ -11,7 +11,7 @@
 :root{
   --ink:#0B120E; --ink2:#101B14; --panel:#14231A;
   --mint:#A8F3BB; --mint2:#5FC98A; --cream:#F4EDDC; --paper:#FBF8EF;
-  --brass:#C6A15B; --brass2:#E4C87F;
+  --brass:#C6A15B; --brass2:#E4C87F; --brass-tx:#7A5C1E;
   --txt:#1C2620; --mut:#5A6B60; --line:rgba(11,18,14,.12);
   --serif:Georgia,'Times New Roman',serif;
   --sans:'Inter',-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
@@ -24,7 +24,7 @@ a{text-decoration:none;color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15}
 .kick{font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--mint2)}
-.kick.gold{color:var(--brass)}
+.kick.gold{color:var(--brass-tx)}
 .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .15s ease,background .15s ease}
 .btn:hover{transform:translateY(-1px)}
 .btn-mint{background:var(--mint);color:var(--ink)}
@@ -75,7 +75,7 @@ section{padding:56px 0}
 /* Problème / réponse */
 .pains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .pain{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
-.pain .n{font-family:var(--serif);font-size:1.5rem;color:var(--brass)}
+.pain .n{font-family:var(--serif);font-size:1.5rem;color:var(--brass-tx)}
 .pain h3{font-size:1.12rem;margin:.4rem 0 .45rem}
 .pain p{font-size:.93rem;color:var(--mut)}
 .answer{margin-top:16px;background:var(--panel);color:var(--cream);border-radius:16px;padding:24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center}
@@ -116,11 +116,7 @@ section{padding:56px 0}
 .svc h3{font-size:1.15rem;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .svc p{font-size:.92rem;color:var(--mut);margin:.45rem 0 .8rem}
 .svc a.more{font-weight:700;font-size:.88rem;color:#1E7A46}
-.tag{font-family:var(--sans);font-size:.66rem;font-weight:800;letter-spacing:.08em;padding:.28rem .6rem;border-radius:999px;text-transform:uppercase;white-space:nowrap}
-.tag-free{background:#DFF7E6;color:#14663A}
-.tag-paid{background:#F7E8C8;color:#7A5510}
-.tag-quote{background:#E7E2F5;color:#463A75}
-.tag-soon{background:#E8E8E8;color:#555}
+.svc-wide{grid-column:1/-1}
 @media(max-width:900px){.services{grid-template-columns:1fr}}
 @media(max-width:520px){.svc{grid-template-columns:1fr}.svc img{aspect-ratio:16/9;min-height:0}}
 
@@ -293,54 +289,59 @@ footer{background:var(--ink);color:rgba(244,237,220,.7);border-top:1px solid rgb
   </div>
 </section>
 
-<!-- ============ 6 · SERVICES & TARIFS ============ -->
+<!-- ============ 6 · SERVICES ============ -->
 <section id="services">
   <div class="wrap">
     <div class="sec-head">
       <span class="kick gold">Tous les services, en clair</span>
-      <h2>Ce qui est gratuit, ce qui est payant — tout est écrit.</h2>
-      <p>Pas de surprise : chaque univers Horenova porte son étiquette. Le recrutement et les shifts sont ouverts à tous ; les services experts se chiffrent simplement, en dirhams ou sur devis.</p>
+      <h2>Neuf services, un seul univers — chacun expliqué simplement.</h2>
+      <p>Recruter, se former, s'équiper, vendre, accueillir : chaque service Horenova a un rôle précis dans la vie de votre établissement. Voici, concrètement, ce que chacun fait pour vous.</p>
     </div>
     <div class="services">
       <article class="svc"><img src="assets/prod-service-apron.webp" alt="Tablier de service professionnel" loading="lazy"><div class="in">
-        <h3>Offres d'emploi <span class="tag tag-free">Gratuit</span></h3>
-        <p>Déposez vos offres et consultez les opportunités par métier et par ville : cuisine, café, service, hôtellerie, ménage. Un mur d'offres vivant, pas une liste froide.</p>
+        <h3>Offres d'emploi</h3>
+        <p>Le mur des offres de l'hospitalité : votre établissement y dépose ses annonces, et les talents y consultent les postes par métier et par ville — cuisine, café, service, hôtellerie, ménage. Chacun voit les opportunités de son métier, sans chercher partout.</p>
         <a class="more" href="jobs.html">Voir les offres →</a></div></article>
 
       <article class="svc"><img src="assets/prod-hotel-polo.webp" alt="Tenue d'accueil hôtelière" loading="lazy"><div class="in">
-        <h3>Talents <span class="tag tag-free">Gratuit</span></h3>
-        <p>L'annuaire des professionnels disponibles, pensé comme un casting : métier, ville, langues et savoir-faire visibles immédiatement pour choisir le bon profil.</p>
+        <h3>Talents</h3>
+        <p>L'annuaire des professionnels de l'hospitalité, pensé comme un casting : pour chaque talent, le métier, la ville, les langues et les savoir-faire se voient immédiatement. Vous repérez le bon profil, et vous le contactez directement.</p>
         <a class="more" href="talents.html">Voir les talents →</a></div></article>
 
       <article class="svc"><img src="assets/prod-barista-apron.webp" alt="Tablier de barista" loading="lazy"><div class="in">
-        <h3>Shifts <span class="tag tag-free">Gratuit</span></h3>
-        <p>Publiez vos missions ponctuelles et trouvez un renfort qualifié pour quelques heures ; côté talents, choisissez un jour et prenez votre place.</p>
+        <h3>Shifts</h3>
+        <p>Les missions ponctuelles de la maison : vous publiez un besoin de quelques heures sur le Time Board, un talent qualifié choisit le jour et prend sa place. Le renfort arrive quand il faut — un service, un événement, un coup de feu.</p>
         <a class="more" href="shifts.html">Voir les shifts →</a></div></article>
 
       <article class="svc"><img src="assets/hero-academy.webp" alt="Horenova Academy, formation vidéo" loading="lazy"><div class="in">
-        <h3>Academy <span class="tag tag-paid">Payant · 200 DH</span></h3>
-        <p>Cinq parcours de formation vidéo — Service, Barista, Cuisine, Hygiène, Ménage hôtelier. Un seul accès au tarif de lancement de 200 DH ouvre l'ensemble des parcours, sur mobile, en AR · FR · EN.</p>
+        <h3>Academy</h3>
+        <p>L'école Horenova, sur mobile : cinq parcours de formation en vidéo — Service, Barista, Cuisine, Hygiène, Ménage hôtelier. On regarde, on comprend en AR · FR · EN, sous-titres inclus, on valide par quiz : les talents arrivent au poste déjà préparés.</p>
         <a class="more" href="academy.html">Voir les formations →</a></div></article>
 
       <article class="svc"><img src="assets/pos-terminal.webp" alt="Caisse tactile Horenova POS" loading="lazy"><div class="in">
-        <h3>Tech <span class="tag tag-quote">Sur devis</span></h3>
-        <p>Caisse tactile, gestion &amp; stock, menus NFC + QR, écran cuisine : un écosystème connecté, tarif sur devis personnalisé. Et le planning de votre équipe est <strong>offert</strong> avec Horenova Tech.</p>
+        <h3>Tech</h3>
+        <p>Les logiciels de la maison, connectés entre eux : caisse tactile pour encaisser, gestion et stock pour suivre vos produits, menus NFC + QR pour vos clients, écran cuisine pour les commandes. Et le planning de votre équipe se construit au même endroit, employé par employé, heure par heure.</p>
         <a class="more" href="tech.html">Découvrir Tech →</a></div></article>
 
       <article class="svc"><img src="assets/prod-chef-jacket.webp" alt="Veste de chef Horenova Shop" loading="lazy"><div class="in">
-        <h3>Shop <span class="tag tag-paid">Prix sur demande</span></h3>
-        <p>Tenues et accessoires professionnels pour chaque métier — vestes de chef, tabliers, tenues de service, d'accueil et d'étage. Prix sur demande, tailles et disponibilités confirmées avant commande.</p>
+        <h3>Shop</h3>
+        <p>Les tenues et accessoires de chaque métier : vestes de chef, tabliers de cuisine et de barista, tenues de service, d'accueil et d'étage, plateau et cloche. Chaque pièce se choisit par métier ; les tailles et disponibilités se confirment avec l'équipe Horenova avant la commande.</p>
         <a class="more" href="shop.html">Voir le Shop →</a></div></article>
 
       <article class="svc"><img src="assets/prod-cloche.webp" alt="Cloche de service, événementiel" loading="lazy"><div class="in">
-        <h3>NovaTicket <span class="tag tag-quote">Sur demande</span></h3>
+        <h3>NovaTicket</h3>
         <p>La billetterie de vos événements — gala, concert, festival, conférence : réservations, billets nominatifs, QR uniques, contrôle d'accès et encaissements sur place.</p>
         <a class="more" href="index.html">Découvrir NovaTicket →</a></div></article>
 
       <article class="svc"><img src="assets/erp-dashboard.webp" alt="Tableau de bord de gestion" loading="lazy"><div class="in">
-        <h3>Business <span class="tag tag-soon">Bientôt · accès pilote</span></h3>
-        <p>Le cockpit de l'établissement : caisse, stock, achats, fournisseurs, équipes et analyses réunis. Demandez un accès pilote pour votre restaurant ou votre hôtel.</p>
+        <h3>Business</h3>
+        <p>Le cockpit de l'établissement : caisse, stock, achats, fournisseurs, équipes et analyses réunis dans un seul tableau de bord. Vous voyez vos chiffres et votre maison d'un coup d'œil, pour décider vite, chaque jour.</p>
         <a class="more" href="business.html">Voir Business →</a></div></article>
+
+      <article class="svc svc-wide"><img src="assets/world-suite.webp" alt="Suite d'hôtel au Maroc, séjour et tourisme" loading="lazy"><div class="in">
+        <h3>Explore</h3>
+        <p>Le compagnon du voyageur au Maroc : un guide humain pour tout le séjour, un itinéraire construit selon les dates et les envies, des expériences locales, des conseils de sécurité et une assistance Horenova en cas de question. Le détail complet est dans la section Tourisme, juste en dessous.</p>
+        <a class="more" href="explore.html">Découvrir Explore →</a></div></article>
     </div>
   </div>
 </section>
