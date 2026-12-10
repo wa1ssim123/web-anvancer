@@ -5436,5 +5436,77 @@ window.HN_DICT = {
 "Comment fonctionne le matching ? | HORENOVA": [
 "How does matching work? | HORENOVA",
 "كيف تعمل المطابقة المهنية؟ | HORENOVA"
+],
+"NOVATICKET · <span>BILLET D’OR<\/span>": [
+"NOVATICKET · <span>GOLDEN TICKET<\/span>",
+"NOVATICKET · <span>التذكرة الذهبية<\/span>"
+],
+"GALAS ✦ CONCERTS ✦ FESTIVALS ✦ CONFÉRENCES ✦ BILLETS NOMINATIFS ✦ QR UNIQUE ✦": [
+"GALAS ✦ CONCERTS ✦ FESTIVALS ✦ CONFERENCES ✦ PERSONAL TICKETS ✦ UNIQUE QR ✦",
+"حفلات ✦ حفلات موسيقية ✦ مهرجانات ✦ مؤتمرات ✦ تذاكر اسمية ✦ رمز QR فريد ✦"
+],
+"À l’affiche": [
+"Now showing",
+"يُعرض الآن"
+],
+"Comment votre nuit se déroule": [
+"How your night unfolds",
+"كيف تسير ليلتك"
+],
+"Le programme de votre nuit": [
+"The programme of your night",
+"برنامج ليلتك"
+],
+"Découvrez l’affiche": [
+"Discover the bill",
+"اكتشف البرنامج"
+],
+"Choisissez l’événement qui fera votre nuit : gala, concert, festival ou conférence.": [
+"Choose the event that will make your night: gala, concert, festival or conference.",
+"اختر الفعالية التي ستصنع ليلتك: حفل، حفلة موسيقية، مهرجان أو مؤتمر."
+],
+"Réservez votre place": [
+"Book your seat",
+"احجز مكانك"
+],
+"Nom, téléphone, nombre de places : votre demande part directement chez l’équipe NovaTicket.": [
+"Name, phone, number of seats: your request goes straight to the NovaTicket team.",
+"الاسم، الهاتف، عدد الأماكن: يصل طلبك مباشرة إلى فريق نوفاتيكت."
+],
+"Recevez votre billet d’or": [
+"Receive your golden ticket",
+"استلم تذكرتك الذهبية"
+],
+"Après confirmation du paiement, votre billet nominatif vous est envoyé, avec son QR unique.": [
+"Once payment is confirmed, your personal ticket is sent to you, with its unique QR code.",
+"بعد تأكيد الدفع، تُرسل إليك تذكرتك الاسمية مع رمز QR الفريد الخاص بها."
+],
+"Entrez, la nuit commence": [
+"Step in, the night begins",
+"ادخل، تبدأ الليلة"
+],
+"À la porte, votre QR est scanné : le contrôle d’accès vous laisse entrer en un instant.": [
+"At the door, your QR is scanned: access control lets you in in a moment.",
+"عند الباب، يُمسح رمز QR الخاص بك: مراقبة الدخول تسمح لك بالمرور في لحظة."
+],
+"Chaque billet est une porte — la vôtre s’ouvre ici.": [
+"Every ticket is a door — yours opens here.",
+"كل تذكرة باب — وبابك يُفتح هنا."
+],
+"NovaTicket by Horenova · Maroc · <a href=\"/\">Horenova<\/a> · <span>Visuels d’ambiance générés pour Horenova<\/span>": [
+"NovaTicket by Horenova · Morocco · <a href=\"/\">Horenova<\/a> · <span>Atmosphere visuals generated for Horenova<\/span>",
+"NovaTicket من Horenova · المغرب · <a href=\"/\">Horenova<\/a> · <span>صور أجواء مُنتجة خصيصاً لهورينوفا<\/span>"
+],
+"Le serveur de billetterie démarre ou est indisponible. Réessayez.": [
+"The ticketing server is starting or unavailable. Please retry.",
+"خادم التذاكر قيد التشغيل أو غير متاح. حاول مجدداً."
+],
+"La réservation sera disponible après vérification des places.": [
+"Booking will be available after checking availability.",
+"سيكون الحجز متاحاً بعد التحقق من الأماكن."
+],
+"Réessayer": [
+"Retry",
+"إعادة المحاولة"
 ]
 };
