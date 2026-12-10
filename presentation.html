@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HORENOVA — Présentation · Emploi, recrutement et tourisme au Maroc</title>
+<meta name="description" content="Horenova connecte les établissements et les talents de l'hospitalité au Maroc : matching, shifts, formation, technologie, équipements, billetterie et tourisme.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0B120E; --ink2:#101B14; --panel:#14231A;
+  --mint:#A8F3BB; --mint2:#5FC98A; --cream:#F4EDDC; --paper:#FBF8EF;
+  --brass:#C6A15B; --brass2:#E4C87F;
+  --txt:#1C2620; --mut:#5A6B60; --line:rgba(11,18,14,.12);
+  --serif:Georgia,'Times New Roman',serif;
+  --sans:'Inter',-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--txt);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.55}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15}
+.kick{font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--mint2)}
+.kick.gold{color:var(--brass)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-mint{background:var(--mint);color:var(--ink)}
+.btn-gold{background:var(--brass);color:var(--ink)}
+.btn-ghost{background:transparent;border-color:rgba(244,237,220,.35);color:var(--cream)}
+.btn-dark{background:var(--ink);color:var(--cream)}
+.btn-line{background:transparent;border-color:var(--line);color:var(--txt)}
+
+/* ---------- Header ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(11,18,14,.96);border-bottom:1px solid rgba(168,243,187,.14)}
+.hbar{display:flex;align-items:center;gap:14px;padding:12px 0}
+.logo{font-family:var(--serif);font-size:1.25rem;letter-spacing:.14em;color:var(--cream);white-space:nowrap}
+.logo b{color:var(--brass2);font-weight:600}
+.hnav{display:flex;gap:18px;margin-left:auto;font-size:.85rem;font-weight:600;color:rgba(244,237,220,.85)}
+.hnav a:hover{color:var(--mint)}
+.hbtns{display:flex;gap:8px;margin-left:8px}
+.hbtn{padding:.5rem .95rem;border-radius:999px;font-size:.82rem;font-weight:700;white-space:nowrap}
+.hbtn-home{border:1px solid rgba(168,243,187,.45);color:var(--mint)}
+.hbtn-call{background:var(--mint);color:var(--ink)}
+@media(max-width:900px){.hnav{display:none}.hbtns{margin-left:auto}}
+@media(max-width:480px){.wrap{padding:0 14px}.hbar{gap:8px}.logo{font-size:1.02rem;letter-spacing:.06em}.hbtn{padding:.42rem .62rem;font-size:.76rem}.hbtns{gap:6px}}
+@media(max-width:374px){.hbtn-call{display:none}}
+
+/* ---------- Hero ---------- */
+.hero{background:radial-gradient(1100px 520px at 85% -10%,rgba(95,201,138,.20),transparent 60%),linear-gradient(180deg,var(--ink) 0%,var(--ink2) 100%);color:var(--cream)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:34px;align-items:center;padding:52px 0 46px}
+.hero h1{font-size:clamp(2rem,4.6vw,3.3rem);margin:.55rem 0 .8rem}
+.hero h1 em{font-style:italic;color:var(--mint)}
+.hero p.lead{font-size:1.06rem;color:rgba(244,237,220,.82);max-width:34rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hero-photo{border-radius:20px;overflow:hidden;border:1px solid rgba(168,243,187,.22);box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.universes{display:flex;flex-wrap:wrap;gap:8px;padding:0 0 30px}
+.universes a{font-size:.8rem;font-weight:700;padding:.45rem .85rem;border-radius:999px;border:1px solid rgba(244,237,220,.22);color:rgba(244,237,220,.9)}
+.universes a:hover{border-color:var(--mint);color:var(--mint)}
+.universes a b{color:var(--brass2);font-weight:700}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;padding:36px 0 30px}.hero-photo img{aspect-ratio:16/10}}
+
+/* ---------- Sections ---------- */
+section{padding:56px 0}
+.sec-head{max-width:46rem;margin-bottom:30px}
+.sec-head h2{font-size:clamp(1.6rem,3.4vw,2.3rem);margin:.5rem 0 .6rem}
+.sec-head p{color:var(--mut);font-size:1rem}
+.dark{background:var(--ink);color:var(--cream)}
+.dark .sec-head p{color:rgba(244,237,220,.75)}
+.alt{background:#F1EAD8}
+
+/* Problème / réponse */
+.pains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pain{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.pain .n{font-family:var(--serif);font-size:1.5rem;color:var(--brass)}
+.pain h3{font-size:1.12rem;margin:.4rem 0 .45rem}
+.pain p{font-size:.93rem;color:var(--mut)}
+.answer{margin-top:16px;background:var(--panel);color:var(--cream);border-radius:16px;padding:24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center}
+.answer h3{font-size:1.25rem;margin-bottom:.35rem}
+.answer p{color:rgba(244,237,220,.8);font-size:.95rem;max-width:42rem}
+@media(max-width:900px){.pains{grid-template-columns:1fr}.answer{grid-template-columns:1fr}}
+
+/* Étapes (matching & shifts) */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.step{background:rgba(244,237,220,.04);border:1px solid rgba(168,243,187,.16);border-radius:18px;overflow:hidden}
+.step img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.step .in{padding:20px}
+.step .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--mint);color:var(--ink);font-weight:800;font-size:.95rem;margin-bottom:.6rem}
+.step h3{font-size:1.12rem;margin-bottom:.4rem;color:var(--cream)}
+.step p{font-size:.92rem;color:rgba(244,237,220,.75)}
+.light .step{background:#fff;border-color:var(--line)}
+.light .step h3{color:var(--txt)}
+.light .step p{color:var(--mut)}
+.note{margin-top:18px;font-size:.95rem;color:rgba(244,237,220,.8);border-left:3px solid var(--brass);padding:.35rem 0 .35rem 14px;max-width:52rem}
+.light .note{color:var(--mut)}
+@media(max-width:900px){.steps{grid-template-columns:1fr}}
+
+/* Talents */
+.talents{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.talent{border-radius:16px;overflow:hidden;background:var(--ink2);border:1px solid rgba(168,243,187,.14)}
+.talent img{width:100%;aspect-ratio:3/3.4;object-fit:cover}
+.talent .in{padding:14px 16px 16px}
+.talent h3{color:var(--cream);font-size:1.02rem}
+.talent p{font-size:.82rem;color:rgba(244,237,220,.7);margin-top:.25rem}
+@media(max-width:1000px){.talents{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.talents{grid-template-columns:repeat(2,minmax(0,1fr))}.talent img{aspect-ratio:3/3}}
+
+/* Services */
+.services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:grid;grid-template-columns:180px minmax(0,1fr)}
+.svc img{width:100%;height:100%;object-fit:cover;min-height:170px}
+.svc .in{padding:18px 20px}
+.svc h3{font-size:1.15rem;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.svc p{font-size:.92rem;color:var(--mut);margin:.45rem 0 .8rem}
+.svc a.more{font-weight:700;font-size:.88rem;color:#1E7A46}
+.tag{font-family:var(--sans);font-size:.66rem;font-weight:800;letter-spacing:.08em;padding:.28rem .6rem;border-radius:999px;text-transform:uppercase;white-space:nowrap}
+.tag-free{background:#DFF7E6;color:#14663A}
+.tag-paid{background:#F7E8C8;color:#7A5510}
+.tag-quote{background:#E7E2F5;color:#463A75}
+.tag-soon{background:#E8E8E8;color:#555}
+@media(max-width:900px){.services{grid-template-columns:1fr}}
+@media(max-width:520px){.svc{grid-template-columns:1fr}.svc img{aspect-ratio:16/9;min-height:0}}
+
+/* Tourisme */
+.tour-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:start}
+.tour-photo{border-radius:20px;overflow:hidden;border:1px solid rgba(168,243,187,.2)}
+.tour-photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.tour-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tour-item{background:rgba(244,237,220,.05);border:1px solid rgba(168,243,187,.15);border-radius:14px;padding:16px}
+.tour-item h3{color:var(--cream);font-size:1rem;margin-bottom:.3rem}
+.tour-item p{font-size:.86rem;color:rgba(244,237,220,.72)}
+.cities{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.cities span{font-size:.8rem;font-weight:700;padding:.4rem .8rem;border-radius:999px;background:rgba(198,161,91,.16);color:var(--brass2);border:1px solid rgba(198,161,91,.35)}
+@media(max-width:900px){.tour-grid{grid-template-columns:1fr}.tour-list{grid-template-columns:1fr}}
+
+/* Pour qui + CTA */
+.who{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.who div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.who h3{font-size:1.02rem;margin-bottom:.3rem}
+.who p{font-size:.88rem;color:var(--mut)}
+@media(max-width:900px){.who{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.who{grid-template-columns:1fr}}
+.cta-final{background:radial-gradient(800px 400px at 50% -20%,rgba(95,201,138,.22),transparent 60%),var(--ink);color:var(--cream);text-align:center}
+.cta-final h2{font-size:clamp(1.7rem,3.6vw,2.5rem);margin-bottom:.6rem}
+.cta-final p{color:rgba(244,237,220,.8);max-width:38rem;margin:0 auto 22px}
+.cta-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+
+footer{background:var(--ink);color:rgba(244,237,220,.7);border-top:1px solid rgba(168,243,187,.14);padding:30px 0 36px;font-size:.88rem}
+.fbar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.flinks{display:flex;flex-wrap:wrap;gap:16px}
+.flinks a:hover{color:var(--mint)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="index.html">HORE<b>NOVA</b></a>
+    <nav class="hnav">
+      <a href="jobs.html">Offres</a><a href="shifts.html">Shifts</a><a href="talents.html">Talents</a>
+      <a href="academy.html">Academy</a><a href="tech.html">Tech</a><a href="shop.html">Shop</a><a href="explore.html">Explore</a>
+    </nav>
+    <div class="hbtns">
+      <a class="hbtn hbtn-home" href="index.html">← Accueil</a>
+      <a class="hbtn hbtn-call" href="tel:+212648377009">Nous appeler</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ 1 · HERO ============ -->
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="kick">Maroc · Restauration · Hôtellerie · Tourisme</span>
+        <h1>Le talent n'est pas une fiche. <em>C'est une scène.</em></h1>
+        <p class="lead">Horenova connecte les personnes qui font vivre l'hospitalité : trouver un emploi, recruter, travailler quelques heures, se former, s'équiper et évoluer — dans un seul univers.</p>
+        <div class="hero-cta">
+          <a class="btn btn-mint" href="#matching">Découvrir le matching</a>
+          <a class="btn btn-ghost" href="tel:+212648377009">☎ +212 648 377 009</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/hero-restaurant.webp" alt="Restaurant marocain haut de gamme, service en salle" fetchpriority="high">
+      </div>
+    </div>
+    <nav class="universes">
+      <a href="#matching"><b>◎</b> Matching — Emploi &amp; recrutement</a>
+      <a href="#shifts"><b>◷</b> Shifts — Missions &amp; extras</a>
+      <a href="#services"><b>✧</b> Academy — Formation</a>
+      <a href="#services"><b>◈</b> Tech — Logiciels</a>
+      <a href="#services"><b>▤</b> Shop — Équipements</a>
+      <a href="#services"><b>♛</b> NovaTicket — Billetterie</a>
+      <a href="#tourisme"><b>◉</b> Explore — Guides &amp; tourisme</a>
+    </nav>
+  </div>
+</div>
+
+<!-- ============ 2 · PROBLÈME → RÉPONSE ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kick gold">Le quotidien des établissements</span>
+      <h2>Recruter, remplacer, organiser : le temps part là où il ne devrait pas.</h2>
+      <p>Un service ne peut pas attendre. Quand un poste est vide, c'est toute la maison qui le ressent — en salle, en cuisine et aux yeux du client.</p>
+    </div>
+    <div class="pains">
+      <div class="pain"><div class="n">01</div><h3>Recruter prend des semaines</h3><p>Annonces dispersées, candidatures sans rapport avec le poste, entretiens qui n'aboutissent pas : trouver une personne qualifiée devient un travail à plein temps.</p></div>
+      <div class="pain"><div class="n">02</div><h3>Un absent désorganise le service</h3><p>Maladie, départ, coup de feu imprévu : il faut un renfort fiable pour quelques heures — pas dans dix jours, ce soir.</p></div>
+      <div class="pain"><div class="n">03</div><h3>Les équipes tournent trop</h3><p>Sans formation ni perspective, les bons éléments partent. Et chaque départ coûte un nouveau recrutement, une nouvelle adaptation.</p></div>
+    </div>
+    <div class="answer">
+      <div>
+        <h3>La réponse Horenova : un seul univers pour les gens de l'hospitalité.</h3>
+        <p>Des profils de talents pensés comme un casting professionnel, des offres et des shifts au même endroit, une academy qui forme aux gestes du métier, et les outils pour équiper et gérer la maison. L'humain avant l'algorithme : voir le métier dans la personne, puis la mettre en relation avec l'établissement qui la cherche.</p>
+      </div>
+      <a class="btn btn-gold" href="#services">Voir tous les services</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3 · MATCHING ============ -->
+<section class="dark" id="matching">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kick">Matching · Emploi &amp; recrutement</span>
+      <h2>Le matching : la bonne personne, au bon poste, sans y passer vos journées.</h2>
+      <p>Sur Horenova, un profil de talent n'est pas un CV froid : le métier, la ville, les langues et le savoir-faire se voient immédiatement. L'établissement décrit qui il cherche, la plateforme lui présente des talents qualifiés, il choisit et entre en contact.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <img src="assets/world-salle.webp" alt="Salle de restaurant prête pour le service" loading="lazy">
+        <div class="in"><span class="num">1</span><h3>Dites qui vous cherchez</h3><p>Déposez votre offre ou décrivez le poste : métier, ville, type de contrat. Cuisine, café, service, hôtellerie — chaque offre devient une scène à explorer pour les talents du métier concerné.</p></div>
+      </div>
+      <div class="step">
+        <img src="assets/matching-recrutement.webp" alt="Un gérant accueille un nouveau talent qualifié dans son restaurant" loading="lazy">
+        <div class="in"><span class="num">2</span><h3>Découvrez des talents qualifiés</h3><p>Parcourez les profils et les annonces des candidats disponibles : métier, ville, langues et savoir-faire visibles d'un coup d'œil, comme un casting professionnel — pas une liste de CV.</p></div>
+      </div>
+      <div class="step">
+        <img src="assets/world-lobby.webp" alt="Accueil d'hôtel, réception" loading="lazy">
+        <div class="in"><span class="num">3</span><h3>Choisissez et recrutez</h3><p>Vous repérez le talent qui correspond à votre maison, vous le contactez et vous l'embauchez. Le temps que vous passiez à chercher partout, vous le remettez dans votre établissement.</p></div>
+      </div>
+    </div>
+    <p class="note">Côté talents, c'est le même chemin en miroir : créez votre profil, montrez votre métier et vos savoir-faire, et soyez découvert par les établissements qui recrutent — au lieu d'attendre qu'une porte s'ouvre par hasard.</p>
+  </div>
+</section>
+
+<!-- ============ 4 · SHIFTS ============ -->
+<section class="light" id="shifts">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kick gold">Shifts · Missions ponctuelles &amp; extras</span>
+      <h2>Les shifts : un renfort qualifié, pour quelques heures, quand il le faut.</h2>
+      <p>Votre temps devient une opportunité : un shift, c'est une mission ponctuelle — un service, un événement, un coup de feu. L'établissement publie sa mission, un talent qualifié prend sa place, le travail est fait.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <img src="assets/world-cafe.webp" alt="Comptoir de café prêt pour un shift" loading="lazy">
+        <div class="in"><span class="num">1</span><h3>Publiez votre shift</h3><p>Un serveur absent, un banquet qui s'ajoute, une terrasse pleine ce week-end : décrivez la mission, le jour et le poste. Votre besoin apparaît sur le Time Board, l'agenda vivant des missions ponctuelles.</p></div>
+      </div>
+      <div class="step">
+        <img src="assets/formation-barista.webp" alt="Barista qualifié en poste" loading="lazy">
+        <div class="in"><span class="num">2</span><h3>Un talent prend sa place</h3><p>Les talents consultent les shifts par métier et par jour, et choisissent leur place. Quelques heures libres deviennent une expérience, un contact, une nouvelle porte.</p></div>
+      </div>
+      <div class="step">
+        <img src="assets/formation-service.webp" alt="Service en salle pendant un shift" loading="lazy">
+        <div class="in"><span class="num">3</span><h3>Le service est assuré</h3><p>Le talent se présente, le shift est réalisé, votre service reste au niveau que vos clients attendent — sans recruter en urgence ni surcharger votre équipe.</p></div>
+      </div>
+    </div>
+    <p class="note">Les shifts couvrent tous les métiers de la maison — y compris le ménage et l'entretien : agents de ménage, femmes et valets de chambre, gouvernantes d'étage, blanchisserie, nettoyage.</p>
+  </div>
+</section>
+
+<!-- ============ 5 · TALENTS & ACADEMY ============ -->
+<section class="dark" id="talents">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kick">Les talents qualifiés</span>
+      <h2>Des professionnels de chaque métier — et une academy qui les forme.</h2>
+      <p>Derrière chaque service, chaque cuisine, chaque chambre entretenue et chaque accueil, il y a une personne et un geste. Horenova réunit ces talents, et son Academy les forme aux gestes du métier, en vidéo, sur mobile.</p>
+    </div>
+    <div class="talents">
+      <div class="talent"><img src="assets/formation-cuisine.webp" alt="Cuisine professionnelle" loading="lazy"><div class="in"><h3>Cuisine</h3><p>Mise en place, poste organisé, dressage : les réflexes des pros.</p></div></div>
+      <div class="talent"><img src="assets/formation-service.webp" alt="Service en salle" loading="lazy"><div class="in"><h3>Service</h3><p>Accueil, plateau, commande : l'art du service, sans une goutte renversée.</p></div></div>
+      <div class="talent"><img src="assets/formation-barista.webp" alt="Barista" loading="lazy"><div class="in"><h3>Barista</h3><p>Du grain à la tasse : extraction équilibrée et lait texturé.</p></div></div>
+      <div class="talent"><img src="assets/world-lobby.webp" alt="Accueil et réception" loading="lazy"><div class="in"><h3>Accueil</h3><p>Réception et relation client : le premier visage de la maison.</p></div></div>
+      <div class="talent"><img src="assets/formation-menage.webp" alt="Ménage hôtelier" loading="lazy"><div class="in"><h3>Ménage hôtelier</h3><p>Chambres impeccables, méthode et régularité, étage après étage.</p></div></div>
+    </div>
+    <p class="note">Horenova Academy forme ces talents en mini masterclass vidéo — voir, comprendre (AR · FR · EN, sous-titres inclus), valider par quiz — pour que les établissements recrutent des personnes déjà préparées au poste. <a href="academy.html" style="color:var(--mint);font-weight:700">Découvrir l'Academy →</a></p>
+  </div>
+</section>
+
+<!-- ============ 6 · SERVICES & TARIFS ============ -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kick gold">Tous les services, en clair</span>
+      <h2>Ce qui est gratuit, ce qui est payant — tout est écrit.</h2>
+      <p>Pas de surprise : chaque univers Horenova porte son étiquette. Le recrutement et les shifts sont ouverts à tous ; les services experts se chiffrent simplement, en dirhams ou sur devis.</p>
+    </div>
+    <div class="services">
+      <article class="svc"><img src="assets/prod-service-apron.webp" alt="Tablier de service professionnel" loading="lazy"><div class="in">
+        <h3>Offres d'emploi <span class="tag tag-free">Gratuit</span></h3>
+        <p>Déposez vos offres et consultez les opportunités par métier et par ville : cuisine, café, service, hôtellerie, ménage. Un mur d'offres vivant, pas une liste froide.</p>
+        <a class="more" href="jobs.html">Voir les offres →</a></div></article>
+
+      <article class="svc"><img src="assets/prod-hotel-polo.webp" alt="Tenue d'accueil hôtelière" loading="lazy"><div class="in">
+        <h3>Talents <span class="tag tag-free">Gratuit</span></h3>
+        <p>L'annuaire des professionnels disponibles, pensé comme un casting : métier, ville, langues et savoir-faire visibles immédiatement pour choisir le bon profil.</p>
+        <a class="more" href="talents.html">Voir les talents →</a></div></article>
+
+      <article class="svc"><img src="assets/prod-barista-apron.webp" alt="Tablier de barista" loading="lazy"><div class="in">
+        <h3>Shifts <span class="tag tag-free">Gratuit</span></h3>
+        <p>Publiez vos missions ponctuelles et trouvez un renfort qualifié pour quelques heures ; côté talents, choisissez un jour et prenez votre place.</p>
+        <a class="more" href="shifts.html">Voir les shifts →</a></div></article>
+
+      <article class="svc"><img src="assets/hero-academy.webp" alt="Horenova Academy, formation vidéo" loading="lazy"><div class="in">
+        <h3>Academy <span class="tag tag-paid">Payant · 200 DH</span></h3>
+        <p>Cinq parcours de formation vidéo — Service, Barista, Cuisine, Hygiène, Ménage hôtelier. Un seul accès au tarif de lancement de 200 DH ouvre l'ensemble des parcours, sur mobile, en AR · FR · EN.</p>
+        <a class="more" href="academy.html">Voir les formations →</a></div></article>
+
+      <article class="svc"><img src="assets/pos-terminal.webp" alt="Caisse tactile Horenova POS" loading="lazy"><div class="in">
+        <h3>Tech <span class="tag tag-quote">Sur devis</span></h3>
+        <p>Caisse tactile, gestion &amp; stock, menus NFC + QR, écran cuisine : un écosystème connecté, tarif sur devis personnalisé. Et le planning de votre équipe est <strong>offert</strong> avec Horenova Tech.</p>
+        <a class="more" href="tech.html">Découvrir Tech →</a></div></article>
+
+      <article class="svc"><img src="assets/prod-chef-jacket.webp" alt="Veste de chef Horenova Shop" loading="lazy"><div class="in">
+        <h3>Shop <span class="tag tag-paid">Prix sur demande</span></h3>
+        <p>Tenues et accessoires professionnels pour chaque métier — vestes de chef, tabliers, tenues de service, d'accueil et d'étage. Prix sur demande, tailles et disponibilités confirmées avant commande.</p>
+        <a class="more" href="shop.html">Voir le Shop →</a></div></article>
+
+      <article class="svc"><img src="assets/prod-cloche.webp" alt="Cloche de service, événementiel" loading="lazy"><div class="in">
+        <h3>NovaTicket <span class="tag tag-quote">Sur demande</span></h3>
+        <p>La billetterie de vos événements — gala, concert, festival, conférence : réservations, billets nominatifs, QR uniques, contrôle d'accès et encaissements sur place.</p>
+        <a class="more" href="index.html">Découvrir NovaTicket →</a></div></article>
+
+      <article class="svc"><img src="assets/erp-dashboard.webp" alt="Tableau de bord de gestion" loading="lazy"><div class="in">
+        <h3>Business <span class="tag tag-soon">Bientôt · accès pilote</span></h3>
+        <p>Le cockpit de l'établissement : caisse, stock, achats, fournisseurs, équipes et analyses réunis. Demandez un accès pilote pour votre restaurant ou votre hôtel.</p>
+        <a class="more" href="business.html">Voir Business →</a></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7 · TOURISME ============ -->
+<section class="dark" id="tourisme">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kick">Explore · Tourisme</span>
+      <h2>Et pour le tourisme : un guide pour tout le séjour.</h2>
+      <p>Horenova Explore accompagne le voyageur avant, pendant et jusqu'au départ — et donne aux professionnels du tourisme des voyageurs mieux préparés, mieux guidés, plus sereins.</p>
+    </div>
+    <div class="tour-grid">
+      <div>
+        <div class="tour-photo"><img src="assets/guide-tourisme.webp" alt="Guide Horenova accompagnant des voyageurs dans la médina bleue de Chefchaouen" loading="lazy"></div>
+        <div class="cities"><span>Marrakech</span><span>Chefchaouen</span><span>Casablanca</span><span>Rabat</span><span>Fès</span><span>Tanger</span><span>Essaouira</span></div>
+      </div>
+      <div class="tour-list">
+        <div class="tour-item"><h3>◉ Guide Horenova</h3><p>Demandez un accompagnement humain selon vos dates, votre langue et vos envies : un guide affecté à votre séjour, pas un catalogue froid.</p></div>
+        <div class="tour-item"><h3>Itinéraire</h3><p>Construisez votre voyage à votre rythme : villes, durée et type d'expérience, dans une seule demande.</p></div>
+        <div class="tour-item"><h3>Expériences</h3><p>Gastronomie, artisanat, désert, océan, montagnes et vie locale : rencontrer le vrai Maroc, par les gens qui le font vivre.</p></div>
+        <div class="tour-item"><h3>Sécurité</h3><p>Anti-arnaques et bons réflexes : guides, taxis, paiements, médinas et situations à éviter — des conseils sérieux, appuyés sur des sources officielles.</p></div>
+        <div class="tour-item"><h3>Vérifier un prix</h3><p>Un doute avant de payer ? Envoyez le prix ou le service à vérifier plutôt que de vous fier à de faux tarifs.</p></div>
+        <div class="tour-item"><h3>Assistance</h3><p>Un point unique pour poser une question ou demander une aide Horenova non urgente pendant le séjour.</p></div>
+      </div>
+    </div>
+    <p class="note">Pour les pros du tourisme — guides, agences, maisons d'hôtes : Explore vous met en relation avec des voyageurs qui cherchent exactement ce que vous faites, et les talents de la plateforme font vivre vos expériences sur le terrain.</p>
+  </div>
+</section>
+
+<!-- ============ 8 · POUR QUI + CTA ============ -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kick gold">Pour qui ?</span>
+      <h2>Pour toutes les maisons qui vivent de l'accueil.</h2>
+    </div>
+    <div class="who">
+      <div><h3>Restaurants</h3><p>Brigades et salle au complet, renforts le soir même, équipes formées aux gestes du service.</p></div>
+      <div><h3>Cafés &amp; bars</h3><p>Baristas qualifiés, extras pour les week-ends, tenues et équipement du comptoir.</p></div>
+      <div><h3>Hôtels &amp; riads</h3><p>Accueil, étages et ménage hôtelier : des profils par métier, visibles comme un casting.</p></div>
+      <div><h3>Tourisme &amp; événementiel</h3><p>Guides pour les voyageurs, billetterie pour vos événements, talents pour vos expériences.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="wrap">
+    <span class="kick">Parlons de votre établissement</span>
+    <h2>Prêt à gagner du temps sur vos recrutements ?</h2>
+    <p>Matching, shifts, formation, technologie : dites-nous ce qui vous prend du temps aujourd'hui, on vous montre ce qu'Horenova peut en faire.</p>
+    <div class="cta-row">
+      <a class="btn btn-mint" href="tel:+212648377009">☎ Appeler le +212 648 377 009</a>
+      <a class="btn btn-gold" href="https://wa.me/212648377009?text=Bonjour%20Horenova%2C%20je%20veux%20une%20pr%C3%A9sentation%20pour%20mon%20%C3%A9tablissement." target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+      <a class="btn btn-ghost" href="index.html">← Retour à l'accueil</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fbar">
+    <a class="logo" href="index.html">HORE<b>NOVA</b></a>
+    <nav class="flinks">
+      <a href="jobs.html">Offres</a><a href="talents.html">Talents</a><a href="shifts.html">Shifts</a>
+      <a href="academy.html">Academy</a><a href="tech.html">Tech</a><a href="shop.html">Shop</a>
+      <a href="business.html">Business</a><a href="explore.html">Explore</a>
+    </nav>
+    <span>Maroc · +212 648 377 009 · hospitality, reimagined</span>
+  </div>
+</footer>
+
+</body>
+</html>
