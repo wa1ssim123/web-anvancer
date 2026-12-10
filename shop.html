@@ -1,14 +1,846 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#17191d"><link rel="icon" href="https://static.wixstatic.com/media/d0158d_15046d228f1e47f583745d092ef2c695~mv2.png"><link rel="manifest" href="/manifest.json"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/horenova-v12.css?v=explore-all-20261118-r2"><link rel="stylesheet" href="/shop-v17.css"><link rel="stylesheet" href="/horenova-shop-atelier-20261113.css"><title>HORENOVA Shop — Équipements pour l'hospitalité</title><meta name="description" content="Découvrez les tenues de cuisine, service, accueil, ménage et housekeeping dans le Shop HORENOVA."><link rel="canonical" href="https://horenova.com/shop.html"><meta property="og:type" content="website"><meta property="og:site_name" content="HORENOVA"><meta property="og:title" content="HORENOVA Shop — Équipements pour l'hospitalité"><meta property="og:description" content="Découvrez les tenues de cuisine, service, accueil, ménage et housekeeping dans le Shop HORENOVA."><meta property="og:url" content="https://horenova.com/shop.html"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/horenova-shop-mobile-clean.css?v=shopfix-20261123-r1"><link rel="stylesheet" href="/shop-wardrobe-premium.css?v=13"></head><body data-hn12="shop">
-<header id="hn12Top" class="hn12-top"><a class="hn12-logo" href="/index.html"><img src="https://static.wixstatic.com/media/d0158d_15046d228f1e47f583745d092ef2c695~mv2.png" alt="Horenova"></a><nav class="hn12-nav"><a href="/jobs.html">Offres</a><a href="/shifts.html">Shifts</a><a href="/talents.html">Talents</a><a href="/academy.html">Academy</a><a class="active" href="/shop.html">Shop</a><a href="/explore.html">Maroc</a></nav><div class="hn12-actions"><a href="/favorites.html">♡</a><a class="profile" href="/account.html">Mon espace</a><button type="button" class="hn12-menu" id="menuBtn">☰</button></div></header>
-<div class="hn12-panel" id="mobileMenu" hidden><a href="/jobs.html">Offres <span>↗</span></a><a href="/shifts.html">Shifts <span>↗</span></a><a href="/talents.html">Talents <span>↗</span></a><a href="/academy.html">Academy <span>↗</span></a><a href="/shop.html">Shop <span>↗</span></a><a class="explore-main" href="/explore.html">Explore Touriste <span>◉</span></a><div class="hn15-tourist-title">HORENOVA EXPLORE · TOUT LE SÉJOUR</div><div class="hn15-tourist-grid"><a href="/explore-guide.html">Guide séjour</a><a href="/explore-safety.html">Sécurité / anti-arnaques</a><a href="/explore-prices.html">Vérifier un prix</a><a href="/explore-itinerary.html">Itinéraire</a><a href="/explore-experiences.html">Expériences</a><a href="/explore-help.html">Assistance</a></div><a href="/account.html">Mon espace <span>↗</span></a><a class="wide" href="/recruit.html">Je recrute ↗</a></div>
-<a href="/index.html" class="hn-shop-exit" aria-label="Quitter le Shop et revenir à l’accueil">← Sortir du Shop</a><style>.hn-shop-exit{position:fixed;right:clamp(12px,3vw,28px);top:calc(90px + env(safe-area-inset-top,0px));z-index:2147483000;display:flex;align-items:center;justify-content:center;min-height:44px;padding:11px 17px;border:1px solid rgba(255,255,255,.45);border-radius:999px;background:rgba(13,17,23,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff!important;font:700 13px/1.2 Inter,system-ui,sans-serif;text-decoration:none!important;box-shadow:0 8px 25px rgba(0,0,0,.36);transition:background .2s,transform .2s}.hn-shop-exit:hover,.hn-shop-exit:focus-visible{background:#ff6b2c;transform:translateY(-2px)}@media(max-width:600px){.hn-shop-exit{top:calc(72px + env(safe-area-inset-top,0px));right:12px;font-size:12px;padding:10px 12px}}</style><main class="shop17-page shop17-revealed" id="shop17Main">
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#091117">
+<link rel="icon" href="data:,">
+<title>HORENOVA SHOP — Tenues & accessoires professionnels pour l'hospitalité</title>
+<meta name="description" content="HORENOVA SHOP : la collection de tenues professionnelles pour les métiers de l'hospitalité au Maroc — vestes de chef, tabliers barista et service, accueil, étage et accessoires pro. Concepts studio, prix sur demande.">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+:root{
+  --ink:#091117; --ink2:#0d181e; --panel:#101f24; --panel2:#13262b;
+  --pine:#142d31; --pine2:#183b37;
+  --line:rgba(245,230,199,.14); --line2:rgba(168,243,187,.18);
+  --cream:#f5e6c7; --paper:#f5f2ed; --muted:#a9bdb4; --muted2:#7e948a;
+  --mint:#a8f3bb; --sage:#9fc4aa; --gold:#e2ac5e; --gold2:#f3d6b9; --ember:#ff8750;
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --rad:22px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--mint);color:var(--ink)}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.04}
+h1 em,h2 em{font-style:italic;color:var(--cream)}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--mint)}
+.eyebrow .led{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px var(--mint);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.sec-label{font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--sage)}
+.wrap{width:min(1240px,92vw);margin:0 auto}
+html.js .reveal{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+html.js .reveal.in{opacity:1;transform:none}
 
-<section id="hx-showroom" class="hx-showroom" aria-label="Collection interactive des uniformes professionnels"></section>
+/* ---------- Header ---------- */
+header{position:fixed;inset:0 0 auto 0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem min(4vw,2.4rem);background:linear-gradient(180deg,rgba(9,17,23,.92),rgba(9,17,23,.55) 70%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.brand{display:flex;align-items:center;gap:.6rem;font-size:1.05rem;letter-spacing:.14em}
+.brand .mark{width:34px;height:34px;border:1px solid var(--line);border-radius:10px;display:grid;place-items:center;font-family:var(--serif);color:var(--cream);background:rgba(20,45,49,.6)}
+.brand strong{color:var(--cream)}
+.brand .dot{color:var(--mint)}
+nav.main{display:flex;gap:1.35rem;font-size:.86rem;color:var(--muted)}
+nav.main a{padding:.3rem 0;border-bottom:1px solid transparent;transition:.3s;white-space:nowrap}
+nav.main a:hover,nav.main a.on{color:var(--cream);border-color:var(--mint)}
+.head-actions{display:flex;align-items:center;gap:.7rem}
+.home-btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--pine2);border:1px solid var(--line2);color:var(--cream);border-radius:999px;padding:.55rem 1.05rem;font-size:.85rem;font-weight:600;transition:.3s;white-space:nowrap}
+.home-btn:hover{border-color:var(--mint);transform:translateY(-1px)}
+@media(max-width:1080px){nav.main{display:none}}
 
-<nav class="shop17-filterbar" aria-label="Catégories Shop"><button class="active" data-shop-filter="ALL">ALL</button><button data-shop-filter="CHEF">CHEF</button><button data-shop-filter="BARISTA">BARISTA</button><button data-shop-filter="SERVICE">SERVICE</button><button data-shop-filter="ACCUEIL">ACCUEIL</button><button data-shop-filter="ÉTAGE">MÉNAGE · HOUSEKEEPING</button></nav>
-<section id="products"><div class="shop17-shophead"><h2>Une tenue pour chaque métier.</h2><p>9 tenues professionnelles · Service, barista, cuisine, accueil et ménage. Concepts studio : couleurs et dos simulés, disponibilités à confirmer.</p></div><div class="shop17-grid" id="shop17Grid"></div></section><div class="hn-shop-tail"><div><strong>HORENOVA TECH</strong><p>Équipez aussi votre établissement : logiciels, caisse et menus NFC.</p></div><a href="/tech.html" class="hn-shop-tail-link">Découvrir HORENOVA Tech ↗</a></div>
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:.6rem;border-radius:999px;padding:.95rem 1.7rem;font-size:.95rem;border:1px solid transparent;transition:.35s;font-weight:600}
+.btn.main{background:var(--cream);color:var(--ink)}
+.btn.main:hover{background:var(--mint);transform:translateY(-2px)}
+.btn.ghost{border-color:var(--line);color:var(--cream);background:rgba(9,17,23,.35)}
+.btn.ghost:hover{border-color:var(--cream);transform:translateY(-2px)}
+.btn.gold{background:linear-gradient(120deg,var(--gold),var(--gold2));color:#241703}
+.btn.gold:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(226,172,94,.35)}
+.btn.small{padding:.62rem 1.15rem;font-size:.85rem}
+.btn.wa{background:#1faa55;color:#04160b}
+.btn.wa:hover{background:var(--mint);transform:translateY(-2px)}
 
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:8.5rem 0 0;overflow:hidden}
+.hero-media{position:absolute;inset:0;z-index:0}
+.hero-media img{width:100%;height:100%;object-fit:cover}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,17,23,.66) 0%,rgba(9,17,23,.30) 34%,rgba(9,17,23,.82) 78%,var(--ink) 100%)}
+.hero-grain{position:absolute;inset:0;z-index:1;opacity:.5;background-image:radial-gradient(rgba(245,230,199,.06) 1px,transparent 1px);background-size:26px 26px;pointer-events:none}
+.hero-float{position:absolute;z-index:1;right:min(6vw,7rem);bottom:9rem;height:min(62vh,600px);filter:drop-shadow(0 44px 34px rgba(0,0,0,.6));animation:floaty 8s ease-in-out infinite;opacity:.96}
+.hero-content{position:relative;z-index:2;width:min(1240px,92vw);margin:0 auto}
+.hero h1{font-size:clamp(2.9rem,7.2vw,6rem);max-width:12ch;margin:1.2rem 0 1.1rem}
+.hero p.lead{max-width:54ch;color:#dfe9e2;font-size:clamp(1rem,1.5vw,1.2rem);line-height:1.65}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.hero-badges span{border:1px solid var(--line);border-radius:999px;padding:.42rem .9rem;font-size:.78rem;letter-spacing:.12em;color:var(--cream);background:rgba(9,17,23,.45);backdrop-filter:blur(6px)}
+.hero-foot{position:relative;z-index:2;width:min(1240px,92vw);margin:3.2rem auto 0;display:flex;gap:2.4rem;flex-wrap:wrap;padding:1.1rem 0 1.6rem;border-top:1px solid var(--line);font-size:.74rem;letter-spacing:.3em;color:var(--muted)}
+.hero-foot b{color:var(--mint);font-weight:600}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-.4deg)}50%{transform:translateY(-16px) rotate(.4deg)}}
+@media(max-width:900px){.hero-content{order:1}.hero-float{position:relative;right:auto;bottom:auto;height:250px;margin:1.8rem auto 0;order:2}.hero-foot{order:3}}
 
+/* ---------- Marquee ---------- */
+.marquee{border-block:1px solid var(--line);padding:1rem 0;overflow:hidden;background:var(--ink2)}
+.marquee-track{display:flex;gap:3.2rem;width:max-content;animation:scrollx 30s linear infinite;font-family:var(--serif);font-size:1.05rem;color:var(--sage);white-space:nowrap}
+.marquee-track i{color:var(--gold);font-style:normal}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+
+/* ---------- Collection head + filters ---------- */
+.collection{padding:6rem 0 1rem}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:2.6rem}
+.section-head h2{font-size:clamp(2rem,4.6vw,3.6rem);margin-top:1rem}
+.section-head p{color:var(--muted);max-width:40ch;line-height:1.65}
+.filters{position:sticky;top:0;z-index:55;background:rgba(9,17,23,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-block:1px solid var(--line);padding:.75rem 0}
+.filters .row{display:flex;gap:.55rem;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:0 min(4vw,2.4rem)}
+.filters .row::-webkit-scrollbar{display:none}
+.fbtn{flex:0 0 auto;border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:999px;padding:.55rem 1.15rem;font-size:.84rem;letter-spacing:.14em;font-weight:600;transition:.3s}
+.fbtn:hover{color:var(--cream);border-color:var(--cream)}
+.fbtn.on{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.fcount{text-align:center;color:var(--muted2);font-size:.82rem;letter-spacing:.18em;margin-top:1.1rem;text-transform:uppercase}
+
+/* ---------- World dividers ---------- */
+.world-band{position:relative;margin:4.6rem 0 0;border-radius:28px;overflow:hidden;border:1px solid var(--line);min-height:210px;display:flex;align-items:flex-end;padding:2rem clamp(1.4rem,4vw,3rem)}
+.world-band .bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.55}
+.world-band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,17,23,.88) 8%,rgba(9,17,23,.35) 55%,rgba(9,17,23,.15)),linear-gradient(0deg,rgba(9,17,23,.75),transparent 60%)}
+.world-band .wb-in{position:relative;z-index:2}
+.world-band .wb-in .sec-label{color:var(--mint)}
+.world-band h3{font-size:clamp(1.9rem,4vw,3rem);margin-top:.55rem}
+.world-band p{color:#dfe9e2;max-width:52ch;line-height:1.6;margin-top:.5rem;font-size:.95rem}
+
+/* ---------- Product stage ---------- */
+.product{display:grid;grid-template-columns:1.05fr 1fr;gap:3.2rem;align-items:center;padding:3.4rem 0;border-top:1px solid var(--line)}
+.product:nth-child(even of .product){direction:rtl}
+.product:nth-child(even of .product)>*{direction:ltr}
+.stage{position:relative;border-radius:28px;overflow:hidden;border:1px solid var(--line);min-height:540px;display:flex;align-items:flex-end;justify-content:center;background:#0a1418;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.stage .world{position:absolute;inset:-14% 0;background-size:cover;background-position:center;opacity:.5;transform:translateY(var(--py,0px));will-change:transform}
+.stage::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(9,17,23,.72) 0%,transparent 38%),radial-gradient(120% 90% at 50% 0%,transparent 55%,rgba(9,17,23,.5));pointer-events:none}
+.stage .halo{position:absolute;z-index:1;width:72%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(168,243,187,.22),rgba(226,172,94,.10) 46%,transparent 70%);top:6%;left:50%;transform:translateX(-50%)}
+.stage .tilt{position:relative;z-index:2;display:flex;justify-content:center;width:100%;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.stage .prod{max-height:470px;width:auto;max-width:84%;margin-bottom:2.4rem;filter:drop-shadow(0 36px 30px rgba(0,0,0,.55));animation:floaty 7.5s ease-in-out infinite}
+.product:nth-child(odd of .product) .stage .prod{animation-delay:-3.2s}
+.stage .p-tag{position:absolute;top:1rem;left:1rem;z-index:3;background:rgba(9,17,23,.72);backdrop-filter:blur(6px);border:1px solid var(--line2);color:var(--mint);font-size:.7rem;letter-spacing:.26em;padding:.45rem .8rem;border-radius:999px;text-transform:uppercase}
+.stage .p-num{position:absolute;top:.85rem;right:1.2rem;z-index:3;font-family:var(--serif);color:var(--gold2);font-size:1rem;letter-spacing:.2em}
+.product .num{font-family:var(--serif);color:var(--gold);font-size:1.05rem;letter-spacing:.2em}
+.product h3{font-size:clamp(1.8rem,3.4vw,2.7rem);margin:.7rem 0 .9rem}
+.product .cat{font-size:.72rem;letter-spacing:.3em;color:var(--sage);text-transform:uppercase}
+.product p.desc{color:var(--muted);line-height:1.7;max-width:52ch}
+.product ul.feats{list-style:none;margin:1.3rem 0 1.4rem;display:grid;gap:.55rem}
+.product ul.feats li{display:flex;gap:.6rem;color:#dfe9e2;font-size:.94rem}
+.product ul.feats li::before{content:"✦";color:var(--gold);font-size:.8rem;margin-top:.15rem}
+.opt-label{font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted2);margin:1.1rem 0 .55rem}
+.swatches{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center}
+.sw{width:30px;height:30px;border-radius:50%;border:2px solid rgba(245,230,199,.25);padding:0;transition:.25s;flex:0 0 auto}
+.sw:hover{transform:scale(1.12)}
+.sw.on{border-color:var(--mint);transform:scale(1.15);box-shadow:0 0 0 3px rgba(168,243,187,.18)}
+.sw-name{font-size:.86rem;color:var(--cream);margin-left:.35rem}
+.sizes{display:flex;gap:.45rem;flex-wrap:wrap}
+.sizes span{border:1px solid var(--line);border-radius:9px;padding:.34rem .68rem;font-size:.8rem;color:var(--muted)}
+.product .price{font-size:.88rem;color:var(--gold2);letter-spacing:.06em;margin:1.4rem 0 1.2rem}
+.product .price b{color:var(--gold)}
+.product .cta-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.product.hide,.world-band.hide{display:none}
+@media(max-width:900px){
+  .product{grid-template-columns:1fr;gap:1.7rem;padding:2.5rem 0}
+  .stage{min-height:430px}
+  .stage .prod{max-height:360px}
+  .world-band{min-height:180px}
+}
+
+/* ---------- Process / honesty ---------- */
+.process{padding:6rem 0 2rem}
+.process .grid{display:grid;grid-template-columns:1.1fr 1.6fr;gap:3rem;align-items:start}
+.process h2{font-size:clamp(2rem,4.4vw,3.4rem);margin-top:1rem}
+.flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:stretch;gap:1rem}
+.flow .step{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--rad);padding:1.5rem 1.3rem;transition:.35s}
+.flow .step:hover{border-color:var(--line2);transform:translateY(-4px)}
+.flow .step b{font-family:var(--serif);font-size:1.7rem;color:var(--gold);display:block}
+.flow .step strong{display:block;margin:.5rem 0 .4rem;font-size:1.02rem;color:var(--cream)}
+.flow .step p{font-size:.88rem;color:var(--muted);line-height:1.55}
+.flow .arrow{align-self:center;color:var(--mint);font-size:1.4rem}
+.process .note{margin-top:1.6rem;color:var(--muted);max-width:72ch;line-height:1.65;font-size:.95rem}
+@media(max-width:900px){.process .grid{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.flow .arrow{transform:rotate(90deg);justify-self:center}}
+
+/* ---------- CTA band ---------- */
+.cta-band{padding:5.5rem 0 6rem}
+.cta-card{position:relative;border-radius:30px;overflow:hidden;border:1px solid var(--line2);padding:clamp(2.2rem,5vw,4rem);background:linear-gradient(150deg,var(--pine2),var(--panel) 60%)}
+.cta-card h2{font-size:clamp(2rem,4.6vw,3.4rem);max-width:16ch}
+.cta-card p{color:var(--muted);max-width:56ch;line-height:1.65;margin-top:1rem}
+.cta-card .row{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem}
+
+/* ---------- Footer ---------- */
+footer{border-top:1px solid var(--line);padding:3rem 0 2.4rem;background:var(--ink2)}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+.foot nav{display:flex;gap:1.5rem;flex-wrap:wrap;font-size:.88rem;color:var(--muted)}
+.foot nav a:hover{color:var(--cream)}
+footer small{display:block;margin-top:1.8rem;color:var(--muted2);line-height:1.6;font-size:.8rem;max-width:90ch}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  html.js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body id="top">
+
+<header>
+  <a class="brand" href="index.html"><span class="mark">H</span><span>HORENOVA <strong>SHOP<span class="dot">.</span></strong></span></a>
+  <nav class="main" aria-label="Navigation principale">
+    <a href="jobs.html">Offres</a>
+    <a href="shifts.html">Shifts</a>
+    <a href="talents.html">Talents</a>
+    <a href="academy.html">Academy</a>
+    <a href="shop.html" class="on">Shop</a>
+    <a href="explore.html">Explore</a>
+    <a href="account.html">Mon espace</a>
+  </nav>
+  <div class="head-actions">
+    <a class="home-btn" href="index.html">← Accueil</a>
+  </div>
+</header>
+
+<main>
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-media"><img src="assets/world-salle.webp" alt="Salle de restaurant haut de gamme au Maroc" fetchpriority="high"></div>
+    <div class="hero-grain"></div>
+    <img class="hero-float" src="assets/prod-chef-jacket.webp" alt="Veste de chef Executive Horenova, présentée en lévitation">
+    <div class="hero-content">
+      <span class="eyebrow"><span class="led"></span> HORENOVA SHOP / L'ATELIER DES MÉTIERS</span>
+      <h1>Chaque métier a <em>sa tenue.</em></h1>
+      <p class="lead">Une collection pensée comme un défilé : vestes de chef, tabliers de barista, tenues de service, d'accueil et d'étage — chaque pièce présentée dans son univers, prête à habiller vos équipes avec la même exigence qu'une grande maison.</p>
+      <div class="hero-buttons">
+        <a class="btn main" href="#collection">Découvrir la collection ↓</a>
+        <a class="btn ghost" href="https://wa.me/212648377009?text=Bonjour%20Horenova%20Shop%2C%20je%20souhaite%20des%20informations%20sur%20la%20collection%20de%20tenues%20professionnelles." target="_blank" rel="noopener">Demander sur WhatsApp ↗</a>
+      </div>
+      <div class="hero-badges">
+        <span>✦ 16 pièces</span><span>✦ 6 univers métiers</span><span>✦ Prix sur demande</span><span>✦ Tailles XS → XXL</span><span>✦ Broderie H personnalisable</span>
+      </div>
+    </div>
+    <div class="hero-foot">
+      <span><b>01</b> &nbsp;CHEF</span>
+      <span><b>02</b> &nbsp;BARISTA</span>
+      <span><b>03</b> &nbsp;SERVICE</span>
+      <span><b>04</b> &nbsp;ACCUEIL</span>
+      <span><b>05</b> &nbsp;MÉNAGE</span>
+      <span><b>06</b> &nbsp;ACCESSOIRES</span>
+    </div>
+  </section>
+
+  <!-- ================= MARQUEE ================= -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marqueeTrack">
+      <span>Vestes de chef <i>✦</i></span><span>Tabliers signature <i>✦</i></span><span>Tenues de service <i>✦</i></span><span>Accueil &amp; réception <i>✦</i></span><span>Étage &amp; ménage <i>✦</i></span><span>Accessoires professionnels <i>✦</i></span><span>Concepts studio Horenova <i>✦</i></span>
+    </div>
+  </div>
+
+  <!-- ================= COLLECTION ================= -->
+  <section class="collection" id="collection">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="sec-label">LA COLLECTION — 001 · 2026</span>
+          <h2>Des pièces pour<br><em>chaque moment du service.</em></h2>
+        </div>
+        <p>Parcourez les univers un à un, changez les coloris, comparez les coupes — puis demandez la pièce qui vous ressemble sur WhatsApp. Nous confirmons tailles, fabrication et disponibilités avant toute commande.</p>
+      </div>
+    </div>
+    <div class="filters" role="tablist" aria-label="Filtrer la collection par métier">
+      <div class="row" id="filterRow">
+        <button class="fbtn on" type="button" data-filter="TOUT">TOUT</button>
+        <button class="fbtn" type="button" data-filter="CHEF">CHEF</button>
+        <button class="fbtn" type="button" data-filter="BARISTA">BARISTA</button>
+        <button class="fbtn" type="button" data-filter="SERVICE">SERVICE</button>
+        <button class="fbtn" type="button" data-filter="ACCUEIL">ACCUEIL</button>
+        <button class="fbtn" type="button" data-filter="MENAGE">MÉNAGE</button>
+        <button class="fbtn" type="button" data-filter="ACCESSOIRES">ACCESSOIRES</button>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="fcount" id="filterCount" aria-live="polite"></p>
+      <div id="catalogue">
+        <div class="world-band reveal" data-world="CHEF">
+          <div class="bg" style="background-image:url('assets/world-cuisine.webp')"></div>
+          <div class="wb-in">
+            <span class="sec-label">Univers 01 — La cuisine</span>
+            <h3>La brigade <em>s'habille.</em></h3>
+            <p>Vestes croisées, toques et tabliers de cuisine : la précision du geste commence par la tenue.</p>
+          </div>
+        </div>
+        <article class="product reveal" data-cat="CHEF" data-colors="[[&quot;Blanc&quot;, &quot;#f8f5ef&quot;, &quot;none&quot;], [&quot;Noir&quot;, &quot;#151618&quot;, &quot;grayscale(1) brightness(.36) contrast(1.2)&quot;], [&quot;Charbon&quot;, &quot;#54565a&quot;, &quot;grayscale(1) brightness(.66)&quot;], [&quot;Sable&quot;, &quot;#b1a18b&quot;, &quot;sepia(.46) saturate(.7) brightness(.9)&quot;], [&quot;Olive&quot;, &quot;#8b8a65&quot;, &quot;sepia(.55) hue-rotate(21deg) saturate(.75) brightness(.95)&quot;]]">
+          <div class="stage">
+            <div class="world" style="background-image:url('assets/world-cuisine.webp')" data-parallax></div>
+            <div class="halo"></div>
+            <span class="p-tag">Chef · Cuisine</span>
+            <span class="p-num">N°01</span>
+            <div class="tilt" data-tilt><img class="prod" data-prodimg src="assets/prod-chef-jacket.webp" alt="Veste de Chef Executive — concept studio Horenova" loading="lazy"></div>
+          </div>
+          <div class="info">
+            <span class="num">01</span>
+            <h3>Veste de Chef Executive</h3>
+            <p class="cat">Chef · Cuisine · HORENOVA STUDIO</p>
+            <p class="desc">La pièce maîtresse de la collection : veste croisée blanche aux finitions noires, col officier et boutons contrastés, présentée sur son cintre en bois gravé H.</p>
+            <ul class="feats"><li>Double boutonnage croisé, boutons noirs contrastés</li><li>Col officier et liserés noirs</li><li>Poche de manche pour stylos et pinces</li><li>Broderie H dorée à la poitrine</li></ul>
+            <div class="opt-label">Coloris — <span class="sw-name" data-swname>Blanc</span></div>
+          <div class="swatches" data-swatches></div>
+            <div class="opt-label">Tailles</div>
+            <div class="sizes"><span>XS</span><span>S</span><span>M</span><span>L</span><span>XL</span><span>XXL</span></div>
+            <p class="price"><b>Prix sur demande</b> · Concept studio — disponibilité à confirmer</p>
+            <div class="cta-row">
+              <a class="btn wa small" data-wa data-name="Veste de Chef Executive" data-catname="Chef · Cuisine" href="https://wa.me/212648377009" target="_blank" rel="noopener">Demander sur WhatsApp ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="product reveal" data-cat="CHEF">
+          <div class="stage">
+            <div class="world" style="background-image:url('assets/world-cuisine.webp')" data-parallax></div>
+            <div class="halo"></div>
+            <span class="p-tag">Chef · Cuisine</span>
+            <span class="p-num">N°02</span>
+            <div class="tilt" data-tilt><img class="prod" data-prodimg src="assets/prod-toque.webp" alt="Toque de Chef Signature — concept studio Horenova" loading="lazy"></div>
+          </div>
+          <div class="info">
+            <span class="num">02</span>
+            <h3>Toque de Chef Signature</h3>
+            <p class="cat">Chef · Cuisine · HORENOVA STUDIO</p>
+            <p class="desc">La toque haute du chef, plis nets et bandeau brodé du H doré : la silhouette qui commande le respect dès l'entrée en cuisine.</p>
+            <ul class="feats"><li>Plis traditionnels, tenue impeccable</li><li>Bandeau brodé H en fil doré</li><li>Tissu léger et respirant</li><li>Fermeture ajustable</li></ul>
+            
+            <div class="opt-label">Tailles</div>
+            <div class="sizes"><span>TU</span></div>
+            <p class="price"><b>Prix sur demande</b> · Concept studio — disponibilité à confirmer</p>
+            <div class="cta-row">
+              <a class="btn wa small" data-wa data-name="Toque de Chef Signature" data-catname="Chef · Cuisine" href="https://wa.me/212648377009" target="_blank" rel="noopener">Demander sur WhatsApp ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="product reveal" data-cat="CHEF" data-colors="[[&quot;Charbon&quot;, &quot;#54565a&quot;, &quot;none&quot;], [&quot;Noir&quot;, &quot;#151618&quot;, &quot;brightness(.55)&quot;], [&quot;Olive&quot;, &quot;#6d6c4e&quot;, &quot;sepia(.5) hue-rotate(24deg) saturate(.8) brightness(.92)&quot;]]">
+          <div class="stage">
+            <div class="world" style="background-image:url('assets/world-cuisine.webp')" data-parallax></div>
+            <div class="halo"></div>
+            <span class="p-tag">Chef · Cuisine</span>
+            <span class="p-num">N°03</span>
+            <div class="tilt" data-tilt><img class="prod" data-prodimg src="assets/prod-apron-cuisine.webp" alt="Tablier de Cuisine à Bavette — concept studio Horenova" loading="lazy"></div>
+          </div>
+          <div class="info">
+            <span class="num">03</span>
+            <h3>Tablier de Cuisine à Bavette</h3>
+            <p class="cat">Chef · Cuisine · HORENOVA STUDIO</p>
+            <p class="desc">Le tablier de cuisine charbon à bavette : poche centrale fendue pour les ustensiles, bride de cou réglable, prêt pour les longues services.</p>
+            <ul class="feats"><li>Poche centrale fendue, accès rapide</li><li>Bride de cou ajustable</li><li>Toile épaisse, esprit atelier</li><li>Liens longs à nouer devant ou dos</li></ul>
+            <div class="opt-label">Coloris — <span class="sw-name" data-swname>Charbon</span></div>
+          <div class="swatches" data-swatches></div>
+            <div class="opt-label">Tailles</div>
+            <div class="sizes"><span>TU</span></div>
+            <p class="price"><b>Prix sur demande</b> · Concept studio — disponibilité à confirmer</p>
+            <div class="cta-row">
+              <a class="btn wa small" data-wa data-name="Tablier de Cuisine à Bavette" data-catname="Chef · Cuisine" href="https://wa.me/212648377009" target="_blank" rel="noopener">Demander sur WhatsApp ↗</a>
+            </div>
+          </div>
+        </article>
+        <div class="world-band reveal" data-world="BARISTA">
+          <div class="bg" style="background-image:url('assets/world-cafe.webp')"></div>
+          <div class="wb-in">
+            <span class="sec-label">Univers 02 — Le café</span>
+            <h3>Derrière le comptoir, <em>l'allure compte.</em></h3>
+            <p>Tabliers aux brides cuir et outils de précision pour les artisans du café.</p>
+          </div>
+        </div>
+        <article class="product reveal" data-cat="BARISTA" data-colors="[[&quot;Espresso&quot;, &quot;#312b28&quot;, &quot;none&quot;], [&quot;Noir&quot;, &quot;#151718&quot;, &quot;grayscale(1) brightness(.73)&quot;], [&quot;Olive&quot;, &quot;#51523b&quot;, &quot;sepia(.3) hue-rotate(36deg) saturate(.77) brightness(1.05)&quot;]]">
+          <div class="stage">
+            <div class="world" style="background-image:url('assets/world-cafe.webp')" data-parallax></div>
+            <div class="halo"></div>
+            <span class="p-tag">Barista · Café</span>
+            <span class="p-num">N°04</span>
+            <div class="tilt" data-tilt><img class="prod" data-prodimg src="assets/prod-barista-apron.webp" alt="Tablier Barista Signature — concept studio Horenova" loading="lazy"></div>
+          </div>
+          <div class="info">
+            <span class="num">04</span>
+            <h3>Tablier Barista Signature</h3>
+            <p class="cat">Barista · Café · HORENOVA STUDIO</p>
+            <p class="desc">Le tablier du barista : toile espresso profonde, brides effet cuir et serviette de service à la hanche — l'uniforme des comptoirs qui ont du style.</p>
+            <ul class="feats"><li>Brides effet cuir, boucles métal</li><li>Poche à serviette intégrée</li><li>Toile dense, finitions couture sellier</li><li>Broderie H dorée</li></ul>
+            <div class="opt-label">Coloris — <span class="sw-name" data-swname>Espresso</span></div>
+          <div class="swatches" data-swatches></div>
+            <div class="opt-label">Tailles</div>
+            <div class="sizes"><span>TU</span></div>
+            <p class="price"><b>Prix sur demande</b> · Concept studio — disponibilité à confirmer</p>
+            <div class="cta-row">
+              <a class="btn wa small" data-wa data-name="Tablier Barista Signature" data-catname="Barista · Café" href="https://wa.me/212648377009" target="_blank" rel="noopener">Demander sur WhatsApp ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="product reveal" data-cat="BARISTA">
+          <div class="stage">
+            <div class="world" style="background-image:url('assets/world-cafe.webp')" data-parallax></div>
+            <div class="halo"></div>
+            <span class="p-tag">Barista · Café</span>
+            <span class="p-num">N°05</span>
+            <div class="tilt" data-tilt><img class="prod" data-prodimg src="assets/prod-kit-barista.webp" alt="Kit Barista — Pichet, Tamper & Porte-filtre — concept studio Horenova" loading="lazy"></div>
+          </div>
+          <div class="info">
+            <span class="num">05</span>
+            <h3>Kit Barista — Pichet, Tamper & Porte-filtre</h3>
+            <p class="cat">Barista · Café · HORENOVA STUDIO</p>
+            <p class="desc">Le trio de précision du barista : pichet à lait inox, tamper laiton et porte-filtre professionnel, pour des extractions dignes d'une carte signature.</p>
+            <ul class="feats"><li>Pichet inox, bec de précision latte art</li><li>Tamper laiton, base plate calibrée</li><li>Porte-filtre professionnel chromé</li><li>Présentation coffret atelier</li></ul>
+            
+            <div class="opt-label">Tailles</div>
+            <div class="sizes"><span>TU</span></div>
+            <p class="price"><b>Prix sur demande</b> · Concept studio — disponibilité à confirmer</p>
+            <div class="cta-row">
+              <a class="btn wa small" data-wa data-name="Kit Barista — Pichet, Tamper & Porte-filtre" data-catname="Barista · Café" href="https://wa.me/212648377009" target="_blank" rel="noopener">Demander sur WhatsApp ↗</a>
+            </div>
+          </div>
+        </article>
+        <div class="world-band reveal" data-world="SERVICE">
+          <div class="bg" style="background-image:url('assets/world-salle.webp')"></div>
+          <div class="wb-in">
+            <span class="sec-label">Univers 03 — La salle</span>
+            <h3>Le service, <em>en représentation.</em></h3>
+            <p>Tabliers, gilets et linge impeccable : la salle est une scène, votre équipe en est la distribution.</p>
+          </div>
+        </div>
+        <article class="product reveal" data-cat="SERVICE" data-colors="[[&quot;Noir&quot;, &quot;#191b20&quot;, &quot;none&quot;], [&quot;Anthracite&quot;, &quot;#44484c&quot;, &quot;grayscale(.85) brightness(1.25)&quot;], [&quot;Espresso&quot;, &quot;#604436&quot;, &quot;sepia(.5) saturate(.75) brightness(1.02)&quot;]]">
+          <div class="stage">
+            <div class="world" style="background-image:url('assets/world-salle.webp')" data-parallax></div>
+            <div class="halo"></div>
+            <span class="p-tag">Service · Salle</span>
+            <span class="p-num">N°06</span>
+            <div class="tilt" data-tilt><img class="prod" data-prodimg src="assets/prod-service-apron.webp" alt="Tablier de Service Signature — concept studio Horenova" loading="lazy"></div>
+          </div>
+          <div class="info">
+            <span class="num">06</span>
+            <h3>Tablier de Service Signature</h3>
+            <p class="cat">Service · Salle · HORENOVA STUDIO</p>
+            <p class="desc">Tablier noir de service sur chemise blanche : boutons laiton, grande poche à carnet et stylo, nœud net à la taille — l'élégance discrète des grandes salles.</p>
+            <ul class="feats"><li>Grande poche à carnet et stylo</li><li>Boutons et boucles laiton</li><li>Nouage propre à la taille</li><li>Broderie H dorée</li></ul>
+            <div class="opt-label">Coloris — <span class="sw-name" data-swname>Noir</span></div>
+          <div class="swatches" data-swatches></div>
+            <div class="opt-label">Tailles</div>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <p class="price"><b>Prix sur demande</b> · Concept studio — disponibilité à confirmer</p>
+            <div class="cta-row">
+              <a class="btn wa small" data-wa data-name="Tablier de Service Signature" data-catname="Service · Salle" href="https://wa.me/212648377009" target="_blank" rel="noopener">Demander sur WhatsApp ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="product reveal" data-cat="SERVICE">
+          <div class="stage">
+            <div class="world" style="background-image:url('assets/world-salle.webp')" data-parallax></div>
+            <div class="halo"></div>
+            <span class="p-tag">Service · Salle</span>
+            <span class="p-num">N°07</span>
+            <div class="tilt" data-tilt><img class="prod" data-prodimg src="assets/prod-service-vest.webp" alt="Gilet de Service — concept studio Horenova" loading="lazy"></div>
+          </div>
+          <div class="info">
+            <span class="num">07</span>
+            <h3>Gilet de Service</h3>
+            <p class="cat">Service · Salle · HORENOVA STUDIO</p>
+            <p class="desc">Le gilet de service noir, porté sur chemise : la ligne nette des maîtres d'hôtel et des sommeliers, du premier au dernier couvert.</p>
+            <ul class="feats"><li>Coupe ajustée, dos réglable</li><li>Poches passepoilées</li><li>Boutonnage sobre, esprit cérémonie</li><li>Se porte sur chemise blanche ou noire</li></ul>
+            
+            <div class="opt-label">Tailles</div>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span><span>XXL</span></div>
+            <p class="price"><b>Prix sur demande</b> · Concept studio — disponibilité à confirmer</p>
+            <div class="cta-row">
+              <a class="btn wa small" data-wa data-name="Gilet de Service" data-catname="Service · Salle" href="https://wa.me/212648377009" target="_blank" rel="noopener">Demander sur WhatsApp ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="product reveal" data-cat="SERVICE">
+          <div class="stage">
+            <div class="world" style="background-image:url('assets/world-salle.webp')" data-parallax></div>
+            <div class="halo"></div>
+            <span class="p-tag">Service · Salle</span>
+            <span class="p-num">N°08</span>
+            <div class="tilt" data-tilt><img class="prod" data-prodimg src="assets/prod-linge.webp" alt="Linge de Service — Serviettes & Torchons — concept studio Horenova" loading="lazy"></div>
+          </div>
+          <div class="info">
+            <span class="num">08</span>
+            <h3>Linge de Service — Serviettes & Torchons</h3>
+            <p class="cat">Service · Salle · HORENOVA STUDIO</p>
+            <p class="desc">Le linge de la salle : serviettes blanches aux liserés dorés, pliage net, prêtes pour le dressage des tables et le service des verres.</p>
+            <ul class="feats"><li>Coton peigné, liseré doré</li><li>Pliage hôtelier, tenue durable</li><li>Absorption pensée pour les verres</li><li>Lot atelier de 12 pièces</li></ul>
+            
+            <div class="opt-label">Tailles</div>
+            <div class="sizes"><span>Lot de 12</span></div>
+            <p class="price"><b>Prix sur demande</b> · Concept studio — disponibilité à confirmer</p>
+            <div class="cta-row">
+              <a class="btn wa small" data-wa data-name="Linge de Service — Serviettes & Torchons" data-catname="Service · Salle" href="https://wa.me/212648377009" target="_blank" rel="noopener">Demander sur WhatsApp ↗</a>
+            </div>
+          </div>
+        </article>
+        <div class="world-band reveal" data-world="ACCUEIL">
+          <div class="bg" style="background-image:url('assets/world-lobby.webp')"></div>
+          <div class="wb-in">
+            <span class="sec-label">Univers 04 — Le lobby</span>
+            <h3>La première impression <em>se porte.</em></h3>
+            <p>Blazers et polos d'accueil pensés pour les réceptions d'hôtels et de résidences.</p>
+          </div>
+        </div>
+        <article class="product reveal" data-cat="ACCUEIL">
+          <div class="stage">
+            <div class="world" style="background-image:url('assets/world-lobby.webp')" data-parallax></div>
+            <div class="halo"></div>
+            <span class="p-tag">Accueil · Réception</span>
+            <span class="p-num">N°09</span>
+            <div class="tilt" data-tilt><img class="prod" data-prodimg src="assets/prod-reception-blazer.webp" alt="Blazer de Réception — concept studio Horenova" loading="lazy"></div>
+          </div>
+          <div class="info">
+            <span class="num">09</span>
+            <h3>Blazer de Réception</h3>
+            <p class="cat">Accueil · Réception · HORENOVA STUDIO</p>
+            <p class="desc">Le blazer sombre des équipes d'accueil : épaules nettes, tombé impeccable — la première poignée de main commence par la silhouette.</p>
+            <ul class="feats"><li>Coupe structurée, épaules nettes</li><li>Tissu infroissable esprit hôtellerie</li><li>Poches intérieures fonctionnelles</li><li>Broderie H discrète en option</li></ul>
+            
+            <div class="opt-label">Tailles</div>
+            <div class="sizes"><span>XS</span><span>S</span><span>M</span><span>L</span><span>XL</span><span>XXL</span></div>
+            <p class="price"><b>Prix sur demande</b> · Concept studio — disponibilité à confirmer</p>
+            <div class="cta-row">
+              <a class="btn wa small" data-wa data-name="Blazer de Réception" data-catname="Accueil · Réception" href="https://wa.me/212648377009" target="_blank" rel="noopener">Demander sur WhatsApp ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="product reveal" data-cat="ACCUEIL" data-colors="[[&quot;Ivoire&quot;, &quot;#efe9dc&quot;, &quot;none&quot;], [&quot;Noir&quot;, &quot;#17181a&quot;, &quot;grayscale(1) brightness(.4)&quot;], [&quot;Sauge&quot;, &quot;#9fc4aa&quot;, &quot;sepia(.35) hue-rotate(52deg) saturate(.65) brightness(1.02)&quot;]]">
+          <div class="stage">
+            <div class="world" style="background-image:url('assets/world-lobby.webp')" data-parallax></div>
+            <div class="halo"></div>
+            <span class="p-tag">Accueil · Réception</span>
+            <span class="p-num">N°10</span>
+            <div class="tilt" data-tilt><img class="prod" data-prodimg src="assets/prod-hotel-polo.webp" alt="Polo Hospitalité Ivoire — concept studio Horenova" loading="lazy"></div>
+          </div>
+          <div class="info">
+            <span class="num">10</span>
+            <h3>Polo Hospitalité Ivoire</h3>
+            <p class="cat">Accueil · Réception · HORENOVA STUDIO</p>
+            <p class="desc">Le polo ivoire des équipes d'accueil et de conciergerie : col net, maille respirante, l'allié des journées entières debout.</p>
+            <ul class="feats"><li>Maille piquée respirante</li><li>Col et manches à finitions nettes</li><li>Coupe unisexe</li><li>Broderie H à la poitrine</li></ul>
+            <div class="opt-label">Coloris — <span class="sw-name" data-swname>Ivoire</span></div>
+          <div class="swatches" data-swatches></div>
+            <div class="opt-label">Tailles</div>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span><span>XXL</span></div>
+            <p class="price"><b>Prix sur demande</b> · Concept studio — disponibilité à confirmer</p>
+            <div class="cta-row">
+              <a class="btn wa small" data-wa data-name="Polo Hospitalité Ivoire" data-catname="Accueil · Réception" href="https://wa.me/212648377009" target="_blank" rel="noopener">Demander sur WhatsApp ↗</a>
+            </div>
+          </div>
+        </article>
+        <div class="world-band reveal" data-world="MENAGE">
+          <div class="bg" style="background-image:url('assets/world-suite.webp')"></div>
+          <div class="wb-in">
+            <span class="sec-label">Univers 05 — Les étages</span>
+            <h3>L'art du détail, <em>en coulisses.</em></h3>
+            <p>Tuniques et vestes d'entretien : sobres, robustes, pensées pour durer service après service.</p>
+          </div>
+        </div>
+        <article class="product reveal" data-cat="MENAGE">
+          <div class="stage">
+            <div class="world" style="background-image:url('assets/world-suite.webp')" data-parallax></div>
+            <div class="halo"></div>
+            <span class="p-tag">Ménage · Étage</span>
+            <span class="p-num">N°11</span>
+            <div class="tilt" data-tilt><img class="prod" data-prodimg src="assets/prod-hk-tunic.webp" alt="Tunique d'Étage — concept studio Horenova" loading="lazy"></div>
+          </div>
+          <div class="info">
+            <span class="num">11</span>
+            <h3>Tunique d'Étage</h3>
+            <p class="cat">Ménage · Étage · HORENOVA STUDIO</p>
+            <p class="desc">La tunique d'étage grise : sobre, couvrante et pratique, pensée pour les femmes de chambre et valets qui font la réputation d'un hôtel.</p>
+            <ul class="feats"><li>Coupe couvrante et confortable</li><li>Poches utilitaires profondes</li><li>Tissu facile d'entretien</li><li>Finitions contrastées discrètes</li></ul>
+            
+            <div class="opt-label">Tailles</div>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span><span>XXL</span></div>
+            <p class="price"><b>Prix sur demande</b> · Concept studio — disponibilité à confirmer</p>
+            <div class="cta-row">
+              <a class="btn wa small" data-wa data-name="Tunique d'Étage" data-catname="Ménage · Étage" href="https://wa.me/212648377009" target="_blank" rel="noopener">Demander sur WhatsApp ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="product reveal" data-cat="MENAGE">
+          <div class="stage">
+            <div class="world" style="background-image:url('assets/world-suite.webp')" data-parallax></div>
+            <div class="halo"></div>
+            <span class="p-tag">Ménage · Étage</span>
+            <span class="p-num">N°12</span>
+            <div class="tilt" data-tilt><img class="prod" data-prodimg src="assets/prod-hk-jacket.webp" alt="Veste & Tunique d'Entretien — Studio Bleu — concept studio Horenova" loading="lazy"></div>
+          </div>
+          <div class="info">
+            <span class="num">12</span>
+            <h3>Veste & Tunique d'Entretien — Studio Bleu</h3>
+            <p class="cat">Ménage · Étage · HORENOVA STUDIO</p>
+            <p class="desc">Le concept bleu profond de la collection entretien : veste professionnelle et tunique sable contrastée, poches utilitaires et lignes nettes.</p>
+            <ul class="feats"><li>Veste bleu profond, esprit premium</li><li>Tunique sable contrastée assortie</li><li>Poches utilitaires multiples</li><li>Concept de collection coordonnée</li></ul>
+            
+            <div class="opt-label">Tailles</div>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <p class="price"><b>Prix sur demande</b> · Concept studio — disponibilité à confirmer</p>
+            <div class="cta-row">
+              <a class="btn wa small" data-wa data-name="Veste & Tunique d'Entretien — Studio Bleu" data-catname="Ménage · Étage" href="https://wa.me/212648377009" target="_blank" rel="noopener">Demander sur WhatsApp ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="product reveal" data-cat="MENAGE">
+          <div class="stage">
+            <div class="world" style="background-image:url('assets/world-suite.webp')" data-parallax></div>
+            <div class="halo"></div>
+            <span class="p-tag">Ménage · Étage</span>
+            <span class="p-num">N°13</span>
+            <div class="tilt" data-tilt><img class="prod" data-prodimg src="assets/prod-hk-duo.webp" alt="Collection Entretien — Duo Hôtel — concept studio Horenova" loading="lazy"></div>
+          </div>
+          <div class="info">
+            <span class="num">13</span>
+            <h3>Collection Entretien — Duo Hôtel</h3>
+            <p class="cat">Ménage · Étage · HORENOVA STUDIO</p>
+            <p class="desc">Le duo coordonné pour les équipes d'étage : veste bleu pétrole pour les valets, tunique beige pour les femmes de chambre — une seule image, deux métiers.</p>
+            <ul class="feats"><li>Duo coordonné femme / valet</li><li>Palette bleu pétrole & beige</li><li>Coupes pensées pour le mouvement</li><li>Image d'équipe homogène</li></ul>
+            
+            <div class="opt-label">Tailles</div>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span><span>XXL</span></div>
+            <p class="price"><b>Prix sur demande</b> · Concept studio — disponibilité à confirmer</p>
+            <div class="cta-row">
+              <a class="btn wa small" data-wa data-name="Collection Entretien — Duo Hôtel" data-catname="Ménage · Étage" href="https://wa.me/212648377009" target="_blank" rel="noopener">Demander sur WhatsApp ↗</a>
+            </div>
+          </div>
+        </article>
+        <div class="world-band reveal" data-world="ACCESSOIRES">
+          <div class="bg" style="background-image:url('assets/world-atelier.webp')"></div>
+          <div class="wb-in">
+            <span class="sec-label">Univers 06 — L'atelier</span>
+            <h3>Les finitions <em>qui signent.</em></h3>
+            <p>Chaussures, plateau, kit d'accueil : les accessoires qui complètent la tenue et le geste.</p>
+          </div>
+        </div>
+        <article class="product reveal" data-cat="ACCESSOIRES">
+          <div class="stage">
+            <div class="world" style="background-image:url('assets/world-atelier.webp')" data-parallax></div>
+            <div class="halo"></div>
+            <span class="p-tag">Accessoires · Atelier</span>
+            <span class="p-num">N°14</span>
+            <div class="tilt" data-tilt><img class="prod" data-prodimg src="assets/prod-cloche.webp" alt="Plateau & Cloche de Service Inox — concept studio Horenova" loading="lazy"></div>
+          </div>
+          <div class="info">
+            <span class="num">14</span>
+            <h3>Plateau & Cloche de Service Inox</h3>
+            <p class="cat">Accessoires · Atelier · HORENOVA STUDIO</p>
+            <p class="desc">Le plateau rond et sa cloche inox à poignée laiton : le room service et les grandes tables méritent une entrée en scène.</p>
+            <ul class="feats"><li>Inox poli miroir</li><li>Poignée laiton massif</li><li>Plateau antidérapant assorti</li><li>Présentation room service & banquet</li></ul>
+            
+            <div class="opt-label">Tailles</div>
+            <div class="sizes"><span>Ø 30 cm</span><span>Ø 35 cm</span></div>
+            <p class="price"><b>Prix sur demande</b> · Concept studio — disponibilité à confirmer</p>
+            <div class="cta-row">
+              <a class="btn wa small" data-wa data-name="Plateau & Cloche de Service Inox" data-catname="Accessoires · Atelier" href="https://wa.me/212648377009" target="_blank" rel="noopener">Demander sur WhatsApp ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="product reveal" data-cat="ACCESSOIRES">
+          <div class="stage">
+            <div class="world" style="background-image:url('assets/world-atelier.webp')" data-parallax></div>
+            <div class="halo"></div>
+            <span class="p-tag">Accessoires · Atelier</span>
+            <span class="p-num">N°15</span>
+            <div class="tilt" data-tilt><img class="prod" data-prodimg src="assets/prod-kit-accueil.webp" alt="Kit d'Accueil Laiton & Cuir — concept studio Horenova" loading="lazy"></div>
+          </div>
+          <div class="info">
+            <span class="num">15</span>
+            <h3>Kit d'Accueil Laiton & Cuir</h3>
+            <p class="cat">Accessoires · Atelier · HORENOVA STUDIO</p>
+            <p class="desc">Le kit des réceptions soignées : badge laiton brossé, porte-cartes en cuir sombre et étiquette bagage gravée — les détails que les clients remarquent.</p>
+            <ul class="feats"><li>Badge laiton brossé personnalisable</li><li>Porte-cartes cuir véritable</li><li>Étiquette bagage gravée</li><li>Finition coordonnée avec la collection</li></ul>
+            
+            <div class="opt-label">Tailles</div>
+            <div class="sizes"><span>TU</span></div>
+            <p class="price"><b>Prix sur demande</b> · Concept studio — disponibilité à confirmer</p>
+            <div class="cta-row">
+              <a class="btn wa small" data-wa data-name="Kit d'Accueil Laiton & Cuir" data-catname="Accessoires · Atelier" href="https://wa.me/212648377009" target="_blank" rel="noopener">Demander sur WhatsApp ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="product reveal" data-cat="ACCESSOIRES">
+          <div class="stage">
+            <div class="world" style="background-image:url('assets/world-atelier.webp')" data-parallax></div>
+            <div class="halo"></div>
+            <span class="p-tag">Accessoires · Atelier</span>
+            <span class="p-num">N°16</span>
+            <div class="tilt" data-tilt><img class="prod" data-prodimg src="assets/prod-shoes.webp" alt="Chaussures Professionnelles Antidérapantes — concept studio Horenova" loading="lazy"></div>
+          </div>
+          <div class="info">
+            <span class="num">16</span>
+            <h3>Chaussures Professionnelles Antidérapantes</h3>
+            <p class="cat">Accessoires · Atelier · HORENOVA STUDIO</p>
+            <p class="desc">Les sabots de service en cuir noir mat : semelle antidérapante et assise rembourrée, pour tenir un service entier sans y penser.</p>
+            <ul class="feats"><li>Semelle antidérapante certifiée esprit pro</li><li>Cuir mat facile à nettoyer</li><li>Assise rembourrée anti-fatigue</li><li>Adaptées cuisine, salle et étage</li></ul>
+            
+            <div class="opt-label">Tailles</div>
+            <div class="sizes"><span>39</span><span>40</span><span>41</span><span>42</span><span>43</span><span>44</span><span>45</span></div>
+            <p class="price"><b>Prix sur demande</b> · Concept studio — disponibilité à confirmer</p>
+            <div class="cta-row">
+              <a class="btn wa small" data-wa data-name="Chaussures Professionnelles Antidérapantes" data-catname="Accessoires · Atelier" href="https://wa.me/212648377009" target="_blank" rel="noopener">Demander sur WhatsApp ↗</a>
+            </div>
+          </div>
+        </article>      </div><!-- #catalogue -->
+    </div>
+  </section>
+
+  <!-- ================= PROCESSUS ================= -->
+  <section class="process">
+    <div class="wrap">
+      <div class="grid">
+        <div class="reveal">
+          <span class="sec-label">HORENOVA SHOP / COMMENT ÇA MARCHE</span>
+          <h2>De la vitrine<br><em>à vos équipes.</em></h2>
+          <p class="note">Les pièces de cette page sont des <strong style="color:var(--cream)">concepts studio</strong> : visuels générés pour présenter la collection, couleurs et dos simulés. Aucun prix n'est affiché — chaque demande reçoit une proposition selon les quantités, les tailles et la personnalisation souhaitée. Tailles, fabrication et disponibilités sont confirmées avec vous avant toute commande.</p>
+        </div>
+        <div class="reveal">
+          <div class="flow">
+            <div class="step"><b>01</b><strong>Choisissez vos pièces</strong><p>Parcourez les univers, changez les coloris et repérez les coupes faites pour vos métiers.</p></div>
+            <div class="arrow">→</div>
+            <div class="step"><b>02</b><strong>Demandez sur WhatsApp</strong><p>Chaque pièce a son bouton : votre demande part avec son nom, prête à être lue par l'équipe Horenova.</p></div>
+            <div class="arrow">→</div>
+            <div class="step"><b>03</b><strong>Nous confirmons tout</strong><p>Disponibilités, tailles, délais et proposition détaillée — avant le moindre engagement de votre part.</p></div>
+          </div>
+          <p class="note">Vous équipez aussi votre établissement en technologie ? La caisse, la gestion et les menus NFC vivent dans <a href="tech.html" style="color:var(--mint);border-bottom:1px solid var(--line2)">HORENOVA TECH</a> — et le planning du personnel y est offert à nos clients.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="cta-band">
+    <div class="wrap">
+      <div class="cta-card reveal">
+        <span class="sec-label">UNE ÉQUIPE À HABILLER ?</span>
+        <h2>Habillons vos équipes <em>comme une grande maison.</em></h2>
+        <p>Restaurant, café, hôtel ou complexe : dites-nous vos métiers, vos effectifs et vos couleurs — nous composons la tenue complète de votre maison et vous la présentons avant fabrication.</p>
+        <div class="row">
+          <a class="btn gold" href="https://wa.me/212648377009?text=Bonjour%20Horenova%20Shop%2C%20je%20souhaite%20habiller%20mon%20%C3%A9quipe.%20Voici%20mes%20m%C3%A9tiers%20et%20effectifs%20%3A" target="_blank" rel="noopener">Composer la tenue de mon équipe ↗</a>
+          <a class="btn ghost" href="tel:+212648377009">+212 648 377 009</a>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
-<nav class="hn12-dock"><a href="/jobs.html"><b>⌕</b><span>Offres</span></a><a href="/shifts.html"><b>◷</b><span>Shifts</span></a><a href="/academy.html"><b>✦</b><span>Academy</span></a><a class="active" href="/shop.html"><b>◇</b><span>Shop</span></a><a href="/explore.html"><b>◉</b><span>Explore</span></a><a href="/account.html"><b>♙</b><span>Profil</span></a></nav>
-<script type="module" src="/mihna-global.js?v=stable-r10"></script><script src="/mobile-nav-v15.js?v=stable-r10" defer></script><script src="/shop-products-atelier-20261113.js?v=shop-mobile-clean-20261123-4" defer></script><script src="/horenova-wardrobe-atelier-20261113.js?v=wardrobe-r13" defer></script><script src="/pwa-register.js?v=wood-hanger-r13" defer></script><script defer src="/horenova-i18n.js?v=stable-r10"></script><script type="module" src="/member-navigation.js?v=r12"></script></body></html>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="index.html"><span class="mark">H</span><span>HORENOVA <strong>SHOP<span class="dot">.</span></strong></span></a>
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="jobs.html">Offres</a>
+        <a href="shifts.html">Shifts</a>
+        <a href="talents.html">Talents</a>
+        <a href="academy.html">Academy</a>
+        <a href="tech.html">Tech</a>
+        <a href="explore.html">Explore</a>
+      </nav>
+    </div>
+    <small>HORENOVA SHOP — Tenues et accessoires professionnels pour l'hospitalité au Maroc. Concepts studio : les visuels sont des illustrations générées pour présenter la collection ; couleurs et dos simulés, tailles, fabrication et disponibilités à confirmer pour chaque commande. Aucun prix affiché : prix sur demande. © 2026 Horenova.</small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* Reveal on scroll */
+  if("IntersectionObserver" in window && !reduced){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}})},{threshold:.1});
+    document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});
+  } else {
+    document.querySelectorAll(".reveal").forEach(function(el){el.classList.add("in")});
+  }
+
+  /* Marquee duplication */
+  var mt=document.getElementById("marqueeTrack");
+  if(mt) mt.innerHTML+=mt.innerHTML;
+
+  /* WhatsApp deep links (product name prefilled) */
+  document.querySelectorAll("[data-wa]").forEach(function(a){
+    var msg="Bonjour Horenova Shop, je souhaite des informations sur : "+a.dataset.name+" ("+a.dataset.catname+"). Prix et disponibilités, merci.";
+    a.href="https://wa.me/212648377009?text="+encodeURIComponent(msg);
+  });
+
+  /* Colorway switchers (studio colour simulations, same technique as the wardrobe) */
+  document.querySelectorAll("[data-colors]").forEach(function(card){
+    var colors;
+    try{ colors=JSON.parse(card.dataset.colors); }catch(e){ return; }
+    var box=card.querySelector("[data-swatches]"), nameEl=card.querySelector("[data-swname]"), img=card.querySelector("[data-prodimg]");
+    if(!box||!img) return;
+    colors.forEach(function(c,i){
+      var b=document.createElement("button");
+      b.type="button"; b.className="sw"+(i===0?" on":""); b.style.background=c[1];
+      b.setAttribute("aria-label","Coloris "+c[0]); b.title=c[0];
+      b.addEventListener("click",function(){
+        img.style.filter=c[2]==="none"?"":c[2];
+        box.querySelectorAll(".sw").forEach(function(x){x.classList.remove("on")});
+        b.classList.add("on");
+        if(nameEl) nameEl.textContent=c[0];
+      });
+      box.appendChild(b);
+    });
+  });
+
+  /* Filters */
+  var fbtns=document.querySelectorAll(".fbtn"),
+      cards=document.querySelectorAll("#catalogue .product"),
+      bands=document.querySelectorAll("#catalogue .world-band"),
+      countEl=document.getElementById("filterCount");
+  function applyFilter(f){
+    var shown=0;
+    cards.forEach(function(c){
+      var on=(f==="TOUT"||c.dataset.cat===f);
+      c.classList.toggle("hide",!on);
+      if(on){ shown++; c.classList.add("in"); }
+    });
+    bands.forEach(function(b){
+      var world=b.dataset.world, any=false;
+      cards.forEach(function(c){ if(c.dataset.world===undefined && c.dataset.cat===world && !c.classList.contains("hide")) any=true; });
+      b.classList.toggle("hide", f!=="TOUT" && !any);
+    });
+    if(countEl) countEl.textContent = f==="TOUT" ? shown+" pièces · 6 univers" : shown+" pièce"+(shown>1?"s":"")+" · "+f;
+  }
+  fbtns.forEach(function(b){
+    b.addEventListener("click",function(){
+      fbtns.forEach(function(x){x.classList.remove("on")});
+      b.classList.add("on");
+      applyFilter(b.dataset.filter);
+      document.getElementById("collection").scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"});
+    });
+  });
+  applyFilter("TOUT");
+
+  /* Parallax on world backdrops + gentle tilt (fine pointers, motion allowed) */
+  if(!reduced){
+    var layers=document.querySelectorAll("[data-parallax]"), ticking=false;
+    function parallax(){
+      var vh=window.innerHeight;
+      layers.forEach(function(el){
+        var r=el.parentElement.getBoundingClientRect();
+        if(r.bottom<0||r.top>vh) return;
+        var d=((r.top+r.height/2)-vh/2)*-0.045;
+        el.style.setProperty("--py", d.toFixed(1)+"px");
+      });
+      ticking=false;
+    }
+    window.addEventListener("scroll",function(){ if(!ticking){ ticking=true; requestAnimationFrame(parallax); } },{passive:true});
+    parallax();
+    if(window.matchMedia("(pointer: fine)").matches){
+      document.querySelectorAll("[data-tilt]").forEach(function(t){
+        var stage=t.closest(".stage"); if(!stage) return;
+        stage.addEventListener("pointermove",function(ev){
+          var r=stage.getBoundingClientRect(),
+              x=(ev.clientX-r.left)/r.width-.5, y=(ev.clientY-r.top)/r.height-.5;
+          t.style.transform="rotateY("+(x*5).toFixed(2)+"deg) rotateX("+(-y*5).toFixed(2)+"deg)";
+        });
+        stage.addEventListener("pointerleave",function(){ t.style.transform=""; });
+      });
+    }
+  }
+})();
+</script>
+</body>
+</html>

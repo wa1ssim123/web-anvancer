@@ -1,52 +1,473 @@
-<!doctype html><html lang="fr"><head>
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#091117">
+<link rel="icon" href="data:,">
+<title>HORENOVA ACADEMY — Formations vidéo aux métiers de l'hôtellerie et de la restauration</title>
+<meta name="description" content="HORENOVA Academy : des parcours de formation en vidéo — service, barista, cuisine, hygiène et ménage hôtelier — pensés pour le mobile, en AR / FR / EN, avec quiz et progression. Offre de lancement : 200 DH.">
+<style>
+:root{
+  --ink:#091117; --ink2:#0d181e; --panel:#101f24; --panel2:#13262b;
+  --pine:#142d31; --pine2:#183b37;
+  --line:rgba(245,230,199,.14); --line2:rgba(168,243,187,.18);
+  --cream:#f5e6c7; --paper:#f5f2ed; --muted:#a9bdb4; --muted2:#7e948a;
+  --mint:#a8f3bb; --sage:#9fc4aa; --gold:#e2ac5e; --gold2:#f3d6b9; --ember:#ff8750;
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --rad:22px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--ink);color:var(--paper);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--mint);color:var(--ink)}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.04}
+h1 em,h2 em{font-style:italic;color:var(--cream)}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--mint)}
+.eyebrow .led{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px var(--mint);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.sec-label{font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--sage)}
+.wrap{width:min(1240px,92vw);margin:0 auto}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
 
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#090b12"><link rel="icon" href="https://static.wixstatic.com/media/d0158d_15046d228f1e47f583745d092ef2c695~mv2.png">
-<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/horenova-v12.css?v=explore-all-20261118-r2"><link rel="stylesheet" href="/horenova-interior-v14.css">
-<title>HORENOVA Academy — Formation en hôtellerie et restauration</title><link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" href="https://static.wixstatic.com/media/d0158d_89c656dc5f6d487b8ec7c265133ddc1f~mv2.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="description" content="Explorez la formation et les métiers de l'hospitalité avec HORENOVA Academy, l'espace dédié aux compétences et à l'évolution professionnelle."><link rel="canonical" href="https://horenova.com/academy.html"><meta property="og:type" content="website"><meta property="og:site_name" content="HORENOVA"><meta property="og:title" content="HORENOVA Academy — Formation en hôtellerie et restauration"><meta property="og:description" content="Explorez la formation et les métiers de l'hospitalité avec HORENOVA Academy, l'espace dédié aux compétences et à l'évolution professionnelle."><meta property="og:url" content="https://horenova.com/academy.html"><meta name="twitter:card" content="summary_large_image"><script>document.documentElement.classList.add("hn-entry-active")</script><link rel="stylesheet" href="/horenova-entry.css?v=cinema-all-20261112-4"></head><body data-hn12="academy"><div id="hn-fullscreen-entry" class="hn-entry" role="dialog" aria-modal="true" aria-label="Entrer dans HORENOVA ACADÉMIE"><video class="hn-entry__video" src="https://video.wixstatic.com/video/d0158d_bb7977abc0eb4a0dad0971e78f4a7ecb/file" poster="https://static.wixstatic.com/media/d0158d_bb7977abc0eb4a0dad0971e78f4a7ecbf002.jpg" muted loop playsinline webkit-playsinline preload="auto" disablepictureinpicture aria-hidden="true"></video><button class="hn-entry__button" type="button">ACADÉMIE</button></div><header id="hn12Top" class="hn12-top">
-<a class="hn12-logo" href="/index.html"><img src="https://static.wixstatic.com/media/d0158d_15046d228f1e47f583745d092ef2c695~mv2.png" alt="Horenova"></a>
-<nav class="hn12-nav"><a class="" href="/jobs.html">Offres</a><a class="" href="/shifts.html">Shifts</a><a class="" href="/talents.html">Talents</a><a class="active" href="/academy.html">Academy</a><a class="" href="/shop.html">Shop</a><a class="" href="/explore.html">Maroc</a></nav>
-<div class="hn12-actions"><a href="/favorites.html">♡</a><a class="profile" href="/account.html">Mon espace</a><button type="button" class="hn12-menu" id="menuBtn">☰</button></div>
+/* ---------- Header ---------- */
+header{position:fixed;inset:0 0 auto 0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem min(4vw,2.4rem);background:linear-gradient(180deg,rgba(9,17,23,.92),rgba(9,17,23,.55) 70%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.brand{display:flex;align-items:center;gap:.6rem;font-size:1.05rem;letter-spacing:.14em}
+.brand .mark{width:34px;height:34px;border:1px solid var(--line);border-radius:10px;display:grid;place-items:center;font-family:var(--serif);color:var(--cream);background:rgba(20,45,49,.6)}
+.brand strong{color:var(--cream)}
+.brand .dot{color:var(--mint)}
+nav.main{display:flex;gap:1.4rem;font-size:.86rem;color:var(--muted)}
+nav.main a{padding:.3rem 0;border-bottom:1px solid transparent;transition:.3s}
+nav.main a:hover,nav.main a.on{color:var(--cream);border-color:var(--mint)}
+.head-actions{display:flex;align-items:center;gap:.7rem}
+.home-btn{display:inline-flex;align-items:center;gap:.45rem;background:rgba(9,17,23,.35);border:1px solid var(--line);color:var(--cream);border-radius:999px;padding:.55rem 1rem;font-size:.85rem;font-weight:600;white-space:nowrap;transition:.3s}
+.home-btn:hover{border-color:var(--mint);color:var(--mint)}
+.wa-btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--pine2);border:1px solid var(--line2);color:var(--cream);border-radius:999px;padding:.55rem 1rem;font-size:.85rem;font-weight:600;white-space:nowrap;transition:.3s}
+.wa-btn:hover{border-color:var(--mint)}
+@media(max-width:640px){.brand{font-size:.88rem;letter-spacing:.06em}.brand .mark{width:30px;height:30px}.home-btn{padding:.5rem .8rem;font-size:.8rem}.wa-btn{padding:.5rem .8rem;font-size:.8rem}header{padding:.8rem 4vw}}
+@media(max-width:900px){nav.main{display:none}}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:.6rem;border-radius:999px;padding:.95rem 1.7rem;font-size:.95rem;border:1px solid transparent;transition:.35s;font-weight:600;text-align:center}
+.btn.main{background:var(--cream);color:var(--ink)}
+.btn.main:hover{background:var(--mint);transform:translateY(-2px)}
+.btn.ghost{border-color:var(--line);color:var(--cream);background:rgba(9,17,23,.35)}
+.btn.ghost:hover{border-color:var(--cream);transform:translateY(-2px)}
+.btn.gold{background:linear-gradient(120deg,var(--gold),var(--gold2));color:#241703}
+.btn.gold:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(226,172,94,.35)}
+.btn.small{padding:.65rem 1.15rem;font-size:.85rem}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:8.5rem 0 0;overflow:hidden}
+.hero-media{position:absolute;inset:0;z-index:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:heroZoom 14s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,17,23,.62) 0%,rgba(9,17,23,.25) 34%,rgba(9,17,23,.8) 78%,var(--ink) 100%)}
+.hero-grain{position:absolute;inset:0;z-index:1;opacity:.5;background-image:radial-gradient(rgba(245,230,199,.06) 1px,transparent 1px);background-size:26px 26px;pointer-events:none}
+.hero-content{position:relative;z-index:2;width:min(1240px,92vw);margin:0 auto}
+.hero h1{font-size:clamp(2.7rem,7.2vw,6rem);max-width:14ch;margin:1.2rem 0 1.1rem}
+.hero p.lead{max-width:56ch;color:#dfe9e2;font-size:clamp(1rem,1.5vw,1.2rem);line-height:1.65}
+.hero p.lead b{color:var(--gold2)}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.hero-badges span{border:1px solid var(--line);border-radius:999px;padding:.42rem .9rem;font-size:.78rem;letter-spacing:.12em;color:var(--cream);background:rgba(9,17,23,.45);backdrop-filter:blur(6px)}
+.hero-foot{position:relative;z-index:2;width:min(1240px,92vw);margin:3.2rem auto 0;display:flex;gap:2.2rem;flex-wrap:wrap;padding:1.1rem 0 1.6rem;border-top:1px solid var(--line);font-size:.72rem;letter-spacing:.28em;color:var(--muted)}
+.hero-foot b{color:var(--mint);font-weight:600}
+
+/* ---------- Marquee ---------- */
+.marquee{border-block:1px solid var(--line);padding:1rem 0;overflow:hidden;background:var(--ink2)}
+.marquee-track{display:flex;gap:3.2rem;width:max-content;animation:scroll 30s linear infinite;font-family:var(--serif);font-size:1.05rem;color:var(--sage);white-space:nowrap}
+.marquee-track i{color:var(--gold);font-style:normal}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ---------- Method ---------- */
+.method{padding:6.5rem 0 1rem}
+.method .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr);gap:3rem;align-items:start}
+.method h2{font-size:clamp(2rem,4.4vw,3.4rem);margin-top:1rem}
+.method .intro{color:var(--muted);line-height:1.7;margin-top:1.1rem;max-width:52ch}
+.flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:stretch;gap:1rem}
+.flow .step{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--rad);padding:1.5rem 1.3rem;transition:.35s}
+.flow .step:hover{border-color:var(--line2);transform:translateY(-4px)}
+.flow .step b{font-family:var(--serif);font-size:1.7rem;color:var(--gold);display:block}
+.flow .step strong{display:block;margin:.5rem 0 .4rem;font-size:1.02rem;color:var(--cream)}
+.flow .step p{font-size:.88rem;color:var(--muted);line-height:1.55}
+.flow .arrow{align-self:center;color:var(--mint);font-size:1.4rem}
+@media(max-width:900px){.method .grid{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.flow .arrow{transform:rotate(90deg);justify-self:center}}
+
+/* ---------- Formations ---------- */
+.formations{padding:6rem 0 2rem}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:3.4rem}
+.section-head h2{font-size:clamp(2rem,4.6vw,3.6rem);margin-top:1rem}
+.section-head p{color:var(--muted);max-width:38ch;line-height:1.65}
+.formation{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:3.2rem;align-items:center;padding:3.4rem 0;border-top:1px solid var(--line)}
+.formation:nth-child(even of .formation){direction:rtl}
+.formation:nth-child(even of .formation)>*{direction:ltr}
+.formation .media{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.formation .media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.formation:hover .media img{transform:scale(1.045)}
+.formation .media .tag{position:absolute;top:1rem;left:1rem;background:rgba(9,17,23,.72);backdrop-filter:blur(6px);border:1px solid var(--line2);color:var(--mint);font-size:.7rem;letter-spacing:.26em;padding:.45rem .8rem;border-radius:999px}
+.formation .num{font-family:var(--serif);color:var(--gold);font-size:1.05rem;letter-spacing:.2em}
+.formation h3{font-size:clamp(1.8rem,3.4vw,2.7rem);margin:.7rem 0 .9rem}
+.formation .cat{font-size:.72rem;letter-spacing:.3em;color:var(--sage);text-transform:uppercase}
+.formation p.desc{color:var(--muted);line-height:1.7;max-width:52ch}
+.formation p.forwho{margin-top:1rem;color:#dfe9e2;font-size:.94rem;line-height:1.6}
+.formation p.forwho b{color:var(--gold2);font-weight:600}
+.formation ul.feats{list-style:none;margin:1.3rem 0 1.4rem;display:grid;gap:.55rem}
+.formation ul.feats li{display:flex;gap:.6rem;color:#dfe9e2;font-size:.94rem;line-height:1.5}
+.formation ul.feats li::before{content:"✦";color:var(--gold);flex:none}
+.formation .price-row{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.formation .price{font-family:var(--serif);font-size:1.5rem;color:var(--cream)}
+.formation .price small{display:block;font-family:var(--sans);font-size:.68rem;letter-spacing:.22em;color:var(--muted2);text-transform:uppercase;margin-top:.2rem}
+@media(max-width:900px){.formation{grid-template-columns:1fr;gap:1.6rem;padding:2.4rem 0}}
+
+/* ---------- Offer ---------- */
+.offer{padding:5rem 0}
+.offer-card{position:relative;overflow:hidden;border-radius:30px;padding:clamp(2rem,5vw,4rem);background:linear-gradient(150deg,#1a1409,#241a08 45%,#101f24);border:1px solid rgba(226,172,94,.4);text-align:center}
+.offer-card::before{content:"";position:absolute;inset:auto -20% -60% auto;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(226,172,94,.22),transparent 70%);pointer-events:none}
+.offer-card .kicker{font-size:.72rem;letter-spacing:.34em;color:var(--gold);text-transform:uppercase}
+.offer-card .amount{font-family:var(--serif);font-size:clamp(4rem,11vw,7.5rem);line-height:1;color:var(--cream);margin:1rem 0 .4rem}
+.offer-card .amount small{font-size:.32em;color:var(--gold2)}
+.offer-card h2{font-size:clamp(1.7rem,3.6vw,2.6rem)}
+.offer-card p{color:#d8cfba;line-height:1.7;max-width:56ch;margin:1.1rem auto 0}
+.offer-card p.note{color:var(--gold2);font-size:.9rem}
+.offer-card .hero-buttons{justify-content:center}
+
+/* ---------- Progression ---------- */
+.progression{padding:5rem 0 6rem}
+.progression .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:3.2rem;align-items:center}
+.progression .media{border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.progression .media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5;max-height:560px}
+.progression h2{font-size:clamp(2rem,4.4vw,3.4rem);margin-top:1rem}
+.progression p{color:var(--muted);line-height:1.7;margin-top:1.1rem;max-width:54ch}
+.soon{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.5rem 0 1.8rem}
+.soon span{border:1px dashed rgba(226,172,94,.55);color:var(--gold2);border-radius:999px;padding:.45rem .95rem;font-size:.8rem;letter-spacing:.08em}
+@media(max-width:900px){.progression .grid{grid-template-columns:1fr}}
+
+/* ---------- Final CTA ---------- */
+.final{padding:0 0 6rem}
+.final-card{border:1px solid var(--line2);border-radius:30px;padding:clamp(2rem,5vw,3.6rem);background:linear-gradient(160deg,var(--pine2),var(--panel));text-align:center}
+.final-card h2{font-size:clamp(1.9rem,4.4vw,3.2rem)}
+.final-card p{color:var(--muted);line-height:1.7;max-width:52ch;margin:1rem auto 0}
+.final-card .hero-buttons{justify-content:center}
+
+/* ---------- Footer ---------- */
+footer{border-top:1px solid var(--line);padding:3rem 0 2.4rem;background:var(--ink2)}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:1.6rem;flex-wrap:wrap}
+.foot nav{display:flex;gap:1.4rem;flex-wrap:wrap;font-size:.86rem;color:var(--muted)}
+.foot nav a:hover{color:var(--cream)}
+footer small{display:block;margin-top:1.8rem;color:var(--muted2);line-height:1.7;font-size:.8rem;max-width:90ch}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.001s !important;animation-iteration-count:1 !important;transition-duration:.001s !important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+  .marquee-track{animation:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="brand" href="#top"><span class="mark">H</span><span>HORENOVA <strong>ACADEMY<span class="dot">.</span></strong></span></a>
+  <nav class="main">
+    <a href="https://horenova.com/jobs.html">Offres</a>
+    <a href="https://horenova.com/shifts.html">Shifts</a>
+    <a href="https://horenova.com/talents.html">Talents</a>
+    <a class="on" href="https://horenova.com/academy.html">Academy</a>
+    <a href="https://horenova.com/shop.html">Shop</a>
+    <a href="https://horenova.com/explore.html">Explore</a>
+    <a href="https://horenova.com/account.html">Mon espace</a>
+  </nav>
+  <div class="head-actions">
+    <a class="home-btn" href="https://horenova.com/">← Accueil</a>
+    <a class="wa-btn" href="https://wa.me/212648377009?text=Bonjour%20Horenova%2C%20je%20veux%20r%C3%A9server%20ma%20place%20%C3%A0%20la%20HORENOVA%20Academy%20(offre%20de%20lancement%20200%20DH).%20Pouvez-vous%20m%27inscrire%20%3F" target="_blank" rel="noopener">S'inscrire</a>
+  </div>
 </header>
-<div class="hn12-panel" id="mobileMenu" hidden><a href="/jobs.html">Offres <span>↗</span></a><a href="/shifts.html">Shifts <span>↗</span></a><a href="/talents.html">Talents <span>↗</span></a><a href="/academy.html">Academy <span>↗</span></a><a href="/shop.html">Shop <span>↗</span></a><a class="explore-main" href="/explore.html">Explore Touriste <span>◉</span></a><div class="hn15-tourist-title">HORENOVA EXPLORE · TOUT LE SÉJOUR</div><div class="hn15-tourist-grid"><a href="/explore-guide.html">Guide séjour</a><a href="/explore-safety.html">Sécurité / anti-arnaques</a><a href="/explore-prices.html">Vérifier un prix</a><a href="/explore-itinerary.html">Itinéraire</a><a href="/explore-experiences.html">Expériences</a><a href="/explore-help.html">Assistance</a></div><a href="/account.html">Mon espace <span>↗</span></a><a class="wide" href="/recruit.html">Je recrute ↗</a></div>
-<main class="hn12-page v14-academy">
-<section class="v14-academy-hero">
-  <video muted loop playsinline poster="https://headless-tfcfvgrbhgw-xwassim04-1409.wix-site-host.com/assets/training.jpg"><source src="https://headless-tfcfvgrbhgw-xwassim04-1409.wix-site-host.com/assets/kitchen.mp4" type="video/mp4"></video>
-  <div class="shade"></div>
-  <div class="copy">
-    <span>HORENOVA ACADEMY · COURS EN MOUVEMENT</span>
-    <h1>Le métier<br><em>s’apprend en le voyant.</em></h1>
-    <p>Parcours de formation en service, café, cuisine, hygiène et entretien hôtelier. Accès payant à 200 DH lorsque les paiements seront activés.</p>
-    <a href="#cours" class="v14-cta">Voir les cours ↓</a>
-  </div>
-  <div class="floating-note"><b>04</b><small>parcours prévus</small><span>Service · Barista · Cuisine · Hygiène · Ménage hôtelier</span></div>
-</section>
 
-<section class="v14-academy-path" data-hn12-reveal>
-  <div class="path-copy"><span>COMMENT ÇA MARCHE</span><h2>Voir. Écouter.<br><em>Pratiquer.</em></h2><p>Chaque cours est pensé comme une mini masterclass mobile : vidéo en mouvement, audio déclenché par vous, sous-titres, puis mise en pratique.</p></div>
-  <div class="path-steps">
-    <article><b>01</b><strong>Regarder</strong><p>Une vraie situation de terrain.</p></article>
-    <article><b>02</b><strong>Comprendre</strong><p>Explication claire en AR / FR / EN.</p></article>
-    <article><b>03</b><strong>Valider</strong><p>Quiz métier et progression.</p></article>
-  </div>
-</section>
+<main id="top">
 
-<section id="cours" class="v14-courses" data-hn12-reveal>
-  <header><div><span>HORENOVA ACADEMY · FORMATION PROFESSIONNELLE</span><h2>Accès aux formations</h2></div><p>Les modules sont réservés aux membres inscrits à l'Academy.</p></header>
-  <div class="hn-academy-paywall" style="max-width:820px;margin:26px auto 50px;padding:36px;border-radius:28px;background:#141a20;color:#fff;border:1px solid rgba(255,255,255,.18);text-align:center">
-    <div style="font-weight:750;font-size:12px;letter-spacing:.18em;color:#f1bb7c">OFFRE DE LANCEMENT</div>
-    <div style="font-size:clamp(56px,10vw,98px);font-weight:800;margin:10px 0">200 <span style="font-size:27px">DH</span></div>
-    <h2 style="color:white;font-size:clamp(27px,4vw,42px)">HORENOVA Academy</h2>
-    <p style="color:#c9ccd0;line-height:1.65;max-width:540px;margin:12px auto 24px">Parcours prévus en Service, Barista, Cuisine, Hygiène et Ménage hôtelier. Accès après inscription et validation du paiement. Le paiement en ligne n'est pas encore activé.</p>
-    <p style="font-size:13px;color:#f5c28d">Réservation et paiement indisponibles actuellement — aucune somme n'est débitée.</p>
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero-media"><img src="assets/hero-academy.webp" alt="Formation en cuisine dans un restaurant élégant" fetchpriority="high"></div>
+  <div class="hero-grain"></div>
+  <div class="hero-content">
+    <span class="eyebrow"><span class="led"></span> Horenova Academy · Cours en mouvement</span>
+    <h1>Le métier <em>s'apprend en le voyant.</em></h1>
+    <p class="lead">Des parcours de formation en vidéo, pensés comme des mini masterclass à suivre sur votre téléphone : les gestes du <b>service</b>, du <b>barista</b>, de la <b>cuisine</b>, de l'<b>hygiène</b> et du <b>ménage hôtelier</b> — expliqués clairement, puis mis en pratique.</p>
+    <div class="hero-buttons">
+      <a class="btn gold" href="https://wa.me/212648377009?text=Bonjour%20Horenova%2C%20je%20veux%20r%C3%A9server%20ma%20place%20%C3%A0%20la%20HORENOVA%20Academy%20(offre%20de%20lancement%20200%20DH).%20Pouvez-vous%20m%27inscrire%20%3F" target="_blank" rel="noopener">Réserver ma place — 200 DH</a>
+      <a class="btn ghost" href="#formations">Voir les formations ↓</a>
+    </div>
+    <div class="hero-badges">
+      <span>100 % sur mobile</span>
+      <span>AR · FR · EN</span>
+      <span>Sous-titres inclus</span>
+      <span>Quiz &amp; progression</span>
+    </div>
+  </div>
+  <div class="hero-foot">
+    <span><b>05</b> PARCOURS</span>
+    <span>SERVICE</span>
+    <span>BARISTA</span>
+    <span>CUISINE</span>
+    <span>HYGIÈNE</span>
+    <span>MÉNAGE HÔTELIER</span>
   </div>
 </section>
 
-<section class="v14-academy-next" data-hn12-reveal>
-  <img src="https://headless-tfcfvgrbhgw-xwassim04-1409.wix-site-host.com/assets/chef-action.jpg" alt="">
-  <div><span>PROGRESSION</span><h2>Le prochain niveau<br><em>se construit sur le terrain.</em></h2><p>De nouveaux parcours sont envisagés : ménage hôtelier (entretien des chambres, linge, sécurité des produits, objets trouvés), pâtisserie, réception, management et anglais de service.</p>
-  <button type="button" class="v14-dark-btn" data-interest="academy">M’informer des prochains cours ✓</button></div>
+<!-- ================= MARQUEE ================= -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Service <i>✦</i></span><span>Barista <i>✦</i></span><span>Cuisine <i>✦</i></span><span>Hygiène <i>✦</i></span><span>Ménage hôtelier <i>✦</i></span><span>Voir <i>✦</i></span><span>Comprendre <i>✦</i></span><span>Pratiquer <i>✦</i></span>
+    <span>Service <i>✦</i></span><span>Barista <i>✦</i></span><span>Cuisine <i>✦</i></span><span>Hygiène <i>✦</i></span><span>Ménage hôtelier <i>✦</i></span><span>Voir <i>✦</i></span><span>Comprendre <i>✦</i></span><span>Pratiquer <i>✦</i></span>
+  </div>
+</div>
+
+<!-- ================= METHOD ================= -->
+<section class="method">
+  <div class="wrap grid">
+    <div class="reveal">
+      <span class="sec-label">Comment ça marche</span>
+      <h2>Voir. Écouter. <em>Pratiquer.</em></h2>
+      <p class="intro">Chaque cours est pensé comme une mini masterclass mobile : une vidéo en mouvement, un audio que vous déclenchez, des sous-titres — puis la mise en pratique sur le terrain. Vous avancez à votre rythme, depuis votre téléphone, et vous validez chaque étape par un quiz métier.</p>
+      <div class="hero-buttons">
+        <a class="btn main small" href="#formations">Découvrir les parcours</a>
+      </div>
+    </div>
+    <div class="flow reveal">
+      <div class="step"><b>01</b><strong>Regarder</strong><p>Une vraie situation de terrain, filmée comme vous la vivrez en poste.</p></div>
+      <div class="arrow">→</div>
+      <div class="step"><b>02</b><strong>Comprendre</strong><p>Une explication claire du geste et du pourquoi, en AR / FR / EN.</p></div>
+      <div class="arrow">→</div>
+      <div class="step"><b>03</b><strong>Valider</strong><p>Quiz métier et progression suivie, étape après étape.</p></div>
+    </div>
+  </div>
 </section>
-</main><nav class="hn12-dock"><a class="" href="/jobs.html"><b>⌕</b><span>Offres</span></a><a class="" href="/shifts.html"><b>◷</b><span>Shifts</span></a><a class="active" href="/academy.html"><b>✦</b><span>Academy</span></a><a class="" href="/shop.html"><b>◇</b><span>Shop</span></a><a class="" href="/explore.html"><b>◉</b><span>Explore</span></a><a class="" href="/account.html"><b>♙</b><span>Profil</span></a></nav>
-<script type="module" src="/mihna-global.js?v=navigation-r7"></script><script src="/horenova-v12.js" defer></script><script type="module" src="/horenova-actions-v14.js"></script>
-<script src="/mobile-nav-v15.js?v=hn-role-20261118-r1" defer></script><script src="/pwa-register.js?v=navigation-r7" defer></script><script src="/horenova-entry.js?v=cinema-all-20261112-4" defer></script><script src="/horenova-ambient-video.js?v=cinema-all-20261112-4" defer></script><script defer src="/horenova-i18n.js?v=20261120-i18n-v4"></script><script type="module" src="/member-navigation.js?v=r7"></script></body></html>
+
+<!-- ================= FORMATIONS ================= -->
+<section class="formations" id="formations">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="sec-label">Horenova Academy · Formation professionnelle</span>
+        <h2>Cinq parcours, <em>cinq métiers.</em></h2>
+      </div>
+      <p>Les modules sont réservés aux membres inscrits à l'Academy. Un seul accès, au tarif de lancement, ouvre l'ensemble des parcours.</p>
+    </div>
+
+    <!-- 01 SERVICE -->
+    <article class="formation reveal">
+      <div class="media">
+        <img src="assets/formation-service.webp" alt="Serveur portant un plateau dans une salle de restaurant élégante" loading="lazy">
+        <span class="tag">SALLE · RESTAURANT</span>
+      </div>
+      <div>
+        <div class="num">01</div>
+        <div class="cat">Parcours · Service</div>
+        <h3>L'art du service</h3>
+        <p class="desc">La salle est le visage de l'établissement. Ce parcours vous apprend les gestes qui font la différence aux yeux du client : accueil, posture, précision du plateau et lecture de la table — vus en situation réelle, puis répétés jusqu'à devenir des réflexes.</p>
+        <ul class="feats">
+          <li>Accueillir et installer le client avec les bons mots</li>
+          <li>Porter le plateau et servir sans une goutte renversée</li>
+          <li>Prendre une commande complète, sans erreur ni oubli</li>
+          <li>Gérer une réclamation avec calme et élégance</li>
+        </ul>
+        <p class="forwho"><b>Pour qui :</b> serveurs débutants, extras de shifts, équipes de salle à former ou à remettre à niveau.</p>
+        <div class="price-row">
+          <div class="price">200 DH<small>Accès Academy · Lancement</small></div>
+        </div>
+        <a class="btn gold small" href="https://wa.me/212648377009?text=Bonjour%20Horenova%2C%20je%20veux%20m%27inscrire%20au%20parcours%20Service%20de%20la%20HORENOVA%20Academy%20(200%20DH).%20Pouvez-vous%20m%27inscrire%20%3F" target="_blank" rel="noopener">Je m'inscris — Service</a>
+      </div>
+    </article>
+
+    <!-- 02 BARISTA -->
+    <article class="formation reveal">
+      <div class="media">
+        <img src="assets/formation-barista.webp" alt="Barista versant un latte art dans une tasse" loading="lazy">
+        <span class="tag">CAFÉ · BAR</span>
+      </div>
+      <div>
+        <div class="num">02</div>
+        <div class="cat">Parcours · Barista</div>
+        <h3>Barista, du grain à la tasse</h3>
+        <p class="desc">Un bon café se joue en quelques secondes : mouture, extraction, lait texturé. Ce parcours filme chaque étape au plus près de la machine, pour que vos espressos et vos latte art soient réguliers — du premier service au coup de feu.</p>
+        <ul class="feats">
+          <li>Régler la mouture et réussir une extraction équilibrée</li>
+          <li>Texturer le lait et verser un latte art propre</li>
+          <li>Enchaîner les commandes sans perdre en qualité</li>
+          <li>Entretenir la machine et le poste, chaque jour</li>
+        </ul>
+        <p class="forwho"><b>Pour qui :</b> baristas en poste, serveurs qui veulent la double compétence, futurs employés de café.</p>
+        <div class="price-row">
+          <div class="price">200 DH<small>Accès Academy · Lancement</small></div>
+        </div>
+        <a class="btn gold small" href="https://wa.me/212648377009?text=Bonjour%20Horenova%2C%20je%20veux%20m%27inscrire%20au%20parcours%20Barista%20de%20la%20HORENOVA%20Academy%20(200%20DH).%20Pouvez-vous%20m%27inscrire%20%3F" target="_blank" rel="noopener">Je m'inscris — Barista</a>
+      </div>
+    </article>
+
+    <!-- 03 CUISINE -->
+    <article class="formation reveal">
+      <div class="media">
+        <img src="assets/formation-cuisine.webp" alt="Chef en train de dresser une assiette gastronomique" loading="lazy">
+        <span class="tag">CUISINE · PRODUCTION</span>
+      </div>
+      <div>
+        <div class="num">03</div>
+        <div class="cat">Parcours · Cuisine</div>
+        <h3>Les réflexes de la cuisine</h3>
+        <p class="desc">Mise en place, organisation du poste, dressage : la cuisine professionnelle est une affaire de méthode avant d'être une affaire de recettes. Ce parcours montre les gestes des pros, dans l'ordre où ils se vivent pendant un service.</p>
+        <ul class="feats">
+          <li>Préparer sa mise en place complète avant le service</li>
+          <li>Organiser son poste pour ne jamais courir</li>
+          <li>Dresser une assiette régulière, chaude et nette</li>
+          <li>Respecter la chaîne du froid et les règles de base</li>
+        </ul>
+        <p class="forwho"><b>Pour qui :</b> commis de cuisine, aides-cuisiniers, cuisiniers qui veulent structurer leur pratique.</p>
+        <div class="price-row">
+          <div class="price">200 DH<small>Accès Academy · Lancement</small></div>
+        </div>
+        <a class="btn gold small" href="https://wa.me/212648377009?text=Bonjour%20Horenova%2C%20je%20veux%20m%27inscrire%20au%20parcours%20Cuisine%20de%20la%20HORENOVA%20Academy%20(200%20DH).%20Pouvez-vous%20m%27inscrire%20%3F" target="_blank" rel="noopener">Je m'inscris — Cuisine</a>
+      </div>
+    </article>
+
+    <!-- 04 HYGIÈNE -->
+    <article class="formation reveal">
+      <div class="media">
+        <img src="assets/formation-hygiene.webp" alt="Contrôle minutieux d'une chambre d'hôtel impeccable" loading="lazy">
+        <span class="tag">QUALITÉ · SÉCURITÉ</span>
+      </div>
+      <div>
+        <div class="num">04</div>
+        <div class="cat">Parcours · Hygiène</div>
+        <h3>L'hygiène, sans compromis</h3>
+        <p class="desc">C'est le parcours qui protège vos clients, votre équipe et la réputation de votre établissement. Les règles essentielles — mains, surfaces, produits, denrées — expliquées simplement, montrées en gestes, et vérifiées par quiz.</p>
+        <ul class="feats">
+          <li>Appliquer les gestes d'hygiène au bon moment</li>
+          <li>Nettoyer et désinfecter sans confondre les produits</li>
+          <li>Éviter les contaminations croisées en cuisine et en chambre</li>
+          <li>Repérer et signaler un risque avant l'incident</li>
+        </ul>
+        <p class="forwho"><b>Pour qui :</b> toutes les équipes — cuisine, salle et étages — et les responsables qui veulent un standard commun.</p>
+        <div class="price-row">
+          <div class="price">200 DH<small>Accès Academy · Lancement</small></div>
+        </div>
+        <a class="btn gold small" href="https://wa.me/212648377009?text=Bonjour%20Horenova%2C%20je%20veux%20m%27inscrire%20au%20parcours%20Hygi%C3%A8ne%20de%20la%20HORENOVA%20Academy%20(200%20DH).%20Pouvez-vous%20m%27inscrire%20%3F" target="_blank" rel="noopener">Je m'inscris — Hygiène</a>
+      </div>
+    </article>
+
+    <!-- 05 MÉNAGE HÔTELIER -->
+    <article class="formation reveal">
+      <div class="media">
+        <img src="assets/formation-menage.webp" alt="Gouvernante préparant un lit d'hôtel de luxe" loading="lazy">
+        <span class="tag">ÉTAGES · HÔTELLERIE</span>
+      </div>
+      <div>
+        <div class="num">05</div>
+        <div class="cat">Parcours · Ménage hôtelier</div>
+        <h3>La chambre parfaite</h3>
+        <p class="desc">Une chambre impeccable se prépare dans un ordre précis. Ce parcours détaille la méthode des étages : entretien des chambres, linge, sécurité des produits et conduite à tenir face aux objets trouvés — pour un résultat constant, chambre après chambre.</p>
+        <ul class="feats">
+          <li>Refaire une chambre complète dans le bon ordre</li>
+          <li>Gérer le linge : collecte, contrôle et remise en place</li>
+          <li>Utiliser les produits en sécurité, pour vous et le client</li>
+          <li>Appliquer la procédure des objets trouvés</li>
+        </ul>
+        <p class="forwho"><b>Pour qui :</b> femmes et valets de chambre, gouvernantes, hôtels et riads qui veulent un standard d'étage fiable.</p>
+        <div class="price-row">
+          <div class="price">200 DH<small>Accès Academy · Lancement</small></div>
+        </div>
+        <a class="btn gold small" href="https://wa.me/212648377009?text=Bonjour%20Horenova%2C%20je%20veux%20m%27inscrire%20au%20parcours%20M%C3%A9nage%20h%C3%B4telier%20de%20la%20HORENOVA%20Academy%20(200%20DH).%20Pouvez-vous%20m%27inscrire%20%3F" target="_blank" rel="noopener">Je m'inscris — Ménage hôtelier</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= OFFER ================= -->
+<section class="offer">
+  <div class="wrap">
+    <div class="offer-card reveal">
+      <div class="kicker">Offre de lancement</div>
+      <div class="amount">200 <small>DH</small></div>
+      <h2>Un seul accès, <em>tous les parcours.</em></h2>
+      <p>Service, Barista, Cuisine, Hygiène et Ménage hôtelier : l'accès Academy ouvre l'ensemble des formations, à suivre sur votre téléphone, à votre rythme, avec quiz et progression.</p>
+      <p class="note">Le paiement en ligne n'est pas encore activé : réservez votre place dès maintenant sur WhatsApp — nous vous inscrivons dès l'ouverture. Aucune somme n'est débitée aujourd'hui.</p>
+      <div class="hero-buttons">
+        <a class="btn gold" href="https://wa.me/212648377009?text=Bonjour%20Horenova%2C%20je%20veux%20r%C3%A9server%20ma%20place%20%C3%A0%20la%20HORENOVA%20Academy%20(offre%20de%20lancement%20200%20DH).%20Pouvez-vous%20m%27inscrire%20%3F" target="_blank" rel="noopener">Réserver ma place sur WhatsApp</a>
+        <a class="btn ghost" href="#formations">Revoir les formations</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROGRESSION ================= -->
+<section class="progression">
+  <div class="wrap grid">
+    <div class="media reveal">
+      <img src="assets/progression.webp" alt="Jeune professionnelle de l'hôtellerie dans un lobby d'hôtel" loading="lazy">
+    </div>
+    <div class="reveal">
+      <span class="sec-label">Progression</span>
+      <h2>Le prochain niveau <em>se construit sur le terrain.</em></h2>
+      <p>L'Academy grandit avec ses métiers. De nouveaux parcours sont envisagés pour continuer votre progression après les fondamentaux — et les membres inscrits sont les premiers informés.</p>
+      <div class="soon">
+        <span>Bientôt · Pâtisserie</span>
+        <span>Bientôt · Réception</span>
+        <span>Bientôt · Management</span>
+        <span>Bientôt · Anglais de service</span>
+      </div>
+      <a class="btn main" href="https://wa.me/212648377009?text=Bonjour%20Horenova%2C%20je%20souhaite%20%C3%AAtre%20inform%C3%A9%20des%20prochains%20cours%20de%20l%27Academy%20(p%C3%A2tisserie%2C%20r%C3%A9ception%2C%20management%2C%20anglais%20de%20service)." target="_blank" rel="noopener">M'informer des prochains cours</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section class="final">
+  <div class="wrap">
+    <div class="final-card reveal">
+      <span class="sec-label">Prêt à passer au niveau supérieur ?</span>
+      <h2 style="margin-top:1rem">Votre premier geste pro <em>commence ici.</em></h2>
+      <p>Un message suffit : réservez votre place au tarif de lancement et rejoignez les premiers membres de la HORENOVA Academy.</p>
+      <div class="hero-buttons">
+        <a class="btn gold" href="https://wa.me/212648377009?text=Bonjour%20Horenova%2C%20je%20veux%20r%C3%A9server%20ma%20place%20%C3%A0%20la%20HORENOVA%20Academy%20(offre%20de%20lancement%20200%20DH).%20Pouvez-vous%20m%27inscrire%20%3F" target="_blank" rel="noopener">Réserver — 200 DH</a>
+        <a class="btn ghost" href="https://horenova.com/jobs.html">Voir les offres d'emploi</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="#top"><span class="mark">H</span><span>HORENOVA <strong>ACADEMY<span class="dot">.</span></strong></span></a>
+      <nav>
+        <a href="https://horenova.com/">Accueil</a>
+        <a href="#formations">Formations</a>
+        <a href="https://horenova.com/tech.html">Tech</a>
+        <a href="https://horenova.com/business.html">Business</a>
+        <a href="https://horenova.com/shop.html">Shop</a>
+        <a href="https://horenova.com/jobs.html">Offres</a>
+      </nav>
+    </div>
+    <small>HORENOVA ACADEMY — Formations vidéo aux métiers de l'hôtellerie et de la restauration au Maroc : service, barista, cuisine, hygiène et ménage hôtelier. Accès aux membres inscrits ; offre de lancement 200 DH, paiement en ligne bientôt activé — réservation via WhatsApp, aucune somme débitée aujourd'hui. Visuels : illustrations générées pour la présentation. © 2026 Horenova.</small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+  },{threshold:.12});
+  els.forEach(function(e){io.observe(e);});
+})();
+</script>
+</body>
+</html>

@@ -19,7 +19,7 @@
   --rad:22px;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:clip}
 body{background:var(--ink);color:var(--paper);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 ::selection{background:var(--mint);color:var(--ink)}
 img,video{display:block;max-width:100%}
@@ -48,6 +48,9 @@ nav.main a:hover,nav.main a.on{color:var(--cream);border-color:var(--mint)}
 .quote-btn{display:flex;align-items:center;gap:.55rem;background:var(--pine2);border:1px solid var(--line2);color:var(--cream);border-radius:999px;padding:.55rem 1rem;font-size:.85rem;transition:.3s}
 .quote-btn:hover{border-color:var(--mint)}
 .quote-btn b{background:var(--mint);color:var(--ink);min-width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:.78rem;padding:0 5px}
+.home-btn{display:inline-flex;align-items:center;gap:.45rem;background:rgba(9,17,23,.35);border:1px solid var(--line);color:var(--cream);border-radius:999px;padding:.55rem 1rem;font-size:.85rem;font-weight:600;white-space:nowrap;transition:.3s}
+.home-btn:hover{border-color:var(--mint);color:var(--mint)}
+@media(max-width:640px){.brand{font-size:.9rem;letter-spacing:.07em}.brand .mark{width:30px;height:30px}.home-btn{padding:.5rem .8rem;font-size:.8rem}.quote-btn{padding:.5rem .8rem;font-size:.8rem}header{padding:.8rem 4vw}}
 @media(max-width:900px){nav.main{display:none}}
 
 /* ---------- Buttons ---------- */
@@ -83,7 +86,7 @@ nav.main a:hover,nav.main a.on{color:var(--cream);border-color:var(--mint)}
 
 /* ---------- Ecosystem ---------- */
 .ecosystem{padding:6.5rem 0 1rem}
-.ecosystem .grid{display:grid;grid-template-columns:1.1fr 1.6fr;gap:3rem;align-items:start}
+.ecosystem .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr);gap:3rem;align-items:start}
 .ecosystem h2{font-size:clamp(2rem,4.4vw,3.4rem);margin-top:1rem}
 .flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:stretch;gap:1rem}
 .flow .step{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--rad);padding:1.5rem 1.3rem;transition:.35s}
@@ -100,7 +103,7 @@ nav.main a:hover,nav.main a.on{color:var(--cream);border-color:var(--mint)}
 .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:3.4rem}
 .section-head h2{font-size:clamp(2rem,4.6vw,3.6rem);margin-top:1rem}
 .section-head p{color:var(--muted);max-width:38ch;line-height:1.65}
-.product{display:grid;grid-template-columns:1.15fr 1fr;gap:3.2rem;align-items:center;padding:3.4rem 0;border-top:1px solid var(--line)}
+.product{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:3.2rem;align-items:center;padding:3.4rem 0;border-top:1px solid var(--line)}
 .product:nth-child(even of .product){direction:rtl}
 .product:nth-child(even of .product)>*{direction:ltr}
 .product .media{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.5)}
@@ -121,7 +124,7 @@ nav.main a:hover,nav.main a.on{color:var(--cream);border-color:var(--mint)}
 .add-btn{background:transparent;border:1px solid var(--line);color:var(--cream);border-radius:999px;padding:.6rem 1.1rem;font-size:.85rem;font-weight:600;transition:.3s}
 .add-btn:hover{border-color:var(--mint);color:var(--mint)}
 .add-btn.added{background:var(--mint);color:var(--ink);border-color:var(--mint)}
-@media(max-width:900px){.product{grid-template-columns:1fr;gap:1.6rem;padding:2.4rem 0}}
+@media(max-width:900px){.product{grid-template-columns:minmax(0,1fr);gap:1.6rem;padding:2.4rem 0}}
 
 /* ---------- Demos ---------- */
 .demos{padding:5.5rem 0}
@@ -142,15 +145,18 @@ nav.main a:hover,nav.main a.on{color:var(--cream);border-color:var(--mint)}
 .offer-box h2{font-size:clamp(2rem,4.6vw,3.5rem);max-width:16ch;margin:1rem 0}
 .offer-box h2 em{color:var(--gold2)}
 .offer-box p.lead{color:#e8ddc4;max-width:58ch;line-height:1.7}
-.offer-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;margin-top:2.2rem;align-items:start}
+.offer-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:2.6rem;margin-top:2.2rem;align-items:start}
+.offer-grid>*{min-width:0}
 .offer-feats{list-style:none;display:grid;gap:.85rem}
-.offer-feats li{display:flex;gap:.7rem;color:#f0e7d2;font-size:.97rem;line-height:1.5}
-.offer-feats li::before{content:"✓";color:var(--gold);font-weight:800}
+.offer-feats li{position:relative;padding-left:1.55rem;color:#f0e7d2;font-size:.97rem;line-height:1.5}
+.offer-feats li::before{content:"✓";position:absolute;left:0;top:0;color:var(--gold);font-weight:800}
+.offer-feats li strong{white-space:normal}
 .offer-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
 .offer-note{margin-top:1rem;font-size:.83rem;color:#b8ab8d}
 /* mini planning mock */
-.plan-mock{background:rgba(9,17,23,.72);border:1px solid rgba(226,172,94,.35);border-radius:18px;padding:1rem;backdrop-filter:blur(4px)}
-.plan-mock .pm-head{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;letter-spacing:.18em;color:var(--gold2);margin-bottom:.8rem}
+.plan-mock{background:rgba(9,17,23,.72);border:1px solid rgba(226,172,94,.35);border-radius:18px;padding:1rem;backdrop-filter:blur(4px);min-width:0}
+.plan-mock .pm-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.25rem .8rem;font-size:.78rem;letter-spacing:.18em;color:var(--gold2);margin-bottom:.8rem}
+.pm-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
 .plan-mock table{width:100%;border-collapse:separate;border-spacing:4px;font-size:.72rem}
 .plan-mock th{color:var(--muted);font-weight:600;text-align:left;padding:.2rem .3rem;letter-spacing:.06em}
 .plan-mock td{padding:.2rem}
@@ -158,12 +164,14 @@ nav.main a:hover,nav.main a.on{color:var(--cream);border-color:var(--mint)}
 .pm-av{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:.62rem;font-weight:800;color:#10131a;flex:none}
 .pm-shift{border-radius:7px;padding:.28rem .4rem;font-weight:700;color:#10131a;white-space:nowrap}
 .pm-off{color:var(--muted2);text-align:center}
-@media(max-width:900px){.offer-grid{grid-template-columns:1fr}}
+@media(max-width:900px){.offer-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.plan-mock{padding:.8rem}.plan-mock table{font-size:.64rem;border-spacing:3px}.plan-mock th{padding:.15rem .2rem}.pm-av{width:20px;height:20px;font-size:.55rem}.pm-emp{gap:.35rem}.pm-shift{padding:.22rem .3rem}}
 
 /* ---------- Quote / devis ---------- */
 .quote-sec{padding:5.5rem 0 6.5rem;border-top:1px solid var(--line)}
-.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:2.2rem}
-@media(max-width:900px){.quote-grid{grid-template-columns:1fr}}
+.quote-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem;margin-top:2.2rem}
+.quote-grid>*{min-width:0}
+@media(max-width:900px){.quote-grid{grid-template-columns:minmax(0,1fr)}}
 .field{margin-bottom:1rem}
 .field label{display:block;font-size:.8rem;letter-spacing:.14em;color:var(--sage);text-transform:uppercase;margin-bottom:.45rem}
 .field input,.field select,.field textarea{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:14px;color:var(--paper);padding:.85rem 1rem;font-size:.97rem;font-family:inherit;outline:none;transition:.3s}
@@ -196,7 +204,7 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.4rem;background:var(--i
 <body>
 
 <header>
-  <a class="brand" href="#top" aria-label="Horenova Tech, accueil">
+  <a class="brand" href="index.html" aria-label="Horenova, retour à l'accueil">
     <span class="mark">H</span><span>HORENOVA <strong>TECH<span class="dot">.</span></strong></span>
   </a>
   <nav class="main" aria-label="Navigation principale">
@@ -207,6 +215,7 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.4rem;background:var(--i
     <a href="https://horenova.com/business.html">Business</a>
   </nav>
   <div class="head-actions">
+    <a class="home-btn" href="index.html">← Accueil</a>
     <button class="quote-btn" id="quoteOpen" type="button">Mon devis <b id="quoteCount">0</b></button>
   </div>
 </header>
@@ -461,6 +470,7 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.4rem;background:var(--i
           </div>
           <div class="plan-mock" aria-hidden="true">
             <div class="pm-head"><span>SEMAINE · SERVICE DU SOIR</span><span>HORENOVA PLANNING</span></div>
+            <div class="pm-scroll">
             <table>
               <tr><th>Équipe</th><th>Lun</th><th>Mar</th><th>Mer</th><th>Jeu</th><th>Ven</th><th>Sam</th></tr>
               <tr>
@@ -491,6 +501,7 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.4rem;background:var(--i
                 <td><span class="pm-shift" style="background:#9fc4aa">08–16</span></td>
               </tr>
             </table>
+            </div>
           </div>
         </div>
       </div>
@@ -529,7 +540,7 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.4rem;background:var(--i
 <footer>
   <div class="wrap">
     <div class="foot">
-      <a class="brand" href="#top"><span class="mark">H</span><span>HORENOVA <strong>TECH<span class="dot">.</span></strong></span></a>
+      <a class="brand" href="index.html"><span class="mark">H</span><span>HORENOVA <strong>TECH<span class="dot">.</span></strong></span></a>
       <nav>
         <a href="https://horenova.com/">Accueil</a>
         <a href="#solutions">Solutions</a>

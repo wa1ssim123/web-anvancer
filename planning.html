@@ -30,6 +30,10 @@ h1,h2,h3{font-family:var(--serif);font-weight:400}
 .brand .mark{width:36px;height:36px;border:1px solid var(--line);border-radius:10px;display:grid;place-items:center;font-family:var(--serif);color:var(--cream);background:rgba(20,45,49,.6);font-size:1.05rem}
 .brand strong{color:var(--cream)} .brand .dot{color:var(--gold)}
 .free-badge{background:linear-gradient(120deg,var(--gold),var(--gold2));color:#241703;font-weight:800;font-size:.72rem;letter-spacing:.12em;padding:.4rem .8rem;border-radius:999px}
+a.brand{text-decoration:none;color:inherit}
+.home-btn{display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);color:var(--cream);text-decoration:none;border-radius:999px;padding:.55rem 1rem;font-size:.85rem;font-weight:600;white-space:nowrap;transition:.25s}
+.home-btn:hover{border-color:var(--mint);color:var(--mint)}
+.home-row{display:flex;justify-content:flex-end;margin-bottom:.6rem}
 .biz-name{background:transparent;border:none;border-bottom:1px dashed rgba(245,230,199,.35);color:var(--cream);font-family:var(--serif);font-size:1.25rem;padding:.2rem .1rem;min-width:230px;outline:none}
 .biz-name:focus{border-color:var(--gold)}
 .top-sub{color:var(--muted);font-size:.85rem;margin-top:.35rem}
@@ -152,10 +156,11 @@ tfoot td b{color:var(--cream)}
 <header class="topbar">
   <div class="wrap">
     <div>
-      <div class="brand"><span class="mark">H</span><span>HORENOVA <strong>PLANNING<span class="dot">.</span></strong></span> <span class="free-badge">OFFERT PAR HORENOVA TECH</span></div>
+      <a class="brand" href="index.html"><span class="mark">H</span><span>HORENOVA <strong>PLANNING<span class="dot">.</span></strong></span> <span class="free-badge">OFFERT PAR HORENOVA TECH</span></a>
       <p class="top-sub">Le planning hebdomadaire de votre équipe — offert aux clients Horenova. Tout s'enregistre automatiquement sur cet ordinateur.</p>
     </div>
     <div>
+      <div class="home-row"><a class="home-btn" href="index.html">← Accueil</a></div>
       <label style="font-size:.7rem;letter-spacing:.2em;color:var(--sage);text-transform:uppercase;display:block;margin-bottom:.3rem">Votre établissement</label>
       <input class="biz-name" id="bizName" placeholder="Nom de votre établissement" autocomplete="off">
     </div>

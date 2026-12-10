@@ -28,7 +28,11 @@ header{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-
 .brand{display:flex;align-items:center;gap:.6rem;letter-spacing:.14em;font-size:1rem}
 .brand .mark{width:32px;height:32px;border:1px solid var(--line);border-radius:9px;display:grid;place-items:center;font-family:var(--serif);color:var(--cream);background:rgba(20,45,49,.6)}
 .brand strong{color:var(--cream)} .brand .dot{color:var(--mint)}
-.back{font-size:.88rem;color:var(--muted)} .back:hover{color:var(--cream)}
+.back{font-size:.88rem;color:var(--muted);white-space:nowrap} .back:hover{color:var(--cream)}
+.head-links{display:flex;align-items:center;gap:1rem}
+.home-link{font-size:.88rem;font-weight:600;color:var(--cream);border:1px solid var(--line);border-radius:999px;padding:.5rem .95rem;white-space:nowrap;transition:.3s}
+.home-link:hover{border-color:var(--mint);color:var(--mint)}
+@media(max-width:640px){header{flex-wrap:wrap;row-gap:.55rem}.head-links{margin-left:auto}.tabs{top:106px}}
 .hero{padding:3.6rem 0 1.6rem}
 .eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--mint)}
 .eyebrow .led{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px var(--mint)}
@@ -155,7 +159,7 @@ footer a:hover{color:var(--cream)}
 
 <header>
   <a class="brand" href="tech.html"><span class="mark">H</span><span>HORENOVA <strong>TECH<span class="dot">.</span></strong></span></a>
-  <a class="back" href="tech.html">← Retour à la page Tech</a>
+  <div class="head-links"><a class="home-link" href="index.html">← Accueil</a><a class="back" href="tech.html">← Retour à la page Tech</a></div>
 </header>
 
 <main class="wrap">
