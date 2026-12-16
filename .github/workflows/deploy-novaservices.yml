@@ -1,6 +1,9 @@
 name: Deploy NovaServices (one-shot)
 on:
   workflow_dispatch:
+  push:
+    branches: [horenova-free-deploy-2026]
+    paths: [.github/workflows/deploy-novaservices.yml]
 permissions:
   contents: write
 jobs:
