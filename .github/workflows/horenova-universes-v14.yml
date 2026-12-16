@@ -1,0 +1,36 @@
+name: Horenova universes v14
+
+on:
+  push:
+    branches: [horenova-free-deploy-2026]
+    paths:
+      - .github/workflows/horenova-universes-v14.yml
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: horenova-free-deploy-2026
+          persist-credentials: true
+      - name: Deploy universes v14 from zip
+        run: |
+          set -e
+          test -f universes-v14-deploy.zip
+          unzip -o universes-v14-deploy.zip
+          test -f index.html
+          test -f horenova-universes-v14.css
+          ls -l index.html horenova-universes-v14.css
+          rm -f universes-v14-deploy.zip
+          rm -f .github/workflows/horenova-universes-v14.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Universes grid v14 — photo cards + Business card"
+          git push
