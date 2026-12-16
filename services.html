@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>try{var l=localStorage.getItem('hn-lang')||localStorage.getItem('mihna-lang');if(l&&(l==='en'||l==='ar')){document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');document.documentElement.classList.add('hn-pre');setTimeout(function(){document.documentElement.classList.remove('hn-pre')},1600);}}catch(e){}</script>
+<style>html.hn-pre body{opacity:0!important}</style>
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="NovaServices — les services de la communauté, validés par Horenova. Beauté, travaux, événementiel, photo, traiteur, transport… partout au Maroc.">
+<title>NovaServices — Horenova</title>
+<link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/novaservices.css">
+</head>
+<body>
+
+<header class="ns-top">
+  <a class="brand" href="/services.html">
+    <img src="/assets/logo-horenova.png" alt="Horenova">
+    <div><b>NovaServices</b><small>BY HORENOVA</small></div>
+  </a>
+  <button class="menu" id="menuBtn" aria-controls="nav" aria-expanded="false" aria-label="Menu">☰</button>
+  <nav class="nav" id="nav">
+    <a href="/">Horenova</a>
+    <a href="#services">Services</a>
+    <a href="#comment">Comment ça marche</a>
+    <a class="cta" href="/proposer-service.html">Proposer un service</a>
+    <select id="language" aria-label="Langue"><option value="fr">FR</option><option value="ar">العربية</option><option value="en">EN</option></select>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-in">
+      <span class="kicker">NOUVEL UNIVERS · HORENOVA</span>
+      <h1>Nova<em>Services</em></h1>
+      <p class="sub">les services de la communauté, validés par Horenova</p>
+      <p>Un souk de services — coiffure, travaux, photo, traiteur, déménagement… Chaque annonce est lue et validée par notre équipe avant publication. Vous contactez ensuite le prestataire directement, sans intermédiaire.</p>
+      <div class="actions">
+        <a class="btn" href="#services">Explorer les services</a>
+        <a class="btn ghost" href="/proposer-service.html">Proposer mon service</a>
+      </div>
+      <div class="hero-badges">
+        <span>✦ <b>Validation Horenova</b></span>
+        <span>✆ <b>Contact direct</b></span>
+        <span>⌖ <b>Partout au Maroc</b></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+  <!-- CATÉGORIES -->
+  <section class="sec rv">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Catégories</span>
+        <h2>Tous les univers de services</h2>
+      </div>
+      <p>Dix univers, un seul endroit : touchez une catégorie pour filtrer les annonces.</p>
+    </div>
+    <div class="catwall" id="catwall"></div>
+  </section>
+
+  <!-- GRILLE SERVICES -->
+  <section class="sec rv" id="services">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Annonces</span>
+        <h2>Les services de la communauté</h2>
+      </div>
+      <p>Des prestataires réels, validés un par un.</p>
+    </div>
+    <div class="toolbar">
+      <label class="search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+        <input id="searchInput" type="search" placeholder="Rechercher un service, une ville, un prestataire…" autocomplete="off">
+      </label>
+      <span class="count-note" id="countNote"></span>
+    </div>
+    <div class="grid" id="grid" aria-live="polite"></div>
+    <div id="stateZone"></div>
+  </section>
+
+  <!-- COMMENT ÇA MARCHE -->
+  <section class="sec rv" id="comment">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Comment ça marche</span>
+        <h2>Simple, sûr, direct</h2>
+      </div>
+      <p>Trois pas, et votre service est devant tout le Maroc.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Proposer un service</h3><p>Vous décrivez votre service, vos prix, votre ville, et vous ajoutez vos photos. Tout est gratuit.</p></div>
+      <div class="step"><div class="num">2</div><h3>Horenova valide</h3><p>Notre équipe lit chaque demande et la vérifie avant publication. Rien ne paraît sans notre feu vert.</p></div>
+      <div class="step"><div class="num">3</div><h3>Les clients vous contactent</h3><p>Votre annonce est en ligne : les clients vous appellent ou vous écrivent sur WhatsApp directement.</p></div>
+    </div>
+  </section>
+
+  <!-- EXEMPLES -->
+  <section class="sec rv">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Aperçu</span>
+        <h2>À quoi ça ressemble</h2>
+      </div>
+      <p>Quatre exemples pour imaginer votre future annonce.</p>
+    </div>
+    <div class="grid" id="exampleGrid"></div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band rv">
+    <span class="kicker">Prestataires</span>
+    <h2>Vous proposez un service ?</h2>
+    <p>Coiffure, plomberie, photographie, traiteur, déménagement… Si vous savez faire quelque chose, il y a un client qui le cherche.</p>
+    <a class="btn" href="/proposer-service.html">Proposer mon service — c'est gratuit</a>
+  </section>
+</main>
+
+<footer class="ns-foot">
+  <span>NovaServices by Horenova · Maroc</span>
+  <span><a href="/">Horenova</a> · <a href="/proposer-service.html">Proposer un service</a></span>
+</footer>
+
+<!-- MODALE DÉTAIL -->
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <div class="gal">
+      <button class="modal-x" id="modalClose" aria-label="Fermer">✕</button>
+      <img class="main" id="mImg" alt="">
+      <div class="thumbs" id="mThumbs"></div>
+    </div>
+    <div class="modal-in">
+      <div class="meta" style="display:flex;gap:7px;flex-wrap:wrap;margin-bottom:10px">
+        <span class="tag" id="mCat"></span>
+        <span class="city" id="mCity"></span>
+        <span class="tag" id="mExample" style="display:none;border-color:var(--vivid);color:var(--vivid)">Exemple</span>
+      </div>
+      <h3 id="mTitle"></h3>
+      <p style="margin:0 0 4px"><span class="price" id="mPrice" style="font:italic 600 19px Georgia,serif;color:var(--gold2)"></span></p>
+      <p class="city" id="mWho" style="font-size:14.5px"></p>
+      <p class="desc" id="mDesc"></p>
+      <div class="contact-row">
+        <button class="btn" id="mCall">✆ Appeler</button>
+        <button class="btn wa" id="mWa">WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="/assets/novaservices-config.js"></script>
+<script src="/assets/novaservices.js"></script>
+<script src="/assets/i18n-dict.js"></script>
+<script src="/assets/i18n-novaservices.js"></script>
+<script src="/assets/i18n.js"></script>
+<script>
+(function () {
+  "use strict";
+  var $ = function (s) { return document.querySelector(s); };
+
+  /* ——— menu mobile ——— */
+  var menuBtn = $("#menuBtn"), nav = $("#nav");
+  menuBtn.addEventListener("click", function () {
+    var open = nav.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+
+  /* ——— reveal on scroll (embellissement) ——— */
+  if ("IntersectionObserver" in window) {
+    document.documentElement.classList.add("ns-anim");
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { threshold: 0.08 });
+    document.querySelectorAll(".rv").forEach(function (el) { io.observe(el); });
+  }
+
+  /* ——— marquee ——— */
+  var cats = window.NS.CATEGORIES;
+  var seq = cats.map(function (c) { return "<span>" + c + "</span><i>✦</i>"; }).join("");
+  $("#marqueeTrack").innerHTML = seq + seq;
+
+  /* ——— mur de catégories ——— */
+  var ICONS = {
+    "Tout": '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>',
+    "Beauté & bien-être": '<svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg>',
+    "Maison & travaux": '<svg viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 1 5.2-3.6l-2.8 2.8.6 2.4 2.4.6 2.8-2.8a4 4 0 0 1-5.4 5L7 20.3a1.8 1.8 0 0 1-2.5-2.5l9.3-9.3a4 4 0 0 1 .7-2z" transform="scale(.92) translate(1 1)"/></svg>',
+    "Événementiel": '<svg viewBox="0 0 24 24"><path d="M12 21s-6.5-4.3-6.5-9.5A6.5 6.5 0 0 1 12 5a6.5 6.5 0 0 1 6.5 6.5C18.5 16.7 12 21 12 21z" transform="rotate(180 12 12)"/><path d="M12 8v13M8.5 21h7"/></svg>',
+    "Photo & vidéo": '<svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2.5"/><circle cx="12" cy="13.5" r="3.6"/><path d="M8.5 7l1.4-2.5h4.2L15.5 7"/></svg>',
+    "Traiteur & cuisine": '<svg viewBox="0 0 24 24"><path d="M4 18h16M12 8a8 8 0 0 1 8 8H4a8 8 0 0 1 8-8zM12 8V6M9.5 21h5M12 3.5h.01"/></svg>',
+    "Transport & déménagement": '<svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>',
+    "Cours & coaching": '<svg viewBox="0 0 24 24"><path d="M12 5.5C10 4 7 3.5 4.5 4v13.5c2.5-.5 5.5 0 7.5 1.5 2-1.5 5-2 7.5-1.5V4C17 3.5 14 4 12 5.5zM12 5.5V19"/></svg>',
+    "Informatique & tech": '<svg viewBox="0 0 24 24"><path d="M8.5 7L4 12l4.5 5M15.5 7L20 12l-4.5 5M13.5 5l-3 14"/></svg>',
+    "Mode & couture": '<svg viewBox="0 0 24 24"><circle cx="6.5" cy="7" r="2.4"/><circle cx="6.5" cy="17" r="2.4"/><path d="M8.3 8.8L20 19M8.3 15.2L20 5"/></svg>',
+    "Divers": '<svg viewBox="0 0 24 24"><circle cx="5.5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="18.5" cy="12" r="1.4"/></svg>'
+  };
+  var filter = { cat: "Tout", q: "" };
+  var wall = $("#catwall");
+  ["Tout"].concat(cats).forEach(function (c) {
+    var b = document.createElement("button");
+    b.className = "cat" + (c === "Tout" ? " on" : "");
+    b.setAttribute("data-cat", c);
+    b.innerHTML = (ICONS[c] || ICONS["Divers"]) + "<b>" + c + "</b>" + (c === "Tout" ? "<small>Toutes les catégories</small>" : "");
+    b.addEventListener("click", function () {
+      filter.cat = c;
+      wall.querySelectorAll(".cat").forEach(function (x) { x.classList.toggle("on", x.getAttribute("data-cat") === c); });
+      render();
+      document.getElementById("services").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    wall.appendChild(b);
+  });
+
+  /* ——— toast ——— */
+  var toastTimer = null;
+  function toast(msg) {
+    var t = $("#toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove("show"); }, 3400);
+  }
+
+  /* ——— données ——— */
+  var services = [];
+  var grid = $("#grid"), stateZone = $("#stateZone"), countNote = $("#countNote");
+
+  function skeletons() {
+    grid.innerHTML = "";
+    for (var i = 0; i < 6; i++) {
+      var d = document.createElement("div");
+      d.className = "skel";
+      d.innerHTML = '<div class="a"></div><div class="b" style="width:65%"></div><div class="b" style="width:40%"></div>';
+      grid.appendChild(d);
+    }
+  }
+  function emptyState(kind) {
+    grid.innerHTML = "";
+    countNote.textContent = "";
+    if (kind === "search") {
+      stateZone.innerHTML = '<div class="state"><p class="big">Aucun résultat pour cette recherche</p><p>Essayez un autre mot-clé, ou explorez une autre catégorie.</p></div>';
+    } else {
+      stateZone.innerHTML = '<div class="state"><p class="big">Aucun service en ligne pour le moment</p><p>Les premières annonces validées apparaîtront ici très bientôt. Et si la première, c\'était la vôtre ?</p><a class="btn" href="/proposer-service.html">Proposer le mien</a></div>';
+    }
+  }
+
+  function cardHTML(s, isExample) {
+    var photo = (s.photo_urls && s.photo_urls[0]) ? s.photo_urls[0] : "";
+    var ph = photo
+      ? '<img loading="lazy" src="' + window.NS.esc(photo) + '" alt="">'
+      : '<div class="nophoto">' + window.NS.esc(s.category || "Service") + '</div>';
+    var badge = isExample
+      ? '<span class="badge-ex">Exemple</span>'
+      : '<span class="badge-val">✓ Validé par Horenova</span>';
+    return '<div class="ph">' + ph + badge + '</div>' +
+      '<div class="bd"><h3>' + window.NS.esc(s.title) + '</h3>' +
+      '<div class="meta"><span class="tag">' + window.NS.esc(s.category) + '</span><span class="city">⌖ ' + window.NS.esc(s.city) + '</span></div>' +
+      (s.price_text ? '<span class="price">' + window.NS.esc(s.price_text) + '</span>' : '') +
+      '<span class="who">par ' + window.NS.esc(s.provider_name) + '</span></div>';
+  }
+
+  function matches(s) {
+    if (filter.cat !== "Tout" && s.category !== filter.cat) return false;
+    if (!filter.q) return true;
+    var hay = (s.title + " " + s.city + " " + s.provider_name + " " + s.category + " " + (s.description || "")).toLowerCase();
+    return hay.indexOf(filter.q.toLowerCase()) >= 0;
+  }
+
+  function render() {
+    var list = services.filter(matches);
+    if (!services.length) { emptyState("empty"); return; }
+    if (!list.length) { emptyState("search"); return; }
+    stateZone.innerHTML = "";
+    countNote.textContent = list.length + (list.length > 1 ? " services" : " service");
+    grid.innerHTML = "";
+    list.forEach(function (s) {
+      var el = document.createElement("article");
+      el.className = "card";
+      el.innerHTML = cardHTML(s, false);
+      el.addEventListener("click", function () { openDetail(s, false); });
+      grid.appendChild(el);
+    });
+  }
+
+  $("#searchInput").addEventListener("input", function (e) { filter.q = e.target.value.trim(); render(); });
+
+  /* ——— détail ——— */
+  var modal = $("#modal"), current = null, currentExample = false;
+  function openDetail(s, isExample) {
+    current = s; currentExample = !!isExample;
+    var photos = (s.photo_urls && s.photo_urls.length) ? s.photo_urls : [];
+    var mImg = $("#mImg");
+    mImg.src = photos[0] || "";
+    mImg.style.display = photos.length ? "" : "none";
+    var thumbs = $("#mThumbs");
+    thumbs.innerHTML = "";
+    photos.forEach(function (p, i) {
+      var im = document.createElement("img");
+      im.src = p; im.alt = "";
+      if (i === 0) im.className = "on";
+      im.addEventListener("click", function () {
+        mImg.src = p;
+        thumbs.querySelectorAll("img").forEach(function (x) { x.classList.remove("on"); });
+        im.classList.add("on");
+      });
+      thumbs.appendChild(im);
+    });
+    $("#mCat").textContent = s.category || "";
+    $("#mCity").textContent = s.city ? "⌖ " + s.city : "";
+    $("#mExample").style.display = isExample ? "" : "none";
+    $("#mTitle").textContent = s.title || "";
+    $("#mPrice").textContent = s.price_text || "";
+    $("#mWho").textContent = s.provider_name ? "par " + s.provider_name : "";
+    $("#mDesc").textContent = s.description || "";
+    modal.classList.add("open");
+    document.body.style.overflow = "hidden";
+    if (!isExample && s.id) {
+      var sb = window.NS.client();
+      if (sb) { try { sb.rpc("increment_view", { sid: s.id }); } catch (e) {} }
+    }
+  }
+  function closeDetail() { modal.classList.remove("open"); document.body.style.overflow = ""; }
+  $("#modalClose").addEventListener("click", closeDetail);
+  modal.addEventListener("click", function (e) { if (e.target === modal) closeDetail(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeDetail(); });
+
+  function contact(kind) {
+    if (!current) return;
+    if (currentExample) { toast("Ceci est un exemple — propose le tien !"); return; }
+    var sb = window.NS.client();
+    if (sb && current.id) { try { sb.rpc("increment_contact_click", { sid: current.id }); } catch (e) {} }
+    if (kind === "call") {
+      window.location.href = window.NS.telHref(current.phone);
+    } else {
+      var num = window.NS.waNumber(current.whatsapp || current.phone);
+      if (num) window.open("https://wa.me/" + num, "_blank");
+    }
+  }
+  $("#mCall").addEventListener("click", function () { contact("call"); });
+  $("#mWa").addEventListener("click", function () { contact("wa"); });
+
+  /* ——— exemples statiques ——— */
+  var EXAMPLES = [
+    { title: "Salon Lumière — coiffure & beauté à domicile", category: "Beauté & bien-être", city: "Casablanca", price_text: "à partir de 150 DH", provider_name: "Salma B.", description: "Coiffure, brushing, coloration et soins du visage, chez vous ou au salon. Produits professionnels, rendez-vous le jour même selon disponibilité.", photo_urls: ["/assets/img/ex-beaute.jpg"], phone: "", whatsapp: "" },
+    { title: "Atlas Dépannage — électricité & plomberie 7j/7", category: "Maison & travaux", city: "Rabat", price_text: "déplacement 100 DH", provider_name: "Youssef A.", description: "Dépannage rapide électricité et plomberie, installation de sanitaires et de climatisation. Devis gratuit avant travaux, garantie sur les interventions.", photo_urls: ["/assets/img/ex-maison.jpg"], phone: "", whatsapp: "" },
+    { title: "Studio Nour — photo & vidéo de mariages", category: "Photo & vidéo", city: "Marrakech", price_text: "à partir de 2 500 DH", provider_name: "Nour Studio", description: "Reportage photo et film de mariage, cérémonies et événements privés. Album premium et film monté livrés sous 15 jours.", photo_urls: ["/assets/img/ex-photo.jpg"], phone: "", whatsapp: "" },
+    { title: "Saveurs du Sud — traiteur pour vos événements", category: "Traiteur & cuisine", city: "Agadir", price_text: "sur devis", provider_name: "Famille El Fassi", description: "Cuisine marocaine traditionnelle pour mariages, fiançailles et événements d'entreprise, de 30 à 500 convives. Dégustation possible avant réservation.", photo_urls: ["/assets/img/ex-traiteur.jpg"], phone: "", whatsapp: "" }
+  ];
+  var eg = $("#exampleGrid");
+  EXAMPLES.forEach(function (s) {
+    var el = document.createElement("article");
+    el.className = "card";
+    el.innerHTML = cardHTML(s, true);
+    el.addEventListener("click", function () { openDetail(s, true); });
+    eg.appendChild(el);
+  });
+
+  /* ——— chargement live ——— */
+  (function load() {
+    var sb = window.NS.client();
+    if (!sb) { emptyState("empty"); return; }
+    skeletons();
+    var settled = false;
+    var guard = setTimeout(function () { if (!settled) { settled = true; emptyState("empty"); } }, 7000);
+    sb.from("services").select("*").eq("status", "approved").order("created_at", { ascending: false }).limit(200)
+      .then(function (res) {
+        if (settled) return; settled = true; clearTimeout(guard);
+        if (res.error) { emptyState("empty"); return; }
+        services = res.data || [];
+        render();
+      }, function () {
+        if (settled) return; settled = true; clearTimeout(guard);
+        emptyState("empty");
+      });
+  })();
+})();
+</script>
+</body>
+</html>

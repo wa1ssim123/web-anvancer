@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Administration NovaServices — validation des annonces et statistiques.">
+<title>Admin NovaServices — Horenova</title>
+<link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/novaservices.css">
+</head>
+<body>
+
+<header class="ns-top">
+  <a class="brand" href="/services.html">
+    <img src="/assets/logo-horenova.png" alt="Horenova">
+    <div><b>NovaServices</b><small>ADMINISTRATION · HORENOVA</small></div>
+  </a>
+  <nav class="nav" id="nav">
+    <a href="/services.html">Voir le site</a>
+    <a href="#" id="signOutLink" style="display:none">Se déconnecter</a>
+  </nav>
+</header>
+
+<main>
+  <!-- CONNEXION -->
+  <section id="loginBox" class="admin-login" style="display:none">
+    <div class="form-card">
+      <span class="kicker">Espace réservé</span>
+      <h1 style="font:500 30px Georgia,serif;margin:10px 0 8px">Administration NovaServices</h1>
+      <p style="color:var(--muted);line-height:1.6;margin:0 0 20px">Connectez-vous avec le compte administrateur Horenova pour valider les annonces et suivre leurs statistiques.</p>
+      <form id="loginForm" novalidate>
+        <div class="f-field" style="margin-bottom:14px">
+          <label for="aEmail">E-mail administrateur</label>
+          <input id="aEmail" type="email" autocomplete="username" placeholder="admin@horenova.com">
+        </div>
+        <div class="f-field" style="margin-bottom:16px">
+          <label for="aPassword">Mot de passe</label>
+          <input id="aPassword" type="password" autocomplete="current-password" placeholder="••••••••">
+        </div>
+        <p class="f-err" id="loginError" style="font-size:14px;margin:0 0 12px"></p>
+        <button class="btn" id="loginBtn" type="submit" style="width:100%">Se connecter</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- TABLEAU DE BORD -->
+  <section id="dashBox" style="display:none">
+    <div class="sec-head" style="margin-top:14px">
+      <div>
+        <span class="kicker">Tableau de bord</span>
+        <h2 style="font:500 clamp(28px,3.6vw,40px)/1.12 Georgia,serif;margin:8px 0 0">NovaServices — pilotage</h2>
+      </div>
+      <button class="btn ghost small" id="refreshBtn">↻ Actualiser</button>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat"><b id="stOnline">—</b><span>Services en ligne</span></div>
+      <div class="stat"><b id="stPending">—</b><span>En attente de validation</span></div>
+      <div class="stat"><b id="stViews">—</b><span>Vues totales (annonces en ligne)</span></div>
+      <div class="stat"><b id="stClicks">—</b><span>Clics contact totaux</span></div>
+    </div>
+
+    <h3 style="font:500 24px Georgia,serif;margin:34px 0 6px">En attente de validation</h3>
+    <p style="color:var(--muted);margin:0 0 18px;line-height:1.6">Chaque demande envoyée depuis le formulaire public arrive ici. Rien ne paraît sur le site sans votre validation.</p>
+    <div id="queueZone"></div>
+
+    <h3 style="font:500 24px Georgia,serif;margin:38px 0 14px">En ligne — statistiques par annonce</h3>
+    <div class="table-wrap">
+      <table class="ns-table">
+        <thead><tr><th>Annonce</th><th>Catégorie</th><th>Ville</th><th>Publiée le</th><th>Vues</th><th>Clics contact</th><th></th></tr></thead>
+        <tbody id="onlineBody"></tbody>
+      </table>
+    </div>
+    <p id="onlineEmpty" style="color:var(--dim);display:none;margin-top:14px">Aucune annonce en ligne pour le moment.</p>
+  </section>
+
+  <p id="dashError" class="f-err" style="font-size:14.5px;max-width:820px;margin:22px auto 0"></p>
+</main>
+
+<footer class="ns-foot">
+  <span>NovaServices by Horenova · Maroc</span>
+  <span>Administration — accès réservé à l'équipe Horenova</span>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="/assets/novaservices-config.js"></script>
+<script src="/assets/novaservices.js"></script>
+<script>
+(function () {
+  "use strict";
+  var $ = function (s) { return document.querySelector(s); };
+  var esc = window.NS.esc;
+  var sb = window.NS.client();
+
+  var loginBox = $("#loginBox"), dashBox = $("#dashBox"), signOutLink = $("#signOutLink");
+
+  function showDashError(msg) {
+    var e = $("#dashError");
+    e.textContent = msg || "";
+    e.style.display = msg ? "block" : "none";
+  }
+
+  if (!sb) {
+    loginBox.style.display = "";
+    $("#loginError").textContent = "Backend non configuré — impossible de se connecter pour le moment.";
+    $("#loginError").style.display = "block";
+    $("#loginBtn").disabled = true;
+    return;
+  }
+
+  function fmtDate(iso) {
+    try {
+      var d = new Date(iso);
+      return d.toLocaleDateString("fr-FR", { day: "2-digit", month: "short", year: "numeric" });
+    } catch (e) { return ""; }
+  }
+
+  function renderQueue(rows) {
+    var zone = $("#queueZone");
+    if (!rows.length) {
+      zone.innerHTML = '<div class="state"><p class="big">Rien en attente 🎉</p><p>Toutes les demandes ont été traitées. Les nouvelles arrivées apparaîtront ici.</p></div>';
+      return;
+    }
+    zone.innerHTML = "";
+    rows.forEach(function (r) {
+      var pics = (r.photo_urls || []).map(function (p) {
+        return '<a href="' + esc(p) + '" target="_blank" rel="noopener"><img src="' + esc(p) + '" alt=""></a>';
+      }).join("");
+      var card = document.createElement("article");
+      card.className = "queue-card";
+      card.innerHTML =
+        '<h3>' + esc(r.title) + '</h3>' +
+        '<div class="infos">' +
+        '<b>' + esc(r.provider_name) + '</b> · ' + esc(r.category) + ' · ⌖ ' + esc(r.city) +
+        (r.price_text ? ' · <b>' + esc(r.price_text) + '</b>' : '') + '<br>' +
+        'Tél. : <b>' + esc(r.phone) + '</b>' +
+        (r.whatsapp ? ' · WhatsApp : <b>' + esc(r.whatsapp) + '</b>' : '') +
+        (r.email ? ' · E-mail : <b>' + esc(r.email) + '</b>' : '') + '<br>' +
+        'Reçue le ' + fmtDate(r.created_at) +
+        '</div>' +
+        '<p class="desc">' + esc(r.description) + '</p>' +
+        (pics ? '<div class="pics">' + pics + '</div>' : '') +
+        '<div class="q-actions">' +
+        '<button class="btn small ok" data-act="approved">✓ Valider — mettre en ligne</button>' +
+        '<button class="btn small no" data-act="rejected">Refuser</button>' +
+        '<button class="btn small del" data-act="delete">Supprimer</button>' +
+        '</div>';
+      card.querySelectorAll("[data-act]").forEach(function (btn) {
+        btn.addEventListener("click", function () { actOn(r, btn.getAttribute("data-act"), card); });
+      });
+      zone.appendChild(card);
+    });
+  }
+
+  function renderOnline(rows) {
+    var body = $("#onlineBody");
+    body.innerHTML = "";
+    $("#onlineEmpty").style.display = rows.length ? "none" : "";
+    var tv = 0, tc = 0;
+    rows.forEach(function (r) {
+      tv += r.views || 0; tc += r.contact_clicks || 0;
+      var tr = document.createElement("tr");
+      tr.innerHTML =
+        '<td><b>' + esc(r.title) + '</b><br><span style="color:var(--dim);font-size:12.5px">par ' + esc(r.provider_name) + '</span></td>' +
+        '<td>' + esc(r.category) + '</td>' +
+        '<td>' + esc(r.city) + '</td>' +
+        '<td>' + fmtDate(r.created_at) + '</td>' +
+        '<td class="num">' + (r.views || 0) + '</td>' +
+        '<td class="num">' + (r.contact_clicks || 0) + '</td>' +
+        '<td><button class="btn small del" type="button">Supprimer</button></td>';
+      tr.querySelector("button").addEventListener("click", function () { actOn(r, "delete", tr); });
+      body.appendChild(tr);
+    });
+    $("#stOnline").textContent = rows.length;
+    $("#stViews").textContent = tv;
+    $("#stClicks").textContent = tc;
+  }
+
+  function actOn(row, act, el) {
+    if (act === "delete" && !window.confirm("Supprimer définitivement « " + row.title + " » ?")) return;
+    var op = act === "delete"
+      ? sb.from("services").delete().eq("id", row.id)
+      : sb.from("services").update({ status: act }).eq("id", row.id);
+    el.style.opacity = ".45";
+    op.then(function (res) {
+      if (res.error) { el.style.opacity = ""; showDashError("L'action n'a pas abouti : " + res.error.message); return; }
+      showDashError("");
+      loadAll();
+    }, function () { el.style.opacity = ""; showDashError("L'action n'a pas abouti — vérifiez la connexion."); });
+  }
+
+  function loadAll() {
+    showDashError("");
+    Promise.all([
+      sb.from("services").select("*").eq("status", "pending").order("created_at", { ascending: true }),
+      sb.from("services").select("*").eq("status", "approved").order("views", { ascending: false })
+    ]).then(function (rs) {
+      if (rs[0].error || rs[1].error) {
+        showDashError("Chargement incomplet — " + ((rs[0].error || rs[1].error).message || "erreur inconnue"));
+        return;
+      }
+      $("#stPending").textContent = (rs[0].data || []).length;
+      renderQueue(rs[0].data || []);
+      renderOnline(rs[1].data || []);
+    }, function () { showDashError("Chargement impossible — vérifiez la connexion."); });
+  }
+
+  function showDash() {
+    loginBox.style.display = "none";
+    dashBox.style.display = "";
+    signOutLink.style.display = "";
+    loadAll();
+  }
+  function showLogin() {
+    dashBox.style.display = "none";
+    signOutLink.style.display = "none";
+    loginBox.style.display = "";
+  }
+
+  $("#loginForm").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var err = $("#loginError");
+    err.style.display = "none";
+    var btn = $("#loginBtn");
+    btn.disabled = true; btn.textContent = "Connexion…";
+    sb.auth.signInWithPassword({ email: $("#aEmail").value.trim(), password: $("#aPassword").value })
+      .then(function (res) {
+        btn.disabled = false; btn.textContent = "Se connecter";
+        if (res.error) {
+          err.textContent = "Connexion refusée — vérifiez l'e-mail et le mot de passe administrateur.";
+          err.style.display = "block";
+          return;
+        }
+        showDash();
+      }, function () {
+        btn.disabled = false; btn.textContent = "Se connecter";
+        err.textContent = "Connexion impossible — vérifiez votre connexion internet.";
+        err.style.display = "block";
+      });
+  });
+
+  signOutLink.addEventListener("click", function (ev) {
+    ev.preventDefault();
+    sb.auth.signOut().then(function () { showLogin(); });
+  });
+  $("#refreshBtn").addEventListener("click", loadAll);
+
+  sb.auth.getSession().then(function (res) {
+    if (res.data && res.data.session) showDash(); else showLogin();
+  }, function () { showLogin(); });
+})();
+</script>
+</body>
+</html>

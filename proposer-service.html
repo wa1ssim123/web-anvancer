@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>try{var l=localStorage.getItem('hn-lang')||localStorage.getItem('mihna-lang');if(l&&(l==='en'||l==='ar')){document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');document.documentElement.classList.add('hn-pre');setTimeout(function(){document.documentElement.classList.remove('hn-pre')},1600);}}catch(e){}</script>
+<style>html.hn-pre body{opacity:0!important}</style>
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Proposez votre service sur NovaServices by Horenova : décrivez-le, ajoutez vos photos, l'équipe Horenova le valide avant publication. Gratuit.">
+<title>Proposer un service — NovaServices · Horenova</title>
+<link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/novaservices.css">
+</head>
+<body>
+
+<header class="ns-top">
+  <a class="brand" href="/services.html">
+    <img src="/assets/logo-horenova.png" alt="Horenova">
+    <div><b>NovaServices</b><small>BY HORENOVA</small></div>
+  </a>
+  <button class="menu" id="menuBtn" aria-controls="nav" aria-expanded="false" aria-label="Menu">☰</button>
+  <nav class="nav" id="nav">
+    <a href="/">Horenova</a>
+    <a href="/services.html">Services</a>
+    <a href="/services.html#comment">Comment ça marche</a>
+    <select id="language" aria-label="Langue"><option value="fr">FR</option><option value="ar">العربية</option><option value="en">EN</option></select>
+  </nav>
+</header>
+
+<main>
+  <div class="form-wrap">
+    <div style="text-align:center;margin:26px 0 26px">
+      <span class="kicker">Prestataires</span>
+      <h1 style="font:500 clamp(34px,5vw,54px)/1.1 Georgia,serif;letter-spacing:-1.5px;margin:12px 0 10px">Proposer un service</h1>
+      <p style="color:var(--muted);line-height:1.65;max-width:560px;margin:0 auto">Dites-nous tout : votre service, vos prix, votre ville, vos photos. L'équipe Horenova lit chaque demande et la valide avant publication — c'est gratuit.</p>
+    </div>
+
+    <div class="form-card">
+      <div id="soonNotice" style="display:none;margin-bottom:20px">
+        <div class="notice">⏳ <b>Envoi bientôt disponible.</b> Le formulaire est prêt — l'ouverture des envois arrive très vite. Revenez dans quelques jours pour proposer votre service.</div>
+      </div>
+
+      <form id="svcForm" novalidate>
+        <div class="f-grid">
+          <div class="f-field" data-req>
+            <label for="fProvider">Votre nom ou celui de votre enseigne <i>*</i></label>
+            <input id="fProvider" type="text" maxlength="80" placeholder="Ex. : Salma B. — Salon Lumière" autocomplete="name">
+            <span class="f-err">Indiquez votre nom ou le nom de votre enseigne.</span>
+          </div>
+          <div class="f-field" data-req>
+            <label for="fTitle">Titre de votre service <i>*</i></label>
+            <input id="fTitle" type="text" maxlength="90" placeholder="Ex. : Coiffure & beauté à domicile">
+            <span class="f-err">Donnez un titre clair à votre service (au moins 8 caractères).</span>
+          </div>
+          <div class="f-field" data-req>
+            <label for="fCategory">Catégorie <i>*</i></label>
+            <select id="fCategory"><option value="">— Choisir une catégorie —</option></select>
+            <span class="f-err">Choisissez la catégorie de votre service.</span>
+          </div>
+          <div class="f-field" data-req>
+            <label for="fCity">Ville <i>*</i></label>
+            <input id="fCity" type="text" maxlength="50" placeholder="Ex. : Casablanca" autocomplete="address-level2">
+            <span class="f-err">Indiquez la ville où vous proposez ce service.</span>
+          </div>
+          <div class="f-field full" data-req>
+            <label for="fDesc">Description complète <i>*</i></label>
+            <textarea id="fDesc" maxlength="1500" placeholder="Décrivez votre service en détail : ce que vous faites, pour qui, vos délais, vos garanties, vos zones d'intervention…"></textarea>
+            <span class="hint">Plus la description est précise, plus les clients vous font confiance (au moins 40 caractères).</span>
+            <span class="f-err">Décrivez votre service en au moins 40 caractères.</span>
+          </div>
+          <div class="f-field">
+            <label for="fPrice">Prix (texte libre)</label>
+            <input id="fPrice" type="text" maxlength="60" placeholder="Ex. : à partir de 200 DH — ou « sur devis »">
+            <span class="hint">Optionnel, mais un prix clair attire plus d'appels.</span>
+          </div>
+          <div class="f-field" data-req>
+            <label for="fPhone">Téléphone <i>*</i></label>
+            <input id="fPhone" type="tel" maxlength="20" placeholder="Ex. : 06 12 34 56 78" autocomplete="tel">
+            <span class="f-err">Indiquez un numéro de téléphone marocain valide.</span>
+          </div>
+          <div class="f-field">
+            <label for="fWhatsapp">WhatsApp</label>
+            <input id="fWhatsapp" type="tel" maxlength="20" placeholder="Si différent du téléphone">
+            <span class="hint">Laissez vide si c'est le même numéro que le téléphone.</span>
+          </div>
+          <div class="f-field">
+            <label for="fEmail">E-mail</label>
+            <input id="fEmail" type="email" maxlength="120" placeholder="vous@exemple.ma" autocomplete="email">
+            <span class="f-err">Cet e-mail ne semble pas valide.</span>
+          </div>
+          <div class="f-field full">
+            <label>Vos photos (4 maximum)</label>
+            <div class="photos" id="photoSlots"></div>
+            <span class="hint">Des photos réelles de votre travail : c'est ce qui décide les clients. JPG ou PNG, 5 Mo maximum chacune.</span>
+          </div>
+        </div>
+
+        <div class="notice" style="margin:20px 0">🛡️ <b>Validation Horenova :</b> votre annonce ne sera <b>pas publiée tout de suite</b>. Notre équipe la lit, la vérifie, puis la met en ligne. Vous n'avez rien d'autre à faire.</div>
+
+        <p class="f-err" id="formError" style="font-size:14px;margin:0 0 14px"></p>
+        <button class="btn" id="submitBtn" type="submit" style="width:100%;padding:16px">Envoyer ma demande →</button>
+      </form>
+
+      <div class="success" id="successBox" style="display:none">
+        <div class="ring">✓</div>
+        <h2>Demande envoyée !</h2>
+        <p>L'équipe Horenova la valide avant publication. Dès qu'elle est en ligne, les clients pourront vous appeler et vous écrire sur WhatsApp directement.</p>
+        <a class="btn ghost" href="/services.html">Voir les services</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="ns-foot">
+  <span>NovaServices by Horenova · Maroc</span>
+  <span><a href="/">Horenova</a> · <a href="/services.html">Services</a></span>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="/assets/novaservices-config.js"></script>
+<script src="/assets/novaservices.js"></script>
+<script src="/assets/i18n-dict.js"></script>
+<script src="/assets/i18n-novaservices.js"></script>
+<script src="/assets/i18n.js"></script>
+<script>
+(function () {
+  "use strict";
+  var $ = function (s) { return document.querySelector(s); };
+
+  var menuBtn = $("#menuBtn"), nav = $("#nav");
+  menuBtn.addEventListener("click", function () {
+    var open = nav.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+
+  /* ——— catégories ——— */
+  var sel = $("#fCategory");
+  window.NS.CATEGORIES.forEach(function (c) {
+    var o = document.createElement("option");
+    o.value = c; o.textContent = c;
+    sel.appendChild(o);
+  });
+
+  /* ——— état « bientôt disponible » si backend non configuré ——— */
+  var ready = window.NS.configOk();
+  if (!ready) {
+    $("#soonNotice").style.display = "";
+    var b = $("#submitBtn");
+    b.disabled = true;
+    b.textContent = "Envoi bientôt disponible";
+  }
+
+  /* ——— photos : 4 emplacements avec aperçu ——— */
+  var files = [null, null, null, null];
+  var slotsBox = $("#photoSlots");
+  for (var i = 0; i < 4; i++) {
+    (function (idx) {
+      var slot = document.createElement("label");
+      slot.className = "photo-slot";
+      slot.innerHTML = "<span>+ Photo " + (idx + 1) + "</span>";
+      var input = document.createElement("input");
+      input.type = "file";
+      input.accept = "image/jpeg,image/png,image/webp";
+      slot.appendChild(input);
+      input.addEventListener("change", function () {
+        var f = input.files && input.files[0];
+        if (!f) return;
+        if (f.size > 5 * 1024 * 1024) { alert("Cette photo dépasse 5 Mo — choisissez-en une plus légère."); input.value = ""; return; }
+        files[idx] = f;
+        var url = URL.createObjectURL(f);
+        slot.querySelectorAll("img,.rm").forEach(function (n) { n.remove(); });
+        var img = document.createElement("img");
+        img.src = url; img.alt = "";
+        slot.appendChild(img);
+        var rm = document.createElement("button");
+        rm.type = "button"; rm.className = "rm"; rm.textContent = "✕"; rm.setAttribute("aria-label", "Retirer la photo");
+        rm.addEventListener("click", function (ev) {
+          ev.preventDefault(); ev.stopPropagation();
+          files[idx] = null; input.value = "";
+          img.remove(); rm.remove();
+        });
+        slot.appendChild(rm);
+      });
+      slotsBox.appendChild(slot);
+    })(i);
+  }
+
+  /* ——— validation ——— */
+  function mark(input, ok) {
+    var field = input.closest(".f-field");
+    if (field) field.classList.toggle("invalid", !ok);
+    return ok;
+  }
+  function maPhone(v) {
+    var d = String(v || "").replace(/\D/g, "");
+    if (d.indexOf("00212") === 0) d = d.slice(2);
+    if (d.indexOf("212") === 0) d = "0" + d.slice(3);
+    return /^0[5-7]\d{8}$/.test(d);
+  }
+  function validate() {
+    var ok = true;
+    ok = mark($("#fProvider"), $("#fProvider").value.trim().length >= 2) && ok;
+    ok = mark($("#fTitle"), $("#fTitle").value.trim().length >= 8) && ok;
+    ok = mark($("#fCategory"), !!sel.value) && ok;
+    ok = mark($("#fCity"), $("#fCity").value.trim().length >= 2) && ok;
+    ok = mark($("#fDesc"), $("#fDesc").value.trim().length >= 40) && ok;
+    ok = mark($("#fPhone"), maPhone($("#fPhone").value)) && ok;
+    var em = $("#fEmail").value.trim();
+    ok = mark($("#fEmail"), em === "" || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)) && ok;
+    return ok;
+  }
+  ["fProvider", "fTitle", "fCategory", "fCity", "fDesc", "fPhone", "fEmail"].forEach(function (id) {
+    var el = document.getElementById(id);
+    el.addEventListener("input", function () { el.closest(".f-field").classList.remove("invalid"); });
+    el.addEventListener("change", function () { el.closest(".f-field").classList.remove("invalid"); });
+  });
+
+  /* ——— envoi ——— */
+  var form = $("#svcForm");
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var formError = $("#formError");
+    formError.style.display = "none";
+    if (!ready) return;
+    if (!validate()) {
+      formError.textContent = "Certains champs sont à corriger — ils sont entourés en rouge.";
+      formError.style.display = "block";
+      var firstBad = form.querySelector(".f-field.invalid input,.f-field.invalid select,.f-field.invalid textarea");
+      if (firstBad) firstBad.focus();
+      return;
+    }
+    var sb = window.NS.client();
+    if (!sb) { formError.textContent = "Service momentanément indisponible — réessayez dans quelques minutes."; formError.style.display = "block"; return; }
+    var btn = $("#submitBtn");
+    btn.disabled = true;
+    btn.textContent = "Envoi en cours…";
+
+    var photoUrls = [];
+    var uploads = files.map(function (f, idx) {
+      if (!f) return Promise.resolve();
+      var ext = (f.name.split(".").pop() || "jpg").toLowerCase().replace(/[^a-z0-9]/g, "") || "jpg";
+      var path = Date.now() + "-" + idx + "-" + Math.random().toString(36).slice(2, 9) + "." + ext;
+      return sb.storage.from("service-photos").upload(path, f, { contentType: f.type || "image/jpeg", upsert: false })
+        .then(function (res) {
+          if (res.error) throw res.error;
+          var pub = sb.storage.from("service-photos").getPublicUrl(path);
+          if (pub && pub.data && pub.data.publicUrl) photoUrls[idx] = pub.data.publicUrl;
+        });
+    });
+
+    Promise.all(uploads).then(function () {
+      var row = {
+        status: "pending",
+        title: $("#fTitle").value.trim(),
+        category: sel.value,
+        city: $("#fCity").value.trim(),
+        description: $("#fDesc").value.trim(),
+        price_text: $("#fPrice").value.trim() || null,
+        provider_name: $("#fProvider").value.trim(),
+        phone: $("#fPhone").value.trim(),
+        whatsapp: $("#fWhatsapp").value.trim() || null,
+        email: $("#fEmail").value.trim() || null,
+        photo_urls: photoUrls.filter(Boolean)
+      };
+      return sb.from("services").insert(row);
+    }).then(function (res) {
+      if (res && res.error) throw res.error;
+      form.style.display = "none";
+      $("#successBox").style.display = "";
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }).catch(function () {
+      btn.disabled = false;
+      btn.textContent = "Envoyer ma demande →";
+      formError.textContent = "L'envoi n'a pas abouti — vérifiez votre connexion puis réessayez. Si le problème continue, écrivez-nous depuis la page d'accueil Horenova.";
+      formError.style.display = "block";
+    });
+  });
+})();
+</script>
+</body>
+</html>
