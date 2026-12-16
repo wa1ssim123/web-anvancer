@@ -1,6 +1,10 @@
 name: Hero film v15 one-shot deploy
 
 on:
+  push:
+    branches: [horenova-free-deploy-2026]
+    paths:
+      - .github/workflows/hero-film-v15-deploy.yml
   workflow_dispatch:
 
 permissions:
