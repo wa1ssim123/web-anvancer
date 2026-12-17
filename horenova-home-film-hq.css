@@ -161,7 +161,7 @@ background:radial-gradient(ellipse 48% 47% at 50% 50%,rgba(5,9,12,.60),rgba(5,9,
  * The image ALWAYS fills one layer; no delta WebP animation patches.
  * JS adds hn-ios-loop-active after removing the native video players. */
 .hn-intro-film.hn-ios-loop-active{
- position:absolute!important;inset:0!important;overflow:hidden!important;
+ position:fixed!important;inset:0!important;overflow:hidden!important;
 }
 .hn-intro-film.hn-ios-loop-active .hn-film-clip{display:none!important}
 .hn-intro-film.hn-ios-loop-active>.hn-ios-motion:not([hidden]){
