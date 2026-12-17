@@ -1,6 +1,6 @@
 /* Cinematic 4K Morocco + cuisine intro, preserving all existing intro text and the ENTRER button. */
 .hn-intro{background:#101316!important;isolation:isolate}
-.hn-intro-film{position:absolute;inset:0;overflow:hidden;z-index:0;background:#101316 url("https://static.wixstatic.com/media/d0158d_93b5716ed6c849d28888a69876201330f002.jpg") center center/cover no-repeat;pointer-events:none}
+.hn-intro-film{position:fixed;inset:0;overflow:hidden;z-index:0;background:#101316 url("https://static.wixstatic.com/media/d0158d_93b5716ed6c849d28888a69876201330f002.jpg") center center/cover no-repeat;pointer-events:none}
 .hn-film-clip{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:center center;opacity:0;transition:opacity 1.45s ease;filter:saturate(.97) contrast(1.03);pointer-events:none;transform:translateZ(0)}
 .hn-film-clip.is-active{opacity:1}
 .hn-intro::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
@@ -86,7 +86,7 @@ background:radial-gradient(ellipse 48% 47% at 50% 50%,rgba(5,9,12,.60),rgba(5,9,
 }
 .hn-intro-film.is-media-playing::before{opacity:0}
 .hn-film-clip{z-index:1}
-.hn-film-clip:not(.is-playing){opacity:0!important}
+/* 2026-12-17 : le clip ACTIF reste toujours visible (dernière image figée si micro-pause) — plus aucun flash noir. La visibilité ne dépend que de .is-active. */
 @keyframes hn-poster-drift{
  from{transform:scale(1) translate3d(-1%,0,0)}
  to{transform:scale(1.09) translate3d(1%,1%,0)}
@@ -252,3 +252,6 @@ background:radial-gradient(ellipse 48% 47% at 50% 50%,rgba(5,9,12,.60),rgba(5,9,
 
 /* The expanded support/contact footer must wrap instead of stretching tablet layouts. */
 @media(max-width:1000px){.hn-home-footer{display:flex;flex-wrap:wrap;justify-content:flex-start;column-gap:19px;row-gap:14px;max-width:100%;min-width:0;box-sizing:border-box}.hn-home-footer>a,.hn-home-footer>p,.hn-home-footer>div{min-width:0;max-width:100%;flex:0 1 auto}}
+
+/* 2026-12-17 — Fond animé PLEIN ÉCRAN (ordre Wassim) : le film et son voile restent collés à l'écran sur toute la hauteur, même quand le contenu de l'intro défile (PC comme mobile). Plus aucune zone noire statique. */
+.hn-home .hn-intro::after{position:fixed}

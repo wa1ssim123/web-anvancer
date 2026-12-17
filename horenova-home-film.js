@@ -140,109 +140,103 @@
  const connection=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
  const desktop=window.matchMedia('(min-width: 1180px)').matches;
  const quality=desktop&&!connection?.saveData&&(!connection?.effectiveType||/4g/i.test(connection.effectiveType))?'4k':'1080';
- let active=0,closed=false,switching=false,cycle=null,crossfade=null,retry=null;
+ let active=0,closed=false,switching=false,cycle=null;
 
- function clearTimers(){
-  clearTimeout(cycle);clearTimeout(crossfade);clearTimeout(retry);
-  cycle=crossfade=retry=null;
- }
+ function clearCycle(){clearTimeout(cycle);cycle=null;}
  function prepare(video){
   video.muted=true;video.defaultMuted=true;
   video.autoplay=false;video.removeAttribute('autoplay');video.loop=true;video.playsInline=true;video.controls=false;
   video.disablePictureInPicture=true;video.disableRemotePlayback=true;
   video.setAttribute('muted','');video.setAttribute('playsinline','');
-  video.setAttribute('webkit-playsinline','');
-  video.setAttribute('disablepictureinpicture','');
-  video.setAttribute('disableremoteplayback','');
-  video.removeAttribute('controls');
+  video.setAttribute('webkit-playsinline','');video.setAttribute('disablepictureinpicture','');
+  video.setAttribute('disableremoteplayback','');video.removeAttribute('controls');
   video.preload='auto';
-  if(!video.dataset.loaded){
+  // La source n'est posée que si elle manque : jamais détruite, pour que le
+  // retour sur la page (bouton retour, bfcache) reparte instantanément.
+  if(!video.getAttribute('src')){
    video.src=video.dataset[quality]||video.dataset['1080'];
-   video.dataset.loaded='yes';
    video.load();
   }
  }
- async function start(video){
-  if(closed||document.hidden||reduced)return false;
+ function playClip(video){
   prepare(video);
   try{
-   await video.play();
-   if(closed || video.paused || video.readyState<2) return false;
-   video.classList.add('is-playing');
-   film.classList.add('is-media-playing');
-   return true;
-  }catch{
-   video.classList.remove('is-playing');
-   return false;
-  }
+   const p=video.play();
+   if(p&&p.catch)p.catch(()=>{});
+  }catch(error){}
  }
  function schedule(delay=7600){
-  clearTimeout(cycle);
+  clearCycle();
   if(closed||document.hidden||reduced)return;
   cycle=setTimeout(switchClip,delay);
  }
- async function ensureCurrent(){
+ function switchClip(){
   if(closed||document.hidden||reduced||switching)return;
-  if(clips[active].paused){
-   const ok=await start(clips[active]);
-   if(!ok){film.classList.remove('is-media-playing');clearTimeout(retry);retry=setTimeout(ensureCurrent,3500);return;}
-  }
-  schedule();
- }
- async function switchClip(){
-  if(closed||document.hidden||reduced||switching)return;
-  switching=true;
   const old=clips[active],nextIndex=1-active,next=clips[nextIndex];
-  const ok=await start(next);
-  if(closed||document.hidden){switching=false;return;}
-  if(!ok){
-   // Preserve the running first clip, never crossfade to a paused video.
-   switching=false;schedule(3400);return;
-  }
-  next.classList.add('is-active');
-  old.classList.remove('is-active');
-  active=nextIndex;
-  crossfade=setTimeout(()=>{
-   if(closed)return;
-   old.pause();
-   old.classList.remove('is-playing');
-  },1540);
-  switching=false;
-  schedule(7600);
+  switching=true;
+  let begun=false;
+  const begin=()=>{
+   if(begun)return;begun=true;
+   next.removeEventListener('playing',begin);
+   if(closed||document.hidden){switching=false;return;}
+   next.classList.add('is-active');
+   old.classList.remove('is-active');
+   active=nextIndex;
+   setTimeout(()=>{if(!closed)old.pause();},1600);
+   switching=false;
+   schedule(7600);
+  };
+  next.addEventListener('playing',begin);
+  playClip(next);
+  setTimeout(()=>{if(!next.paused)begin();},60);
+  // Si le clip suivant ne démarre pas, on garde l'actuel et on réessaie plus tard.
+  setTimeout(()=>{
+   next.removeEventListener('playing',begin);
+   if(switching&&active!==nextIndex){switching=false;schedule(3000);}
+  },4000);
+ }
+ function ensureCurrent(){
+  if(closed||document.hidden||reduced)return;
+  const current=clips[active];
+  prepare(current);
+  if(current.paused)playClip(current);
+  film.classList.add('is-media-playing');
+  if(!cycle&&!switching)schedule();
  }
  function stop(){
-  closed=true;clearTimers();
-  clips.forEach(video=>{video.pause();video.removeAttribute('src');video.load();video.classList.remove('is-playing');});
+  // On ne détruit JAMAIS la source : au retour, le film repart sans écran noir.
+  closed=true;clearCycle();
+  clips.forEach(video=>video.pause());
  }
- for(const video of clips){
-  video.addEventListener('playing',()=>video.classList.add('is-playing'));
+ clips.forEach(video=>{
   video.addEventListener('pause',()=>{
-   if(closed||document.hidden||video!==clips[active]||switching)return;
-   video.classList.remove('is-playing');
-   clearTimeout(retry);retry=setTimeout(ensureCurrent,500);
+   if(closed||document.hidden||switching||video!==clips[active])return;
+   // Micro-pause (buffering, économie d'énergie) : relance douce, le clip
+   // actif reste visible — plus aucun clignotement noir.
+   setTimeout(()=>{if(!closed&&!document.hidden&&video===clips[active]&&video.paused)playClip(video);},700);
   });
   video.addEventListener('error',()=>{
-   video.classList.remove('is-playing');
-   if(video===clips[active])film.classList.remove('is-media-playing');
+   if(video===clips[active])setTimeout(ensureCurrent,1500);
   });
- }
- if(!reduced){
-  // Start just one stream; preload the second only when needed on mobile.
-  void ensureCurrent();
- }
+ });
+ if(!reduced)ensureCurrent();
  intro.querySelector('button')?.addEventListener('click',()=>{setTimeout(stop,1100)},{once:true});
  document.addEventListener('visibilitychange',()=>{
-  if(closed||reduced)return;
+  if(reduced)return;
   if(document.hidden){
-   clearTimers();
-   for(const video of clips) video.pause();
-  }else{
-   void ensureCurrent();
+   clearCycle();
+   clips.forEach(video=>video.pause());
+  }else if(!closed){
+   ensureCurrent();
   }
  });
- window.addEventListener('pageshow',()=>{if(!closed)void ensureCurrent()});
- // Autoplay may be rejected on iOS Low Power Mode. Retry only following a genuine gesture.
- const retryAfterGesture=()=>{if(!closed&&!document.hidden&&!reduced)void ensureCurrent()};
+ window.addEventListener('pageshow',()=>{
+  if(reduced)return;
+  // Retour sur la page : si l'intro est de nouveau visible, le film repart.
+  if(!intro.classList.contains('gone')){closed=false;ensureCurrent();}
+ });
+ // Autoplay may be rejected in low-power modes. Retry only following a genuine gesture.
+ const retryAfterGesture=()=>{if(!closed&&!document.hidden&&!reduced)ensureCurrent()};
  document.addEventListener('pointerdown',retryAfterGesture,{passive:true});
  document.addEventListener('keydown',retryAfterGesture);
 })();
