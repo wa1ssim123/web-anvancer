@@ -1,0 +1,118 @@
+/* ============================================================================
+   HORENOVA — Espace admin/manager CLASSÉ (panneaux statiques + activation
+   conditionnelle). Chargée sur admin.html et manager.html uniquement.
+   ----------------------------------------------------------------------------
+   Principes anti-casse :
+   - Aucun contenu n'est déplacé : les sections sont dans le HTML, les modules
+     se montent exactement comme avant, à la même place, dans le même ordre.
+   - Sans JS (ou si un module manque), TOUT reste visible en défilement
+     complet : c'est l'état par défaut, cette feuille ne masque RIEN.
+   - Le masquage n'existe que sous .hn-classified (posé par admin-panels.js
+     APRÈS vérification que chaque section contient son module) et uniquement
+     via l'attribut [hidden] sur les racines de panneaux.
+   - Largeurs blindées : la page ne défile JAMAIS horizontalement ; seuls des
+     conteneurs internes peuvent défiler.
+   ============================================================================ */
+
+/* --- Socle anti-débordement ------------------------------------------------ */
+body[data-hn12="admin"]{overflow-x:clip}
+[data-hn-panel]{min-width:0;max-width:100%;scroll-margin-top:150px}
+[data-hn-panel] img,[data-hn-panel] video,[data-hn-panel] iframe{max-width:100%}
+[data-hn-panel] table{max-width:100%}
+/* Un tableau large défile dans son propre bloc, jamais dans la page. */
+[data-hn-panel] table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+[data-hn-panel] :where(.hub-layout,.hub-head,.hub-controls,.hub-request-actions,
+  .hn-audience-grid,.hn-admin-publication-stats,.hn-pub-row,.hn-pub-row-actions,
+  .hca-input-row,.hca-content,.hn-support-admin-header,.hn-support-admin-metrics,
+  .hspa-connections,.co-module-content){min-width:0}
+[data-hn-panel] :where(.hub-layout,.hub-head,.hub-controls,.hub-request-actions,
+  .hn-audience-grid,.hn-admin-publication-stats,.hn-pub-row,.hn-pub-row-actions,
+  .hca-input-row,.hca-content,.hn-support-admin-header,.hn-support-admin-metrics,
+  .hspa-connections,.co-module-content) > *{min-width:0}
+[data-hn-panel] :where(p,span,strong,small,li,td,th,dd,dt,a,summary,h2,h3,h4){overflow-wrap:anywhere}
+
+/* --- Le masquage classé : uniquement sous .hn-classified ------------------- */
+.hn-classified [data-hn-panel][hidden]{display:none!important}
+/* Les CSS historiques du hub imposent display:grid!important avec des
+   sélecteurs à ID (body[data-hn12] #adminGate .hub-layout / .hub-head,
+   spécificité 1,2,1) : il faut un sélecteur plus fort (1,3,1) pour que le
+   masquage des panneaux enfants de #adminGate gagne à tous les coups. */
+body[data-hn12="admin"] #adminGate [data-hn-panel][hidden]{display:none!important}
+
+/* --- Barre de navigation des sections -------------------------------------- */
+/* Barre horizontale à défilement INTERNE : elle ne peut pas élargir la page. */
+.hn-panels-nav{
+  position:sticky;top:84px;z-index:60;scroll-margin-top:150px;
+  display:flex;gap:8px;align-items:center;
+  max-width:100%;overflow-x:auto;overflow-y:hidden;
+  padding:10px 2px;margin:0 0 18px;
+  scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  background:linear-gradient(180deg,rgba(244,239,228,.97),rgba(244,239,228,.88));
+  border-radius:14px;
+}
+.hn-panels-nav::-webkit-scrollbar{display:none}
+.hn-panels-nav button{
+  flex:0 0 auto;min-height:44px;padding:10px 16px;
+  border:1px solid #0e2233;border-radius:999px;
+  background:#ffffff;color:#0e2233;
+  font:600 14px/1.15 "Inter",system-ui,sans-serif;letter-spacing:.01em;
+  cursor:pointer;white-space:nowrap;
+}
+.hn-panels-nav button:hover{background:#eef2f0}
+.hn-panels-nav button.active{
+  background:#0e2233;color:#ffffff;border-color:#0e2233;
+  box-shadow:0 6px 18px rgba(14,34,51,.28);
+}
+.hn-panels-nav button:focus-visible{outline:2px solid #c9a45c;outline-offset:2px}
+.hn-panels-nav .hn-panels-badge{
+  display:inline-block;min-width:20px;margin-left:7px;padding:1px 6px;
+  border-radius:999px;background:#a52419;color:#fff;
+  font-size:12px;font-weight:800;text-align:center;vertical-align:1px;
+}
+.hn-panels-nav button.active .hn-panels-badge{background:#c9a45c;color:#0e2233}
+
+/* --- Vue d'ensemble : cartes KPI ------------------------------------------- */
+/* Contrastes calculés (fond #0e2233) : blanc 16,3:1 · or clair #d9c07a 9,2:1
+   · gris bleuté #b7c9d6 9,7:1 — tous ≥ 4,5:1, vérifiés par test automatisé. */
+.hn-panels-overview{margin:0 0 26px}
+.hn-panels-kpis{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;
+  margin:0 0 14px;padding:0;list-style:none;
+}
+@media(min-width:900px){.hn-panels-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1280px){.hn-panels-kpis{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.hn-kpi{
+  min-width:0;padding:14px 14px 12px;border-radius:16px;
+  background:#0e2233;color:#ffffff;
+  box-shadow:0 10px 26px rgba(14,34,51,.22);
+  display:flex;flex-direction:column;gap:3px;
+}
+.hn-kpi span{
+  color:#d9c07a;font:700 11.5px/1.3 "Inter",system-ui,sans-serif;
+  letter-spacing:.09em;text-transform:uppercase;
+}
+.hn-kpi strong{
+  color:#ffffff;font:700 30px/1.05 "Fraunces",Georgia,serif;font-variant-numeric:tabular-nums;
+}
+.hn-kpi small{color:#b7c9d6;font-size:12px;line-height:1.35}
+.hn-panels-shortcuts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.hn-panels-shortcuts a,.hn-panels-shortcuts button{
+  flex:0 1 auto;min-height:44px;padding:11px 15px;
+  display:inline-flex;align-items:center;
+  border:1px solid #0e2233;border-radius:999px;
+  background:#f4efe4;text-decoration:none;
+  /* Le thème admin force une couleur de lien dorée claire (#e8c486) pensée
+     pour fonds sombres : sur ces pastilles crème elle serait illisible
+     (≈1,6:1). Couleur verrouillée pour ce composant uniquement. */
+  color:#0e2233!important;-webkit-text-fill-color:#0e2233!important;
+  font:600 13.5px/1.2 "Inter",system-ui,sans-serif;cursor:pointer;
+}
+.hn-panels-shortcuts a:hover,.hn-panels-shortcuts button:hover{background:#e9e1cd}
+.hn-panels-note{color:#43536b;font-size:12.5px;line-height:1.5;margin:4px 0 0;max-width:62ch}
+
+/* Sur très petit écran, la barre de sections passe sous l'en-tête fixe. */
+@media(max-width:700px){
+  .hn-panels-nav{top:76px}
+  [data-hn-panel]{scroll-margin-top:140px}
+  .hn-kpi strong{font-size:26px}
+}
