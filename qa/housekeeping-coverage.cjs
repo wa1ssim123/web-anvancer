@@ -25,7 +25,7 @@ const shop=read('shop-products-atelier-20261113.js');
 const products=JSON.parse(shop.match(/^const PRODUCTS = (\[[^\n]+\]);/)[1]);
 assert.equal(products.length,9);
 for(const id of ['housekeeping-tunic','housekeeping-jacket','housekeeping-duo']){
-  assert.ok(products.some(p=>p.id===id&&p.cat==='ÉTAGE'&&p.img.startsWith('https://static.wixstatic.com/media/')));
+  assert.ok(products.some(p=>p.id===id&&p.cat==='ÉTAGE'&&p.img.startsWith('/assets/shop-atelier-')));
   assert.ok(read('horenova-wardrobe-atelier-20261113.js').includes("id:'"+id+"'"));
 }
 assert.ok(read('shop.html').includes('data-shop-filter="ÉTAGE"'));

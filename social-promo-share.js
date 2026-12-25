@@ -1,13 +1,13 @@
 /* HORENOVA official promotional posters (uploaded by the owner).
  * The image changes at every user-initiated copy, without immediate repeats.
- * Media is stored in HORENOVA's own Wix Media Manager.
+ * Media is stored in HORENOVA's own media library.
  */
 export const PROMO_IMAGES=Object.freeze([
- 'https://static.wixstatic.com/media/d0158d_0567d574c9cf463e92d49454e4be181c~mv2.jpg',
- 'https://static.wixstatic.com/media/d0158d_e63bc288c1dc4c77a2ed6f6101941268~mv2.jpg',
- 'https://static.wixstatic.com/media/d0158d_84ce4d96fe64462784b4b8a6de956f87~mv2.jpg',
- 'https://static.wixstatic.com/media/d0158d_8708b67c54f84b4ea126b7ba2aa59569~mv2.jpg',
- 'https://static.wixstatic.com/media/d0158d_94f90047e5014b61913ad975b913e88f~mv2.jpg'
+ '/assets/promo-share-1.jpg',
+ '/assets/promo-share-2.jpg',
+ '/assets/promo-share-3.jpg',
+ '/assets/promo-share-4.jpg',
+ '/assets/promo-share-5.jpg'
 ]);
 let lastPromo=-1;
 export function nextPromoImage(random=Math.random){

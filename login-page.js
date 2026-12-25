@@ -1,6 +1,6 @@
-import { login, register, verifyEmail, logout, subscribeMember, getMemberState, refreshMember } from "/js/wix/member-store.js";
-import { queryItems, insertItem } from "/js/wix/items.js";
-import { prepareCaptcha, captchaTokensFor, resetCaptcha, invisibleCaptchaTokens } from "/wix-captcha.js";
+import { login, register, verifyEmail, logout, subscribeMember, getMemberState, refreshMember } from "/js/hn/member-store.js";
+import { queryItems, insertItem } from "/js/hn/items.js";
+import { prepareCaptcha, captchaTokensFor, resetCaptcha, invisibleCaptchaTokens } from "/hn-captcha.js";
 
 const params=new URLSearchParams(location.search);
 const requestedMode=params.get('mode')==='signup'?'signup':'signin';
@@ -271,7 +271,7 @@ function init(){
   const step=guide.querySelector('.hn-auth-stepper span:last-child');if(step)step.innerHTML='<b>3</b> Postuler';
  }
  const verificationInfo=document.createElement('div');verificationInfo.className='hn-verify-guide';
- verificationInfo.innerHTML='<strong>Votre compte est déjà créé.</strong><p>Ouvrez l’e-mail de Wix, récupérez le code de vérification et saisissez-le ici. Ne créez pas un deuxième compte. Si votre messagerie ouvre un nouvel onglet, revenez sur cette page.</p>';
+ verificationInfo.innerHTML='<strong>Votre compte est déjà créé.</strong><p>Ouvrez l’e-mail de vérification, récupérez le code de vérification et saisissez-le ici. Ne créez pas un deuxième compte. Si votre messagerie ouvre un nouvel onglet, revenez sur cette page.</p>';
  verify.insertBefore(verificationInfo,verify.querySelector('h2').nextSibling);
  // The Wix email contains a six-digit code. A new browser tab cannot re-use
  // the prior tab's ephemeral security token: sign-in starts a fresh trusted challenge.
@@ -281,7 +281,7 @@ function init(){
    changeMode('signin');
    const email=readJourney()?.email;
    if(email)signin.elements.email.value=email;
-   info(signin,'Votre adresse e-mail a déjà été enregistrée. Entrez simplement votre mot de passe. Si Wix exige un nouveau code, nous afficherons la vérification ici.');
+   info(signin,'Votre adresse e-mail a déjà été enregistrée. Entrez simplement votre mot de passe. Si un nouveau code est exigé, nous afficherons la vérification ici.');
  });
  verify.append(returnButton);
  if(safeReturn){
@@ -354,7 +354,7 @@ function init(){
        throw Error(failureMessage(r,'Connexion impossible. Vérifiez vos identifiants.'));
      }
      const confirmed=await confirmedSession();
-     if(!confirmed)throw Error('Connexion acceptée, mais la session Wix n’est pas encore vérifiée. Réessayez dans un instant.');
+     if(!confirmed)throw Error('Connexion acceptée, mais la session n’est pas encore vérifiée. Réessayez dans un instant.');
      try{window.localStorage.setItem(HINT_KEY,'1')}catch{/* Private browsing, embedded browsers and restricted storage: Wix member session remains in memory. */}
      const role=await existingRole();
      if(role)go(roleDestination(role));

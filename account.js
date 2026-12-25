@@ -1,9 +1,9 @@
 import {requireRole,currentLang} from '/mihna-global.js?v=candidate-board-r4';
-import {queryItems} from '/js/wix/items.js';
+import {queryItems} from '/js/hn/items.js';
 import {hub} from '/hn-api.js';
 const auth=await requireRole(['candidate','recruiter','admin','manager'],false);
 if(auth?.role==='manager'){location.replace('/manager.html');throw Error('Redirection manager');}
-if(!auth){const {getMemberState}=await import('/js/wix/member-store.js');const member=getMemberState().member;location.replace(member?.id?'/enter.html?mode=signup&finish=1':'/enter.html?mode=signin&returnTo=%2Faccount.html');throw Error('Authentification ou rôle à finaliser');}
+if(!auth){const {getMemberState}=await import('/js/hn/member-store.js');const member=getMemberState().member;location.replace(member?.id?'/enter.html?mode=signup&finish=1':'/enter.html?mode=signin&returnTo=%2Faccount.html');throw Error('Authentification ou rôle à finaliser');}
 const dash=document.getElementById('accountDashboard'),identity=document.getElementById('accountIdentity');
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const name=document.createElement('b'),email=document.createElement('span'),badge=document.createElement('em');
@@ -18,19 +18,19 @@ if(accountHero){
    kicker:'HORENOVA · ENTREPRISES',
    heading:'Vos recrutements.<br><em>Vos futurs talents.</em>',
    subtitle:'Un cockpit professionnel pour vos offres, shifts et candidatures. Aucun quiz ni vidéo de motivation ne vous sera demandé.',
-   image:'https://headless-tfcfvgrbhgw-xwassim04-1409.wix-site-host.com/assets/restaurant.jpg'
+   image:'/assets/restaurant.jpg'
   },
   candidate:{
    kicker:'HORENOVA · CANDIDATS',
    heading:'Votre talent.<br><em>Votre avenir.</em>',
    subtitle:'Profil, langues, vidéo confidentielle, quiz métier et candidatures : tous vos progrès en un endroit.',
-   image:'https://headless-tfcfvgrbhgw-xwassim04-1409.wix-site-host.com/assets/chef-action.jpg'
+   image:'/assets/chef-action.jpg'
   },
   admin:{
    kicker:'HORENOVA · ADMINISTRATION',
    heading:'Piloter.<br><em>Protéger. Recruter.</em>',
    subtitle:'Supervision nationale des offres, validations, candidatures et mises en relation.',
-   image:'https://headless-tfcfvgrbhgw-xwassim04-1409.wix-site-host.com/assets/restaurant.jpg'
+   image:'/assets/restaurant.jpg'
   }
  };
  const page=pages[auth.role];

@@ -1,4 +1,4 @@
-import {getMemberState,subscribeMember} from '/js/wix/member-store.js';
+import {getMemberState,subscribeMember} from '/js/hn/member-store.js';
 import {hub} from '/hn-api.js';
 export function dashboardForRole(role){return role==='admin'?'/admin.html':role==='manager'?'/manager.html':'/account.html'}
 const selector='.hn-shop-exit,.hx26-menu-right a[href="/account.html"],.hn12-logo,.hn-home-brand,.hs-brand,.hn12-actions .profile,[data-hn-login]';

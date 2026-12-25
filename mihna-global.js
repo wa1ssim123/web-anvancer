@@ -1,9 +1,9 @@
-import { subscribeMember, getMemberState, logout } from "/js/wix/member-store.js";
-import { queryItems, insertItem, patchItemFields } from "/js/wix/items.js";
+import { subscribeMember, getMemberState, logout } from "/js/hn/member-store.js";
+import { queryItems, insertItem, patchItemFields } from "/js/hn/items.js";
 import "/member-navigation.js?v=r8";
 
 export const DEMO_ACCOUNTS={};
-export const MEDIA={"onboarding_ar": "https://video.wixstatic.com/video/d0158d_5a5f4cbb3bad49eda3d898bbe664cf4d/file", "onboarding_fr": "https://video.wixstatic.com/video/d0158d_ae24988eac5b496ca7db05ad8c4d5c5c/file", "onboarding_en": "https://video.wixstatic.com/video/d0158d_423e146e2ef94cb2a0ebbc04fec23d18/file", "academy_service": "https://video.wixstatic.com/video/d0158d_4badab44e7fe4504b1f1c1312807ffe4/file", "academy_barista": "https://video.wixstatic.com/video/d0158d_40eb2f2b43314bfc8474ad5f101993d8/file", "academy_cuisine": "https://video.wixstatic.com/video/d0158d_ea11b4114cf442648369e16afbd4f1e5/file", "academy_hygiene": "https://video.wixstatic.com/video/d0158d_b48bc288bf1e4458b8ccd3a6d39ea457/file"};
+export const MEDIA={"onboarding_ar": "/assets/video-onboarding-ar.mp4", "onboarding_fr": "/assets/video-onboarding-fr.mp4", "onboarding_en": "/assets/video-onboarding-en.mp4", "academy_service": "/assets/video-academy-service.mp4", "academy_barista": "/assets/video-academy-barista.mp4", "academy_cuisine": "/assets/video-academy-cuisine.mp4", "academy_hygiene": "/assets/video-academy-hygiene.mp4"};
 const DEMO_KEY='mihna-demo-session-v1';
 export const getDemoSession=()=>null;
 export function clearDemoSession(){try{localStorage.removeItem(DEMO_KEY)}catch{}}
@@ -189,7 +189,7 @@ function init(){if(document.documentElement.dataset.hnGlobalInit)return;document
  try{localStorage.removeItem('horenova-session-hint-v1')}catch{}
  try{clearDemoSession();await logout('/enter.html?mode=signin');}
  catch{
-  try{const {clearTokens}=await import('/js/wix/client.js');clearTokens()}catch{}
+  try{const {clearTokens}=await import('/js/hn/client.js');clearTokens()}catch{}
   location.replace('/enter.html?mode=signin');
  }
 },true)}

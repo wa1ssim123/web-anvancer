@@ -55,7 +55,7 @@ try{
       '/admin-print.js':['text/javascript',sources.printer],
       '/mihna-global.js':['text/javascript',"export async function requireRole(){return {role:'admin',email:'admin@example.invalid'}}"],
       '/hn-api.js':['text/javascript',api],
-      '/js/wix/items.js':['text/javascript','export async function countItems(){return 0;}']
+      '/js/hn/items.js':['text/javascript','export async function countItems(){return 0;}']
     };
     const result=modules[pathname];
     return result?route.fulfill({status:200,contentType:result[0],body:result[1]}):route.fulfill({status:404,body:''});

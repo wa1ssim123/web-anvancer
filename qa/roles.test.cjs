@@ -126,7 +126,7 @@ test('Repeated submission hits local bounded throttle and returns Retry-After wi
  }
  assert.deepEqual(values,[422,422,422,422,422,422,422,422,429,429,429]);
 });
-test('A repeated bearer token cannot generate unlimited Wix authentications',async()=>{
+test('A repeated bearer token cannot generate unlimited HORENOVA authentications',async()=>{
  const h=harness();
  const answers=[];
  for(let i=0;i<244;i++){

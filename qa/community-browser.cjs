@@ -34,7 +34,7 @@ const server=http.createServer((req,res)=>{
   for(const width of [320,390,1280]){
    const context=await browser.newContext({viewport:{width,height:830},serviceWorkers:'block',isMobile:width<500,hasTouch:width<500});
    let officialUrl=null,telegramUrl=null;
-   await context.route('**/js/wix/items.js',route=>route.fulfill({status:200,contentType:'application/javascript',body:'export async function queryItems(collection){return {items:'+JSON.stringify(wixJobs)+'};}'}));
+   await context.route('**/js/hn/items.js',route=>route.fulfill({status:200,contentType:'application/javascript',body:'export async function queryItems(collection){return {items:'+JSON.stringify(wixJobs)+'};}'}));
    await context.route('https://horenova-hub-api.onrender.com/**',route=>{
     const p=new URL(route.request().url()).pathname;
     let data,status=200;

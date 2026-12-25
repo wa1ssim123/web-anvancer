@@ -29,7 +29,7 @@ async function scenario(browser,lang,width,existingPhoto){
  await page.addInitScript(code=>localStorage.setItem('mihna-lang',code),lang);
  await page.route('https://horenova.test/**',route=>{
   const name=new URL(route.request().url()).pathname;
-  let content=name==='/apply.html'?fixture:name==='/apply.js'?app:name==='/horenova-i18n.js'?i18n:name==='/mihna-global.js'?memberModule:name==='/js/wix/items.js'?itemsModule:name==='/hn-api.js'?apiModule(existingPhoto):null;
+  let content=name==='/apply.html'?fixture:name==='/apply.js'?app:name==='/horenova-i18n.js'?i18n:name==='/mihna-global.js'?memberModule:name==='/js/hn/items.js'?itemsModule:name==='/hn-api.js'?apiModule(existingPhoto):null;
   return route.fulfill({status:content===null?404:200,contentType:name.endsWith('.js')?'text/javascript':'text/html',body:content||'not found'});
  });
  await page.goto('https://horenova.test/apply.html?id=job-001&role=Serveur');

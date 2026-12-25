@@ -1,4 +1,4 @@
-import { subscribeMember, getMemberState } from "/js/wix/member-store.js";
+import { subscribeMember, getMemberState } from "/js/hn/member-store.js";
 
 const protectedPaths = new Set([
   '/jobs.html','/shifts.html','/talents.html','/matches.html','/academy.html','/shop.html','/business.html','/explore.html',

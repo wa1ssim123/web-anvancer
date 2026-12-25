@@ -1,7 +1,7 @@
 /* PREFILL CITY */
 const __city=new URLSearchParams(location.search).get('city');if(__city){document.querySelectorAll('input[name=city]').forEach(i=>{if(!i.value)i.value=__city});}
-import { insertItem } from "/js/wix/items.js";
-import { getMemberState } from "/js/wix/member-store.js";
+import { insertItem } from "/js/hn/items.js";
+import { getMemberState } from "/js/hn/member-store.js";
 function status(form,msg,ok=false){const el=form.querySelector('[data-tourist-status]');if(el){el.textContent=msg;el.classList.toggle('ok',ok)}}
 document.querySelectorAll('.tourist-request-form').forEach(form=>{
   form.addEventListener('submit',async e=>{

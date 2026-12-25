@@ -77,7 +77,7 @@ body:not(.art-home) .media-story-grid figure,body:not(.art-home) .gallery-wall f
 body:not(.art-home) .media-story-grid img,body:not(.art-home) .gallery-wall img{filter:saturate(.9) contrast(1.05)}
 
 /* auth/account/setup pages: cinematic split surfaces */
-body.v8-auth main,body.v8-setup main,body.v8-quiz main,body.v8-apply main{min-height:100vh;padding-top:120px;background:linear-gradient(90deg,rgba(5,21,17,.74),rgba(5,21,17,.94)),url('https://headless-tfcfvgrbhgw-xwassim04-1409.wix-site-host.com/assets/chef-kitchen.jpg') center/cover fixed!important}
+body.v8-auth main,body.v8-setup main,body.v8-quiz main,body.v8-apply main{min-height:100vh;padding-top:120px;background:linear-gradient(90deg,rgba(5,21,17,.74),rgba(5,21,17,.94)),url('/assets/chef-kitchen.jpg') center/cover fixed!important}
 body.v8-auth main>section,body.v8-setup main>section,body.v8-quiz main>section,body.v8-apply main>section{max-width:1160px!important;margin:0 auto!important;border:1px solid rgba(244,211,155,.22);border-radius:34px;background:linear-gradient(135deg,rgba(6,28,22,.92),rgba(14,51,41,.88))!important;box-shadow:var(--v8-shadow);backdrop-filter:blur(28px)}
 body.v8-auth .auth-card,body.v8-setup .setup-card,body.v8-quiz .quiz-card,body.v8-apply .apply-card{background:rgba(250,240,222,.97)!important;color:#12372d!important;border-radius:26px!important}
 

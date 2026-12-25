@@ -29,7 +29,7 @@ async function scenario(browser,lang,width,height){
   }
   const pathName=url.pathname;
   if(pathName==='/')return route.fulfill({status:200,contentType:'text/html; charset=utf-8',body:html});
-  if(pathName==='/js/wix/member-store.js')return route.fulfill({status:200,contentType:'text/javascript',body:store});
+  if(pathName==='/js/hn/member-store.js')return route.fulfill({status:200,contentType:'text/javascript',body:store});
   if(pathName==='/horenova-home.js')return route.fulfill({status:200,contentType:'text/javascript',body:home});
   if(pathName==='/horenova-i18n.js')return route.fulfill({status:200,contentType:'text/javascript',body:i18n});
   if(pathName.endsWith('.js'))return route.fulfill({status:200,contentType:'text/javascript',body:''});

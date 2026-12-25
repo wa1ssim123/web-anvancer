@@ -17,7 +17,7 @@
     location.replace(toLogin);
   };
   const watchdog = setTimeout(deny, 14000);
-  import('/js/wix/member-store.js').then(({getMemberState,subscribeMember}) => {
+  import('/js/hn/member-store.js').then(({getMemberState,subscribeMember}) => {
     const decide = state => {
       if (done || state.loading) return;
       clearTimeout(watchdog);

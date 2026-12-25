@@ -1,4 +1,4 @@
-import {accessToken} from '/js/wix/client.js';
+import {accessToken} from '/js/hn/client.js';
 const BASE='https://horenova-hub-api.onrender.com';
 export async function hub(path,{method='GET',body}={}){
   const token=await accessToken(),headers={Authorization:token};

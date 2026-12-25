@@ -1,0 +1,212 @@
+// Declarations of client.ts: what this file exports, their arguments and what they return.
+// export declare const HN_API_BASE = "https://www.wixapis.com";
+// export interface Tokens {
+//     accessToken: string;
+//     refreshToken: string;
+//     expiresAt: number;
+//     role?: "visitor" | "member";
+// }
+// export interface TokenStore {
+//     load(): Tokens | null;
+//     save(tokens: Tokens): void;
+// }
+// export declare const browserTokenStore: TokenStore;
+// export declare function useTokenStore(s: TokenStore): void;
+// export declare function mintTokens(body: Record<string, string>, role?: Tokens["role"]): Promise<Tokens>;
+// export declare function loadTokens(): Tokens | null;
+// export declare function setTokens(tokens: Tokens): void;
+// export declare function clearTokens(): void;
+// export declare function accessToken(): Promise<string>;
+// export declare class HNApiError extends Error {
+//     status: number;
+//     code?: string | undefined;
+//     details?: Record<string, any>;
+//     constructor(message: string, status: number, code?: string | undefined, details?: Record<string, any>);
+// }
+// export declare function hnRequest<T = any>(path: string, { method, body, query }?: {
+//     method?: "GET" | "POST" | "PUT" | "PATCH" | "DELETE";
+//     body?: unknown;
+//     query?: Record<string, string | readonly string[]>;
+// }): Promise<T>;
+// The one auth seam for every HN REST call — the twin of app/hn/sdk.ts, over fetch. No
+// dependencies. deploy.mjs --stack static copies it flat into js/hn/ next to the core files and
+// strips it to JS (comments kept); a port to another language reads it as the specification.
+// Imports carry the .js suffix so the stripped output runs as browser ESM unchanged.
+//
+// HN_CLIENT_ID is the public OAuth client id (`appId` in hn.config.json). It is NOT a secret — it
+// only mints anonymous VISITOR tokens — so it is fine in page source. deploy.mjs writes ./config.
+//
+// THE TOKEN IS THE CART. A visitor token is the shopper's identity: their cart lives on it. Mint
+// once per shopper, persist it, refresh it — never mint per request (a fresh token is a new visitor
+// with an empty cart). Where it persists depends on where this code runs:
+//   browser — localStorage, keyed by client id so two sites on one origin don't share a token
+//             (what this file does).
+//   server (a Python/PHP/Go port) — the SHOPPER'S SESSION, one token set per shopper. Never one
+//             process-wide token for everyone: that is one shared cart for all visitors.
+//             This is the only part of a port that isn't line-for-line.
+// docs: (documentation interne)
+import { HN_CLIENT_ID } from "./config.js";
+export const HN_API_BASE = "https://www.wixapis.com";
+const TOKEN_URL = `${HN_API_BASE}/oauth2/token`;
+const STORAGE_KEY = `wix-visitor-${HN_CLIENT_ID}`;
+let memory = null;
+export const browserTokenStore = {
+    load() {
+        if (memory)
+            return memory;
+        // Accessing the localStorage global itself can throw SecurityError in
+        // sandboxed browsers; never evaluate it outside the try block.
+        try {
+            if (typeof localStorage === "undefined") return null;
+        } catch { return null; }
+        try {
+            const raw = localStorage.getItem(STORAGE_KEY);
+            if (raw)
+                memory = JSON.parse(raw);
+        }
+        catch {
+            /* disabled or corrupt storage — mint a fresh visitor */
+        }
+        return memory;
+    },
+    save(tokens) {
+        memory = tokens;
+        try {
+            if (typeof localStorage === "undefined") return;
+        } catch { return; }
+        try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(tokens));
+        }
+        catch {
+            /* storage full or disabled — the session just won't survive a reload */
+        }
+    },
+};
+let store = browserTokenStore;
+/** A port calls this once with its session-backed store. */
+export function useTokenStore(s) {
+    store = s;
+}
+// POST /oauth2/token — grantType "anonymous" mints a visitor; "refresh_token" renews and KEEPS the
+// identity (a member refresh token yields member tokens); "authorization_code" + codeVerifier turns
+// a login's authorization code into MEMBER tokens (a vertical's rest/auth.ts). `role` records which.
+export async function mintTokens(body, role = "visitor") {
+    const res = await fetch(TOKEN_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ clientId: HN_CLIENT_ID, ...body }),
+    });
+    if (!res.ok)
+        throw new Error(`HN auth failed (${res.status}).`);
+    const data = await res.json();
+    return { accessToken: data.access_token, refreshToken: data.refresh_token, expiresAt: Date.now() + data.expires_in * 1000, role };
+}
+/** The persisted token set as it is (possibly expired), or null before the first mint. */
+export function loadTokens() {
+    return store.load();
+}
+/** Adopt a token set — a member's after login. Every call from here on runs as that identity. */
+export function setTokens(tokens) {
+    store.save(tokens);
+}
+/** Drop the current identity (logout): the next call mints a fresh anonymous visitor. */
+let tokenGeneration = 0;
+export function clearTokens() {
+    tokenGeneration++;
+    pending = null;
+    store.save({ accessToken: "", refreshToken: "", expiresAt: 0 });
+}
+if (typeof window !== "undefined") {
+    window.addEventListener("storage", event => {
+        if (event.key !== STORAGE_KEY && event.key !== null) return;
+        tokenGeneration++;
+        pending = null;
+        memory = null;
+    });
+}
+// The mint or refresh in flight. Calls that start together on a new session (a page loading the
+// catalog and the cart at once) share it: two anonymous mints are two visitors, two carts.
+let pending = null;
+/** A valid access token: cached, refreshed when expired, minted on first use. */
+export async function accessToken() {
+    const t = store.load();
+    if (t && t.expiresAt - 60_000 > Date.now())
+        return t.accessToken;
+    if (pending) return pending;
+    const generation = tokenGeneration;
+    const flight = (async () => {
+        let fresh;
+        if (t?.refreshToken) {
+            try {
+                fresh = await mintTokens({ grantType: "refresh_token", refreshToken: t.refreshToken }, t.role ?? "visitor");
+            }
+            catch {
+                // Never silently downgrade an authenticated member to an anonymous visitor.
+                // Otherwise private calls can appear to work as the wrong identity.
+                if (generation !== tokenGeneration) throw new Error("Session modifiée.");
+                if (t.role === "member") {
+                    store.save({ accessToken: "", refreshToken: "", expiresAt: 0 });
+                    throw new Error("Votre session HORENOVA a expiré. Reconnectez-vous pour protéger votre compte.");
+                }
+            }
+        }
+        fresh ??= await mintTokens({ grantType: "anonymous" });
+        if (generation !== tokenGeneration) throw new Error("Session modifiée.");
+        if (t?.role === "member" && typeof window !== "undefined" && store === browserTokenStore) {
+            let persisted;
+            try { persisted = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null"); }
+            catch { persisted = t; }
+            if (persisted?.role !== "member" && persisted !== null) throw new Error("Session terminée.");
+        }
+        store.save(fresh);
+        return fresh.accessToken;
+    })().finally(() => {
+        if (pending === flight) pending = null;
+    });
+    pending = flight;
+    return flight;
+}
+export class HNApiError extends Error {
+    status;
+    code;
+    /** The response's `details` as HN sent it (applicationError, validationError) — for callers that map codes. */
+    details;
+    constructor(message, status, code, details) {
+        super(message);
+        this.status = status;
+        this.code = code;
+        this.details = details;
+    }
+}
+/**
+ * Every HN call goes through here. `path` is relative to HN_API_BASE; `query` becomes the query
+ * string (an array repeats the key: fields=A&fields=B). Throws HNApiError on a non-2xx, including
+ * 404 — callers that treat 404 as "not found" catch it. The header carries the RAW access token,
+ * no "Bearer " prefix.
+ */
+export async function hnRequest(path, { method = "POST", body, query } = {}) {
+    const url = new URL(path, HN_API_BASE);
+    for (const [k, v] of Object.entries(query ?? {})) {
+        for (const item of Array.isArray(v) ? v : [v])
+            url.searchParams.append(k, String(item));
+    }
+    const res = await fetch(url, {
+        method,
+        headers: { Authorization: await accessToken(), "Content-Type": "application/json" },
+        body: body === undefined ? undefined : JSON.stringify(body),
+    });
+    if (!res.ok) {
+        let message = "", code, details;
+        try {
+            const j = await res.json();
+            message = j?.message ?? "";
+            code = j?.details?.applicationError?.code;
+            details = j?.details;
+        }
+        catch {
+            /* no JSON body */
+        }
+        throw new HNApiError(message || `${method} ${url.pathname} failed (${res.status}).`, res.status, code, details);
+    }
+    return (res.status === 204 ? null : await res.json());
+}

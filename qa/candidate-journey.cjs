@@ -6,7 +6,7 @@ const path=require('node:path');
 const {chromium}=require('playwright');
 const root=path.resolve(__dirname,'..');
 const authSource=fs.readFileSync(path.join(root,'login-page.js'),'utf8');
-const transport=fs.readFileSync(path.join(root,'js/wix/auth.js'),'utf8');
+const transport=fs.readFileSync(path.join(root,'js/hn/auth.js'),'utf8');
 const setup=fs.readFileSync(path.join(root,'candidate-setup.js'),'utf8');
 const quiz=fs.readFileSync(path.join(root,'quiz.js'),'utf8');
 const i18n=fs.readFileSync(path.join(root,'horenova-i18n.js'),'utf8');
@@ -47,7 +47,7 @@ async function one(browser,scenario){
  await page.route('https://horenova.test/**',route=>{
   const u=new URL(route.request().url());
   const p=u.pathname;
-  const code=p==='/enter.html'?formHtml:p==='/login-page.js'?authSource:p==='/js/wix/member-store.js'?store:p==='/js/wix/items.js'?items:p==='/wix-captcha.js'?captcha:'<!doctype html><title>Destination</title>';
+  const code=p==='/enter.html'?formHtml:p==='/login-page.js'?authSource:p==='/js/hn/member-store.js'?store:p==='/js/hn/items.js'?items:p==='/hn-captcha.js'?captcha:'<!doctype html><title>Destination</title>';
   return route.fulfill({status:200,contentType:p.endsWith('.js')?'text/javascript':'text/html',body:code});
  });
  const url='https://horenova.test/enter.html?mode=signup&returnTo='+encodeURIComponent('/apply.html?id=offer-001&role=Serveur');

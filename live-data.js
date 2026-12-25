@@ -1,10 +1,10 @@
-import { queryItems } from "/js/wix/items.js";
+import { queryItems } from "/js/hn/items.js";
 // Public listings come only from Wix's published Jobs or HORENOVA-approved central requests.
 // Recruitment contact information, private videos, and candidate details must never be exposed here.
 const safeText=value=>String(value??"").replace(/[&<>"']/g,char=>({
   "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
 }[char]));
-const SITE_MEDIA="https://headless-tfcfvgrbhgw-xwassim04-1409.wix-site-host.com/assets/";
+const SITE_MEDIA="/assets/";
 const apiBase="https://horenova-hub-api.onrender.com";
 const imageForRole=role=>role==="Barista"?SITE_MEDIA+"barista.jpg":
   role==="Chef de cuisine"?SITE_MEDIA+"chef-action.jpg":SITE_MEDIA+"restaurant.jpg";
@@ -113,7 +113,7 @@ window.addEventListener('load',async()=>{
   ]);
   const wix=jobsResults[0].status==='fulfilled'?jobsResults[0].value.items||[]:[];
   const central=jobsResults[1].status==='fulfilled'?jobsResults[1].value:[];
-  if(jobsResults[0].status==='rejected')console.warn('Horenova Wix jobs unavailable',jobsResults[0].reason);
+  if(jobsResults[0].status==='rejected')console.warn('Horenova jobs unavailable',jobsResults[0].reason);
   if(jobsResults[1].status==='rejected')console.warn('Horenova approved recruiter requests unavailable',jobsResults[1].reason);
   const records=[
     ...wix.map(j=>({id:j._id,...j})),

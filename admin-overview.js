@@ -1,6 +1,6 @@
 import {requireRole} from '/mihna-global.js';
 import {hub,hubPhoto} from '/hn-api.js';
-import {countItems} from '/js/wix/items.js';
+import {countItems} from '/js/hn/items.js';
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
 const member=await requireRole(['admin'],false);
 if(!member)throw Error('Administration protégée');
@@ -70,7 +70,7 @@ export async function mountAdminOverview(){
    stat('Talents publics','Profils anonymisés',talents)+
    stat('Demandes à examiner','Avant publication',reqs?pending.length:null)+
    stat('Candidatures','Dossiers confidentiels',files?files.length:null)+
-   stat('Autres offres CMS','Catalogue Wix actif',cms)+
+   stat('Autres offres CMS','Catalogue CMS actif',cms)+
    stat('E-mails de confirmation','Confirmés par le prestataire',mail?mailTotal('sent'):null)+
    stat('E-mails en attente',mail?.enabled?'En attente de traitement':'Expéditeur non configuré',mail?mailTotal('queued')+mailTotal('sending'):null)+
    stat('E-mails à vérifier','Tentatives d’envoi échouées',mail?mailTotal('failed'):null);

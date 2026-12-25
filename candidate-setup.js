@@ -1,6 +1,6 @@
 import { requireRole, getDemoSession, currentLang } from "/mihna-global.js";
-import { queryItems, insertItem, patchItemFields } from "/js/wix/items.js";
-import { wixRequest } from "/js/wix/client.js";
+import { queryItems, insertItem, patchItemFields } from "/js/hn/items.js";
+import { hnRequest } from "/js/hn/client.js";
 import { hubUploadPhoto,hub } from "/hn-api.js";
 const auth=await requireRole(['candidate']); if(!auth) throw new Error('auth');
 const f=document.getElementById('candidateForm'), preview=document.getElementById('videoPreview'), status=document.getElementById('uploadStatus');
@@ -57,10 +57,10 @@ function uploadError(response,stage){
   return new Error(stage+' ('+response.status+'). Réessayez avec une connexion stable.');
 }
 async function directPrivateVideoUpload(file,mime){
-  const result=await wixRequest('/ricos/v1/ricos-document/generate-file-upload-url',{
+  const result=await hnRequest('/ricos/v1/ricos-document/generate-file-upload-url',{
     body:{mimeType:mime,fileName:file.name,private:true}
   });
-  if(!result?.uploadUrl)throw Error('Le service Wix n’a pas fourni de lien sécurisé pour la vidéo.');
+  if(!result?.uploadUrl)throw Error('Le service HN n’a pas fourni de lien sécurisé pour la vidéo.');
   status.textContent='Envoi chiffré de la vidéo privée…';
   const response=await fetch(result.uploadUrl,{
     method:'PUT',headers:{'Content-Type':mime},body:file
@@ -75,10 +75,10 @@ function tusMetadata(value){
   return btoa(chars);
 }
 async function resumablePrivateVideoUpload(file,mime){
-  const result=await wixRequest('/site-media/v1/files/generate-resumable-upload-url',{
+  const result=await hnRequest('/site-media/v1/files/generate-resumable-upload-url',{
     body:{mimeType:mime,fileName:file.name,sizeInBytes:String(file.size),private:true,uploadProtocol:'TUS'}
   });
-  if(!result?.uploadUrl||!result?.uploadToken)throw Error('L’envoi reprenable de Wix est momentanément indisponible.');
+  if(!result?.uploadUrl||!result?.uploadToken)throw Error('L’envoi reprenable de HN est momentanément indisponible.');
   status.textContent='Ouverture d’une session d’envoi privée…';
   const initialize=await fetch(result.uploadUrl,{
     method:'POST',
@@ -94,7 +94,7 @@ async function resumablePrivateVideoUpload(file,mime){
   });
   if(!initialize.ok)throw uploadError(initialize,'Session vidéo refusée');
   const locationHeader=initialize.headers.get('Location');
-  if(!locationHeader)throw Error('Wix n’a pas fourni l’adresse de reprise du transfert.');
+  if(!locationHeader)throw Error('HN n’a pas fourni l’adresse de reprise du transfert.');
   const sessionUrl=new URL(locationHeader,result.uploadUrl).href;
   let offset=0,attempts=0;
   const CHUNK=5*1024*1024;
@@ -110,7 +110,7 @@ async function resumablePrivateVideoUpload(file,mime){
       if(!response.ok)throw uploadError(response,'Interruption de transfert');
       const parsedOffset=Number(response.headers.get('Upload-Offset'));
       offset=Number.isFinite(parsedOffset)&&parsedOffset>offset?parsedOffset:next;
-      if(offset>file.size)throw Error('Décalage de transfert invalide retourné par Wix.');
+      if(offset>file.size)throw Error('Décalage de transfert invalide retourné par HN.');
       attempts=0;
       status.textContent='Vidéo privée : '+Math.min(100,Math.round(offset/file.size*100))+' % envoyés';
     }catch(error){
@@ -141,13 +141,13 @@ async function uploadPrivateVideo(file){
   if(file.size>DIRECT_VIDEO_LIMIT){
     try { fileId=await resumablePrivateVideoUpload(file,mime); }
     catch(error){
-      // Some Wix member identities cannot request the Media Manager's resumable scope.
+      // Some HN member identities cannot request the Media Manager's resumable scope.
       // Keep the Ricos private upload flow as a compatibility fallback.
       status.textContent='Mode de transfert compatible…';
       fileId=await directPrivateVideoUpload(file,mime);
     }
   }else fileId=await directPrivateVideoUpload(file,mime);
-  if(!fileId)throw Error('Vidéo transférée, mais Wix n’a pas confirmé son identifiant privé. Réessayez.');
+  if(!fileId)throw Error('Vidéo transférée, mais HN n’a pas confirmé son identifiant privé. Réessayez.');
   status.textContent='Vidéo privée enregistrée ✓';
   return fileId;
 }

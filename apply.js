@@ -1,6 +1,6 @@
 /* HORENOVA — simplified application flow, single form, no quiz or video gate. */
 import {requireRole,currentLang} from '/mihna-global.js';
-import {queryItems} from '/js/wix/items.js';
+import {queryItems} from '/js/hn/items.js';
 import {hub,hubPhoto,hubUploadPhoto} from '/hn-api.js?v=candidate-easy-20261120-r1';
 const auth=await requireRole(['candidate']);
 if(!auth)throw Error('Espace candidat uniquement');
@@ -19,7 +19,7 @@ if(jobId){
  }catch(error){console.warn('Public job lookup unavailable; server will verify at submission',error?.message||'network');}
  if(!verifiedJob){
   try{
-   const {getItemById}=await import('/js/wix/items.js');
+   const {getItemById}=await import('/js/hn/items.js');
    const legacy=await getItemById('Jobs',jobId);
    if(legacy?.active===true){role=String(legacy.role||role);title=String(legacy.title||title);verifiedJob=true;}
   }catch{}

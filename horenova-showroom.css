@@ -111,7 +111,7 @@ body.hx-modal-open{overflow:hidden}
 @media(min-width:951px){
  .hx-stage::before{
   content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
-  background-image:url('https://static.wixstatic.com/media/d0158d_b3d3655960cb4a55a566d773b02f1198~mv2.png');
+  background-image:url('/assets/showroom-visual.webp');
   background-size:cover;background-position:center 50%;
   filter:saturate(.93) contrast(1.035);
  }

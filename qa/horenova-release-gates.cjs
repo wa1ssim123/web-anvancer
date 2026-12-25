@@ -19,7 +19,7 @@ for(const file of ['backend/server.cjs','app.js']){
 }
 for(const file of ['live-data.js','recruit-live.js','recruiter-setup.js',
   'login-page.js','account.js','apply.js','admin.js','admin-overview.js','conversations.js','hn-api.js',
-  'js/wix/client.js','js/wix/auth.js','candidate-setup.js']){
+  'js/hn/client.js','js/hn/auth.js','candidate-setup.js']){
   checkSyntax(file,true);
 }
 console.log('PASS JavaScript syntax (15 files)');
@@ -31,7 +31,7 @@ assert.match(source('mot-de-passe-oublie.html'),/\/_api\/iam\/recovery\/v1\/send
 console.log('PASS Shop exit + Wix recovery');
 const authPage=source('login-page.js');
 const authShell=source('enter.html');
-const tokenStore=source('js/wix/client.js');
+const tokenStore=source('js/hn/client.js');
 assert.doesNotMatch(authPage,/Connexion bloquée par ce navigateur intégré/);
 assert.doesNotMatch(authPage,/signin\.querySelector\('button\[type="submit"\]'\)\.disabled\s*=\s*true/);
 assert.match(authPage,/Votre navigateur limite le stockage de session/);

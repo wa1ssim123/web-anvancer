@@ -1,4 +1,4 @@
-import {queryItems} from '/js/wix/items.js';
+import {queryItems} from '/js/hn/items.js';
 /* HORENOVA community page. Only public Wix active jobs and admin-approved
  * central vacancies are listed. Never import private applicants or contacts.
  * WhatsApp link is enabled only after verified admin publication in the API. */

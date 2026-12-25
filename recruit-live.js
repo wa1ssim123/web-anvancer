@@ -1,5 +1,5 @@
 import { requireRole,currentLang } from '/mihna-global.js';
-import { queryItems, insertItem } from '/js/wix/items.js';
+import { queryItems, insertItem } from '/js/hn/items.js';
 import { hub, hubUploadWorkplacePhoto, hubPhoto } from '/hn-api.js?v=professional-20261119-r1';
 import {attachShiftCalendar} from '/recruit-shift-calendar.js?v=20261122-r1';
 const auth=await requireRole(['recruiter'],false);
@@ -309,7 +309,7 @@ form.addEventListener('submit',async event=>{
   const message=error?.message||String(error);
   err.textContent=message;
   status.textContent=pendingSync
-    ?'Demande enregistrée dans Wix, mais transmission centrale NON confirmée. Appuyez à nouveau sur Envoyer pour réessayer sans enregistrer de doublon.'
+    ?'Demande enregistrée, mais transmission centrale NON confirmée. Appuyez à nouveau sur Envoyer pour réessayer sans enregistrer de doublon.'
     :'La demande n’a pas été enregistrée. Corrigez le formulaire puis réessayez.';
  }finally{btn.disabled=false;}
 });

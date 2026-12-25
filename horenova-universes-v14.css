@@ -98,7 +98,7 @@
 .hn-home .hn-intro .hn-universe-grid .hn-universe-explore{--hn-u14-tint:rgba(45,212,191,.15)}
 .hn-home .hn-intro .hn-universe-grid .hn-universe-explore::after{background-image:url("/assets/horenova-mobile-tourism-poster.jpg");background-position:center 32%}
 .hn-home .hn-intro .hn-universe-grid .hn-universe-business{--hn-u14-tint:rgba(56,189,248,.13)}
-.hn-home .hn-intro .hn-universe-grid .hn-universe-business::after{background-image:url("https://headless-tfcfvgrbhgw-xwassim04-1409.wix-site-host.com/assets/video-poster.jpg")}
+.hn-home .hn-intro .hn-universe-grid .hn-universe-business::after{background-image:url("/assets/video-poster.jpg")}
 
 /* ---------- Icon : gold glass chip, top corner ---------- */
 .hn-home .hn-intro .hn-universe-grid .hn-universe-icon{

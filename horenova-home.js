@@ -1,4 +1,4 @@
-import { subscribeMember,getMemberState } from '/js/wix/member-store.js';
+import { subscribeMember,getMemberState } from '/js/hn/member-store.js';
 import '/member-navigation.js?v=r8';
 const demo=()=>{try{return !!JSON.parse(localStorage.getItem('mihna-demo-session-v1')||'null')}catch{return false}};
 function session(){subscribeMember(()=>{})}
