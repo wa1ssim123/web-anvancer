@@ -20,7 +20,7 @@
   --muted:#cbb99c; --muted2:#9a8567;
   --mint:#a8f3bb; --sage:#b7c9ae;
   --mood:#e8a33d;
-  --serif:Georgia,"Times New Roman",serif;
+  --serif:'Fraunces','IBM Plex Sans Arabic','Fraunces','IBM Plex Sans Arabic',Georgia,serif;
   --sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
@@ -154,7 +154,7 @@ nav.main a:hover,nav.main a.on{color:var(--cream);border-color:var(--amber)}
 .world p.desc{color:#f0e4cd;line-height:1.7;margin-top:1rem;max-width:50ch}
 .world ul.feats{list-style:none;margin:1.25rem 0 0;display:grid;gap:.55rem}
 .world ul.feats li{display:flex;gap:.6rem;color:#f5eeda;font-size:.95rem;line-height:1.5}
-.world ul.feats li::before{content:"✦";color:var(--mood);flex:none}
+.world ul.feats li::before{content:"";width:7px;height:7px;background:var(--mood);transform:rotate(45deg);flex:none;align-self:center}
 .world p.forwho{margin-top:1.15rem;color:#e9dcc2;font-size:.93rem;line-height:1.6}
 .world p.forwho b{color:var(--brass2);font-weight:600}
 .world .cta-row{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap;margin-top:1.5rem}
@@ -249,25 +249,10 @@ footer small{display:block;margin-top:1.8rem;color:var(--muted2);line-height:1.7
   .marquee-track{animation:none}
 }
 </style>
-<style>.hn-logo{height:38px;width:auto;display:block;flex:none}</style><meta property="og:image" content="https://horenova.com/assets/hero-home-4k.jpg"></head>
+<style>.hn-logo{height:38px;width:auto;display:block;flex:none}</style><meta property="og:image" content="https://horenova.com/assets/hero-home-4k.jpg"><link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/assets/horenova-brand.css"></head>
 <body>
 
-<header>
-  <a class="brand" href="index.html"><img class="hn-logo" src="assets/logo-horenova.png" alt="Horenova"><span>HORENOVA <strong>ACADEMY<span class="dot">.</span></strong></span></a>
-  <nav class="main">
-    <a href="https://horenova.com/jobs.html">Offres</a>
-    <a href="https://horenova.com/shifts.html">Shifts</a>
-    <a href="https://horenova.com/talents.html">Talents</a>
-    <a class="on" href="https://horenova.com/academy.html">Academy</a>
-    <a href="https://horenova.com/shop.html">Shop</a>
-    <a href="https://horenova.com/explore.html">Explore</a>
-    <a href="https://horenova.com/account.html">Mon espace</a>
-  </nav>
-  <div class="head-actions">
-    <a class="home-btn" href="https://horenova.com/">← Accueil</a>
-    <a class="wa-btn" href="https://wa.me/212648377009?text=Bonjour%20Horenova%2C%20je%20veux%20r%C3%A9server%20ma%20place%20%C3%A0%20la%20HORENOVA%20Academy%20(offre%20de%20lancement%20200%20DH).%20Pouvez-vous%20m%27inscrire%20%3F" target="_blank" rel="noopener">S'inscrire</a>
-  </div>
-</header>
+<header id="hn12Top" class="hn12-top"><a class="hn12-logo" href="/index.html"><img class="hn-logo" src="/assets/logo-horenova.png" alt="Horenova" style="height:40px;width:auto;display:block"></a><nav class="hn12-nav"><a href="/jobs.html">Offres</a><a href="/shifts.html">Shifts</a><a href="/talents.html">Talents</a><a class="active" href="/academy.html">Academy</a><a href="/shop.html">Shop</a><a href="/tech.html">Tech</a><a href="/explore.html">Explore</a></nav><div class="hn12-actions"><a href="/favorites.html" aria-label="Mes favoris"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20.7C6.4 17 3 13.6 3 9.9 3 7.2 5 5 7.7 5c1.7 0 3.3.9 4.3 2.4C13 5.9 14.6 5 16.3 5 19 5 21 7.2 21 9.9c0 3.7-3.4 7.1-9 10.8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></a><a class="hn12-cta" href="https://wa.me/212648377009?text=Bonjour%20Horenova%2C%20je%20veux%20r%C3%A9server%20ma%20place%20%C3%A0%20la%20HORENOVA%20Academy%20(offre%20de%20lancement%20200%20DH).%20Pouvez-vous%20m%27inscrire%20%3F" target="_blank" rel="noopener">S'inscrire</a><a class="profile" href="/account.html">Mon espace</a><button type="button" class="hn12-menu" id="menuBtn" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div></header><div class="hn12-panel" id="mobileMenu" hidden><a href="/jobs.html">Offres <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="/shifts.html">Shifts <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="/talents.html">Talents <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="/academy.html">Academy <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="/shop.html">Shop <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="/tech.html">Tech <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="explore-main" href="/explore.html">Explore Touriste <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><div class="hn15-tourist-title">HORENOVA EXPLORE · TOUT LE SÉJOUR</div><div class="hn15-tourist-grid"><a href="/explore-guide.html">Guide séjour</a><a href="/explore-safety.html">Sécurité / anti-arnaques</a><a href="/explore-prices.html">Vérifier un prix</a><a href="/explore-itinerary.html">Itinéraire</a><a href="/explore-experiences.html">Expériences</a><a href="/explore-help.html">Assistance</a></div><a href="/favorites.html">Mes favoris <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="/account.html">Mon espace <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="wide" href="/recruit.html">Je recrute <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
 
 <main id="top">
 
@@ -282,7 +267,7 @@ footer small{display:block;margin-top:1.8rem;color:var(--muted2);line-height:1.7
   <div class="hero-glow"></div>
   <div class="hero-badge" aria-hidden="true">
     <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#circ">Horenova Academy · Cours en mouvement · </textPath></text></svg>
-    <span class="core">✦</span>
+    <span class="core"><svg class="hn-star" width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.3 7.7L22 12l-7.7 2.3L12 22l-2.3-7.7L2 12l7.7-2.3z" fill="currentColor"/></svg></span>
   </div>
   <div class="hero-content">
     <span class="eyebrow"><span class="led"></span> L'atelier des métiers · Horenova Academy</span>
@@ -291,6 +276,7 @@ footer small{display:block;margin-top:1.8rem;color:var(--muted2);line-height:1.7
     <div class="hero-buttons">
       <a class="btn gold" href="https://wa.me/212648377009?text=Bonjour%20Horenova%2C%20je%20veux%20r%C3%A9server%20ma%20place%20%C3%A0%20la%20HORENOVA%20Academy%20(offre%20de%20lancement%20200%20DH).%20Pouvez-vous%20m%27inscrire%20%3F" target="_blank" rel="noopener">Réserver ma place — 200 DH</a>
       <a class="btn ghost" href="#mondes">Entrer dans les métiers ↓</a>
+      <a class="btn ghost" href="#extrait-gratuit">Extrait gratuit — sans compte</a>
     </div>
     <div class="hero-chips">
       <span>100 % sur mobile</span>
@@ -311,8 +297,8 @@ footer small{display:block;margin-top:1.8rem;color:var(--muted2);line-height:1.7
 <!-- ================= MARQUEE ================= -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>Voir le geste <i>✦</i></span><span>Comprendre <i>✦</i></span><span>Pratiquer <i>✦</i></span><span>Service <i>✦</i></span><span>Barista <i>✦</i></span><span>Cuisine <i>✦</i></span><span>Hygiène <i>✦</i></span><span>Ménage hôtelier <i>✦</i></span>
-    <span>Voir le geste <i>✦</i></span><span>Comprendre <i>✦</i></span><span>Pratiquer <i>✦</i></span><span>Service <i>✦</i></span><span>Barista <i>✦</i></span><span>Cuisine <i>✦</i></span><span>Hygiène <i>✦</i></span><span>Ménage hôtelier <i>✦</i></span>
+    <span>Voir le geste <i class="hn-dia"></i></span><span>Comprendre <i class="hn-dia"></i></span><span>Pratiquer <i class="hn-dia"></i></span><span>Service <i class="hn-dia"></i></span><span>Barista <i class="hn-dia"></i></span><span>Cuisine <i class="hn-dia"></i></span><span>Hygiène <i class="hn-dia"></i></span><span>Ménage hôtelier <i class="hn-dia"></i></span>
+    <span>Voir le geste <i class="hn-dia"></i></span><span>Comprendre <i class="hn-dia"></i></span><span>Pratiquer <i class="hn-dia"></i></span><span>Service <i class="hn-dia"></i></span><span>Barista <i class="hn-dia"></i></span><span>Cuisine <i class="hn-dia"></i></span><span>Hygiène <i class="hn-dia"></i></span><span>Ménage hôtelier <i class="hn-dia"></i></span>
   </div>
 </div>
 
@@ -356,18 +342,18 @@ footer small{display:block;margin-top:1.8rem;color:var(--muted2);line-height:1.7
     </div>
 
     <div class="portals js-only" role="tablist" aria-label="Choisir un parcours">
-      <button class="portal on" role="tab" aria-selected="true" data-world="0"><span class="archp"><img src="assets/formation-service.webp" alt="" loading="lazy"></span><span>Service</span></button>
-      <button class="portal" role="tab" aria-selected="false" data-world="1"><span class="archp"><img src="assets/formation-barista.webp" alt="" loading="lazy"></span><span>Barista</span></button>
-      <button class="portal" role="tab" aria-selected="false" data-world="2"><span class="archp"><img src="assets/formation-cuisine.webp" alt="" loading="lazy"></span><span>Cuisine</span></button>
-      <button class="portal" role="tab" aria-selected="false" data-world="3"><span class="archp"><img src="assets/formation-hygiene.webp" alt="" loading="lazy"></span><span>Hygiène</span></button>
-      <button class="portal" role="tab" aria-selected="false" data-world="4"><span class="archp"><img src="assets/formation-menage.webp" alt="" loading="lazy"></span><span>Ménage hôtelier</span></button>
+      <button class="portal on" role="tab" aria-selected="true" data-world="0"><span class="archp"><img src="assets/formation-service.webp" alt="Formation service en salle" loading="lazy"></span><span>Service</span></button>
+      <button class="portal" role="tab" aria-selected="false" data-world="1"><span class="archp"><img src="assets/formation-barista.webp" alt="Formation barista — l'art du café" loading="lazy"></span><span>Barista</span></button>
+      <button class="portal" role="tab" aria-selected="false" data-world="2"><span class="archp"><img src="assets/formation-cuisine.webp" alt="Formation cuisine — gestes professionnels" loading="lazy"></span><span>Cuisine</span></button>
+      <button class="portal" role="tab" aria-selected="false" data-world="3"><span class="archp"><img src="assets/formation-hygiene.webp" alt="Formation hygiène — normes en cuisine et en salle" loading="lazy"></span><span>Hygiène</span></button>
+      <button class="portal" role="tab" aria-selected="false" data-world="4"><span class="archp"><img src="assets/formation-menage.webp" alt="Formation ménage hôtelier — préparation d'une chambre" loading="lazy"></span><span>Ménage hôtelier</span></button>
     </div>
 
     <div class="stage" id="stage">
 
       <!-- 01 SERVICE -->
       <article class="world on" style="--mood:#e8a33d" data-name="Service">
-        <div class="bg"><img src="assets/formation-service.webp" alt="" loading="lazy"></div>
+        <div class="bg"><img src="assets/formation-service.webp" alt="Formation service en salle" loading="lazy"></div>
         <div class="veil"></div><div class="glow"></div>
         <div class="inner">
           <div>
@@ -389,15 +375,15 @@ footer small{display:block;margin-top:1.8rem;color:var(--muted2);line-height:1.7
           </div>
           <div class="photo">
             <div class="arch"><img src="assets/formation-service.webp" alt="Serveur portant un plateau dans une salle de restaurant élégante" loading="lazy"></div>
-            <span class="float-chip chip1"><i>✦</i> Le plateau, stable</span>
-            <span class="float-chip chip2"><i>✦</i> L'accueil, en sourire</span>
+            <span class="float-chip chip1"><i class="hn-dia"></i> Le plateau, stable</span>
+            <span class="float-chip chip2"><i class="hn-dia"></i> L'accueil, en sourire</span>
           </div>
         </div>
       </article>
 
       <!-- 02 BARISTA -->
       <article class="world" style="--mood:#c98a4b" data-name="Barista">
-        <div class="bg"><img src="assets/formation-barista.webp" alt="" loading="lazy"></div>
+        <div class="bg"><img src="assets/formation-barista.webp" alt="Formation barista — l'art du café" loading="lazy"></div>
         <div class="veil"></div><div class="glow"></div>
         <div class="inner">
           <div>
@@ -419,15 +405,15 @@ footer small{display:block;margin-top:1.8rem;color:var(--muted2);line-height:1.7
           </div>
           <div class="photo">
             <div class="arch"><img src="assets/formation-barista.webp" alt="Barista versant un latte art dans une tasse" loading="lazy"></div>
-            <span class="float-chip chip1"><i>✦</i> Lait texturé, soyeux</span>
-            <span class="float-chip chip2"><i>✦</i> Extraction équilibrée</span>
+            <span class="float-chip chip1"><i class="hn-dia"></i> Lait texturé, soyeux</span>
+            <span class="float-chip chip2"><i class="hn-dia"></i> Extraction équilibrée</span>
           </div>
         </div>
       </article>
 
       <!-- 03 CUISINE -->
       <article class="world" style="--mood:#ff7a3c" data-name="Cuisine">
-        <div class="bg"><img src="assets/formation-cuisine.webp" alt="" loading="lazy"></div>
+        <div class="bg"><img src="assets/formation-cuisine.webp" alt="Formation cuisine — gestes professionnels" loading="lazy"></div>
         <div class="veil"></div><div class="glow"></div>
         <div class="inner">
           <div>
@@ -449,15 +435,15 @@ footer small{display:block;margin-top:1.8rem;color:var(--muted2);line-height:1.7
           </div>
           <div class="photo">
             <div class="arch"><img src="assets/formation-cuisine.webp" alt="Chef en train de dresser une assiette gastronomique" loading="lazy"></div>
-            <span class="float-chip chip1"><i>✦</i> Mise en place prête</span>
-            <span class="float-chip chip2"><i>✦</i> Dressage net et chaud</span>
+            <span class="float-chip chip1"><i class="hn-dia"></i> Mise en place prête</span>
+            <span class="float-chip chip2"><i class="hn-dia"></i> Dressage net et chaud</span>
           </div>
         </div>
       </article>
 
       <!-- 04 HYGIÈNE -->
       <article class="world" style="--mood:#7fd8c0" data-name="Hygiène">
-        <div class="bg"><img src="assets/formation-hygiene.webp" alt="" loading="lazy"></div>
+        <div class="bg"><img src="assets/formation-hygiene.webp" alt="Formation hygiène — normes en cuisine et en salle" loading="lazy"></div>
         <div class="veil"></div><div class="glow"></div>
         <div class="inner">
           <div>
@@ -479,15 +465,15 @@ footer small{display:block;margin-top:1.8rem;color:var(--muted2);line-height:1.7
           </div>
           <div class="photo">
             <div class="arch"><img src="assets/formation-hygiene.webp" alt="Contrôle minutieux d'une chambre d'hôtel impeccable" loading="lazy"></div>
-            <span class="float-chip chip1"><i>✦</i> Les bons gestes, au bon moment</span>
-            <span class="float-chip chip2"><i>✦</i> Zéro contamination croisée</span>
+            <span class="float-chip chip1"><i class="hn-dia"></i> Les bons gestes, au bon moment</span>
+            <span class="float-chip chip2"><i class="hn-dia"></i> Zéro contamination croisée</span>
           </div>
         </div>
       </article>
 
       <!-- 05 MÉNAGE HÔTELIER -->
       <article class="world" style="--mood:#a9c6e8" data-name="Ménage hôtelier">
-        <div class="bg"><img src="assets/formation-menage.webp" alt="" loading="lazy"></div>
+        <div class="bg"><img src="assets/formation-menage.webp" alt="Formation ménage hôtelier — préparation d'une chambre" loading="lazy"></div>
         <div class="veil"></div><div class="glow"></div>
         <div class="inner">
           <div>
@@ -509,8 +495,8 @@ footer small{display:block;margin-top:1.8rem;color:var(--muted2);line-height:1.7
           </div>
           <div class="photo">
             <div class="arch"><img src="assets/formation-menage.webp" alt="Gouvernante préparant un lit d'hôtel de luxe" loading="lazy"></div>
-            <span class="float-chip chip1"><i>✦</i> La méthode des étages</span>
-            <span class="float-chip chip2"><i>✦</i> Linge impeccable</span>
+            <span class="float-chip chip1"><i class="hn-dia"></i> La méthode des étages</span>
+            <span class="float-chip chip2"><i class="hn-dia"></i> Linge impeccable</span>
           </div>
         </div>
       </article>
@@ -594,6 +580,50 @@ footer small{display:block;margin-top:1.8rem;color:var(--muted2);line-height:1.7
 </section>
 
 <!-- ================= FINAL CTA ================= -->
+
+<style>
+.hn-free{background:#0b1220;color:#eef2f7;padding:64px 20px}
+.hn-free .wrap{max-width:980px;margin:0 auto}
+.hn-free .sec-label{color:#c9a86a;letter-spacing:.16em;font-size:12px;text-transform:uppercase}
+.hn-free h2{font-family:var(--hn-font-display,serif);font-size:clamp(26px,4vw,36px);color:#fff;margin:10px 0 8px}
+.hn-free .lead{color:#c7d2e0;line-height:1.7;max-width:720px}
+.hn-free-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.hn-free-card{background:#101b30;border:1px solid rgba(201,168,106,.25);border-radius:16px;padding:24px}
+.hn-free-card h3{font-family:var(--hn-font-display,serif);color:#fff;font-size:21px;margin:0 0 4px}
+.hn-free-card .trade{color:#c9a86a;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.hn-free-card ol{margin:14px 0 0;padding-inline-start:20px;line-height:1.65;color:#dbe4ef;font-size:15px}
+.hn-free-card ol li{margin-bottom:10px}
+.hn-free-card ol strong{color:#fff}
+.hn-free-card p{line-height:1.65;color:#dbe4ef;font-size:15px}
+@media (max-width:760px){.hn-free-grid{grid-template-columns:1fr}}
+</style>
+<section class="hn-free" id="extrait-gratuit" data-hn-skip>
+  <div class="wrap">
+    <span class="sec-label">Découverte — accès libre</span>
+    <h2>Un extrait gratuit, sans compte.</h2>
+    <p class="lead">Avant de vous inscrire, goûtez à la méthode Academy : voici deux leçons complètes, offertes, tirées des parcours Service et Barista. Le reste des parcours — vidéos, exercices et validation des gestes — est réservé aux membres.</p>
+    <div class="hn-free-grid">
+      <article class="hn-free-card">
+        <span class="trade">Service · Leçon offerte</span>
+        <h3>Accueillir un client en salle : les 5 premiers gestes</h3>
+        <ol>
+          <li><strong>Le regard, tout de suite.</strong> Dès que le client franchit la porte, levez les yeux, souriez et saluez. Un client vu dans les premières secondes se sent attendu ; un client ignoré juge déjà l'établissement.</li>
+          <li><strong>L'approche.</strong> Avancez vers lui plutôt que de l'appeler de loin. Souhaitez la bienvenue, demandez le nombre de personnes et proposez une table — en laissant le choix quand c'est possible.</li>
+          <li><strong>L'installation.</strong> Accompagnez la table, tirez la chaise, remettez la carte ouverte à la première page et proposez une boisson d'accueil ou de l'eau. La table doit être impeccable : c'est votre premier contrôle qualité.</li>
+          <li><strong>La prise de commande.</strong> Laissez le temps de lire, puis conseillez avec précision : un plat du jour décrit en une phrase vaut mieux qu'une liste récitée. Reformulez la commande à voix haute avant de partir — c'est le geste qui évite la plupart des erreurs.</li>
+          <li><strong>Le contrôle discret.</strong> Après les premières bouchées, repassez une fois, brièvement : « Tout vous convient ? » Puis restez disponible du regard, sans jamais surveiller la table.</li>
+        </ol>
+      </article>
+      <article class="hn-free-card">
+        <span class="trade">Barista · Leçon offerte</span>
+        <h3>L'extraction espresso : lire son café en tasse</h3>
+        <p>Un espresso équilibré s'obtient par trois réglages qui travaillent ensemble : la finesse de la mouture, le tassage régulier du café dans le porte-filtre, et le temps d'extraction — le repère classique des baristas se situe autour de 25 à 30 secondes pour un espresso simple.</p>
+        <p><strong>Sous-extraction</strong> (trop rapide) : le café coule clair, le goût est acide et aqueux — la mouture est trop grossière ou le tassage trop léger. <strong>Sur-extraction</strong> (trop lente) : le café goutte, le goût devient amer et brûlé — la mouture est trop fine ou le tassage trop fort.</p>
+        <p>Le geste pro : ne changez qu'un seul réglage à la fois, goûtez, puis ajustez. C'est cette méthode — observer, goûter, corriger — que la formation complète entraîne tasse après tasse, jusqu'à la régularité.</p>
+      </article>
+    </div>
+  </div>
+</section>
 <section class="final">
   <div class="wrap">
     <div class="final-card">
@@ -678,7 +708,7 @@ footer small{display:block;margin-top:1.8rem;color:var(--muted2);line-height:1.7
   }
 })();
 </script>
-<script src="assets/i18n-dict.js"></script>
+<script>try{var hnL=localStorage.getItem('hn-lang');if(hnL==='en'||hnL==='ar')document.write('<script src="/assets/i18n-dict-'+hnL+'.js"><\/script>')}catch(e){}</script>
 <script src="assets/i18n.js"></script>
-</body>
+<script src="/mobile-nav-v15.js?v=p1-20261225"></script></body>
 </html>

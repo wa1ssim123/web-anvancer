@@ -12,7 +12,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/novaservices.css">
-<meta property="og:image" content="https://horenova.com/assets/hero-home-4k.jpg"></head>
+<meta property="og:image" content="https://horenova.com/assets/hero-home-4k.jpg"><link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/assets/horenova-brand.css"></head>
 <body>
 
 <header class="ns-top">
@@ -33,7 +33,7 @@
   <div class="form-wrap">
     <div style="text-align:center;margin:26px 0 26px">
       <span class="kicker">Prestataires</span>
-      <h1 style="font:500 clamp(34px,5vw,54px)/1.1 Georgia,serif;letter-spacing:-1.5px;margin:12px 0 10px">Proposer un service</h1>
+      <h1 style="font:500 clamp(34px,5vw,54px)/1.1 'Fraunces','IBM Plex Sans Arabic',Georgia,serif;letter-spacing:-1.5px;margin:12px 0 10px">Proposer un service</h1>
       <p style="color:var(--muted);line-height:1.65;max-width:560px;margin:0 auto">Dites-nous tout : votre service, vos prix, votre ville, vos photos. L'équipe Horenova lit chaque demande et la valide avant publication — c'est gratuit.</p>
     </div>
 
@@ -121,7 +121,7 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="/assets/novaservices-config.js"></script>
 <script src="/assets/novaservices.js"></script>
-<script src="/assets/i18n-dict.js"></script>
+<script>try{var hnL=localStorage.getItem('hn-lang');if(hnL==='en'||hnL==='ar')document.write('<script src="/assets/i18n-dict-'+hnL+'.js"><\/script>')}catch(e){}</script>
 <script src="/assets/i18n-novaservices.js"></script>
 <script src="/assets/i18n.js"></script>
 <script>

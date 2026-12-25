@@ -1,0 +1,115 @@
+/* ============================================================================
+   HORENOVA — Socle de marque unique (P1)
+   Polices de marque auto-hébergées (voir assets/fonts.css) + en-tête canonique
+   partagé par toutes les pages. Chargé EN DERNIER dans <head> : il harmonise
+   les trois anciens systèmes de design sans les réécrire.
+   ============================================================================ */
+
+:root{
+  --hn-serif:'Fraunces','IBM Plex Sans Arabic',Georgia,'Times New Roman',serif;
+  --hn-sans:'Inter','IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+  /* Les zones Academy / Tech / Shop utilisaient leurs propres variables : on les aligne. */
+  --serif:var(--hn-serif);
+  --sans:var(--hn-sans);
+  --hn-gold:#c9a45c;
+  --hn-ink:#0a0c11;
+}
+
+body{font-family:var(--hn-sans)}
+button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4{font-family:var(--hn-serif);font-weight:600;letter-spacing:-.01em}
+
+/* Arabe : la pile inclut IBM Plex Sans Arabic, appliquée explicitement en RTL. */
+html[lang="ar"] body,
+html[dir="rtl"] body{font-family:'IBM Plex Sans Arabic','Inter',system-ui,sans-serif}
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] h4,
+html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3,html[dir="rtl"] h4{
+  font-family:'IBM Plex Sans Arabic','Inter',sans-serif;letter-spacing:0}
+
+/* ----------------------------------------------------------------------------
+   En-tête canonique .hn12-top — styles autonomes (repris du système v12) pour
+   les pages qui ne chargent pas horenova-v12.css. Mêmes valeurs que la source.
+   ---------------------------------------------------------------------------- */
+.hn12-top{position:fixed;z-index:900;top:12px;left:12px;right:12px;height:68px;padding:8px 10px;display:flex;align-items:center;gap:14px;border:1px solid rgba(255,255,255,.13);border-radius:22px;background:rgba(6,8,13,.82);backdrop-filter:blur(24px) saturate(1.25);-webkit-backdrop-filter:blur(24px) saturate(1.25);box-shadow:0 18px 60px rgba(0,0,0,.28);color:#e9e4db}
+.hn12-logo{flex:0 0 auto;width:176px;height:50px;background:transparent;border-radius:15px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:3px 10px}
+.hn12-logo img{width:100%;height:100%;object-fit:contain}
+.hn12-logo .hn-logo{width:auto;height:40px;object-fit:contain}
+.hn12-nav{display:flex;gap:4px;flex:1;min-width:0}
+.hn12-nav a{font-size:11px;color:#c7c9ce;padding:10px 11px;border-radius:11px;white-space:nowrap;text-decoration:none}
+.hn12-nav a:hover,.hn12-nav a.active{background:#fff;color:#0a0c11}
+.hn12-actions{display:flex;align-items:center;gap:7px;margin-left:auto}
+.hn12-actions a,.hn12-menu{min-height:43px;border:1px solid rgba(255,255,255,.13);border-radius:13px;padding:0 13px;display:flex;align-items:center;justify-content:center;font-size:10px;color:#e9e4db;background:transparent;text-decoration:none;cursor:pointer}
+.hn12-actions .profile{background:#f5c86e;background:var(--sun,#f5c86e);color:#15171d;border-color:transparent;font-weight:900}
+.hn12-actions a svg,.hn12-menu svg{display:block}
+.hn12-actions .hn12-cta{background:var(--hn-gold);border-color:transparent;color:#15171d;font-weight:800}
+.hn12-menu{width:44px;padding:0;font-size:18px;display:none}
+.hn12-panel{display:none;position:fixed;z-index:910;top:88px;left:12px;right:12px;padding:10px;border-radius:20px;background:rgba(7,9,14,.98);border:1px solid rgba(255,255,255,.12);box-shadow:0 18px 60px rgba(0,0,0,.35)}
+.hn12-panel.open{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hn12-panel a{padding:14px;border-radius:13px;background:#131823;color:#f4efe7;font-size:12px;text-decoration:none;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.hn12-panel a svg{flex:0 0 auto;opacity:.65}
+.hn12-panel .wide{grid-column:1/-1;background:var(--sun,#f5c86e);color:#15171d;font-weight:900}
+.hn12-panel .hn15-tourist-title{grid-column:1/-1;margin:10px 4px 2px;color:#ffc400;font-size:10px;letter-spacing:1.7px;font-weight:900}
+.hn12-panel .hn15-tourist-grid{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.hn12-panel .hn15-tourist-grid a{background:#0f2c24;font-size:11px;min-height:52px}
+
+/* Pages dont l'ancien en-tête était statique : la barre canonique reste dans le
+   flux (sticky) pour ne pas recouvrir leur hero. */
+body.hn-nav-flow .hn12-top{position:sticky;top:12px;left:auto;right:auto;margin:12px 12px 0}
+/* Accueil : la barre flotte au-dessus du hero vidéo, comme l'ancien v15. */
+body.hn-nav-overlay .hn12-top{position:fixed}
+
+@media(max-width:960px){
+  .hn12-top{height:62px;top:8px;left:8px;right:8px;border-radius:19px;padding:7px 8px}
+  body.hn-nav-flow .hn12-top{top:8px;margin:8px 8px 0}
+  .hn12-logo{width:155px;height:46px;border-radius:13px}
+  .hn12-nav,.hn12-actions>a:not(.profile):not(.hn12-cta){display:none}
+  .hn12-actions .profile{display:flex;padding:0 10px}
+  .hn12-menu{display:flex!important;position:relative;z-index:1202;touch-action:manipulation}
+  .hn12-panel{display:none!important}
+  .hn12-panel.hn15-open{display:block!important;position:fixed!important;z-index:1201!important;inset:78px 8px 82px!important;overflow:auto!important;padding:14px!important;border-radius:24px!important;background:rgba(8,10,15,.98)!important;border:1px solid rgba(255,255,255,.14)!important;box-shadow:0 24px 80px rgba(0,0,0,.55)!important}
+  .hn12-panel.hn15-open a{display:flex!important;align-items:center!important;justify-content:space-between!important;min-height:54px!important;margin:7px 0!important;padding:14px 16px!important;border-radius:15px!important;background:#151a24!important;color:#fff!important;font-size:14px!important;font-weight:750!important;border:1px solid rgba(255,255,255,.07)!important}
+  .hn12-panel.hn15-open .hn15-tourist-grid a{min-height:64px!important;margin:0!important}
+  body.hn15-menu-open{overflow:hidden!important}
+}
+@media(max-width:390px){
+  .hn12-logo{width:142px}
+  .hn12-actions .profile{display:none}
+  .hn12-menu{width:42px}
+  .hn12-panel.hn15-open{inset:74px 6px 78px!important}
+  .hn12-panel.hn15-open .hn15-tourist-grid{grid-template-columns:1fr}
+}
+
+/* Sélecteur de langue injecté par le moteur i18n : aligné dans la barre. */
+.hn12-top .hn-langsw{position:static!important;box-shadow:none!important;margin:0!important;flex:0 0 auto}
+header .hn-langsw{flex:0 0 auto}
+
+/* Barre secondaire de zone (Tech, NovaServices, NovaTicket) : navigation de
+   section conservée sous l'en-tête canonique, défilante sur mobile. */
+.hn-subnav{position:relative;z-index:5;display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:10px clamp(12px,3vw,28px);margin-top:92px}
+.hn-subnav .hn-subnav-title{font-family:var(--hn-serif);font-weight:700;font-size:17px;margin-inline-end:10px;color:inherit}
+.hn-subnav .hn-subnav-title small{display:block;font-family:var(--hn-sans);font-size:9px;letter-spacing:.22em;font-weight:700;opacity:.65}
+.hn-subnav a{padding:9px 13px;border-radius:99px;font-size:12px;font-weight:600;text-decoration:none;color:inherit;border:1px solid rgba(127,127,127,.35)}
+.hn-subnav a:hover{border-color:var(--hn-gold);color:var(--hn-gold)}
+.hn-subnav select{margin-inline-start:auto;padding:9px 10px;border-radius:99px;font:inherit;font-size:12px}
+.hn-subnav .hn-subnav-cta{margin-inline-start:auto;background:var(--hn-gold);color:#15171d;border-color:transparent;font-weight:800}
+.hn-subnav .hn-subnav-cta + select{margin-inline-start:0}
+@media(max-width:960px){.hn-subnav{margin-top:80px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.hn-subnav::-webkit-scrollbar{display:none}.hn-subnav a{white-space:nowrap}}
+body.hn-nav-flow .hn-subnav{margin-top:10px}
+.hn-subnav .nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;flex:1}
+.hn-subnav .menu{display:none;background:transparent;border:1px solid rgba(127,127,127,.4);border-radius:11px;color:inherit;padding:8px 10px;cursor:pointer}
+@media(max-width:760px){.hn-subnav .menu{display:inline-flex}.hn-subnav .nav{display:none;width:100%}.hn-subnav .nav.open{display:flex}}
+.hn12-actions select.hn-lang-control{background:rgba(255,255,255,.06);color:#f5e6c7;border:1px solid rgba(255,255,255,.2);border-radius:10px;min-height:43px;padding:0 8px;font-size:11px;flex:0 0 auto}
+
+/* Icônes SVG d'interface (remplacent les anciens glyphes texte). */
+.hn-ic{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
+.hn-ic svg{display:block}
+
+/* --- Icônes CSS (remplacent les glyphes ✦ ◉ ◷ ◇ ⌕) --- */
+.hn-dia{display:inline-block;width:7px;height:7px;background:currentColor;transform:rotate(45deg);vertical-align:middle;flex:none}
+.hn-badge-dia::before{content:"";display:inline-block;width:7px;height:7px;background:currentColor;transform:rotate(45deg);margin-inline-end:8px;vertical-align:middle}
+.hn-live-dot::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#e5484d;margin-inline-end:8px;vertical-align:middle}
+.hn-btn-dia::after{content:"";display:inline-block;width:7px;height:7px;background:currentColor;transform:rotate(45deg);margin-inline-start:9px;vertical-align:middle}
+.hn-icb::before{content:"";display:inline-block;width:16px;height:16px;vertical-align:-3px;margin-inline-end:8px;background:currentColor;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain}
+.hn-icb-compass::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M15.5 8.5l-2 5-5 2 2-5z'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M15.5 8.5l-2 5-5 2 2-5z'/%3E%3C/svg%3E")}
+.hn-icb-clock::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3.5 2'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3.5 2'/%3E%3C/svg%3E")}
+.hn-icb-bag::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M5.5 8h13l-1.1 12.5H6.6z'/%3E%3Cpath d='M9 10V6.5a3 3 0 016 0V10'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M5.5 8h13l-1.1 12.5H6.6z'/%3E%3Cpath d='M9 10V6.5a3 3 0 016 0V10'/%3E%3C/svg%3E")}

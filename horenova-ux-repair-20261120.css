@@ -16,7 +16,7 @@ body[data-hn12="quiz"] .quiz-result{border-radius:20px;background:#fff;color:#13
 body[data-hn12="quiz"] .quiz-result h2,body[data-hn12="quiz"] .quiz-result p{color:#132d32!important}
 .hn-rec-command{position:relative;background:linear-gradient(118deg,#0c1d27,#1c3e3f 74%,#314d40);color:#fff!important;border:1px solid #bfe5df35;border-radius:26px;padding:clamp(22px,3.5vw,39px);margin:0 0 24px;box-shadow:0 25px 52px #11292922;overflow:hidden}
 .hn-rec-command::after{content:'';position:absolute;width:270px;height:270px;border:1px solid #ffffff22;border-radius:50%;right:-70px;top:-125px;pointer-events:none}
-.hn-rec-command h2{color:#fff!important;font:500 clamp(29px,3.6vw,44px)/1.08 Georgia,serif;max-width:680px;margin:12px 0}
+.hn-rec-command h2{color:#fff!important;font:500 clamp(29px,3.6vw,44px)/1.08 'Fraunces',Georgia,serif;max-width:680px;margin:12px 0}
 .hn-rec-command p{max-width:660px;color:#c5d7d1!important;font-size:14px;line-height:1.65}
 .hn-rec-command .hn-rec-eyebrow{color:#ffd39e;font-size:11px;font-weight:900;letter-spacing:.15em}
 .hn-rec-command .hn-rec-head{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
@@ -42,9 +42,9 @@ body[data-hn12="quiz"] .quiz-result h2,body[data-hn12="quiz"] .quiz-result p{col
 .hn-talent-professional{border:1px solid #e3e7df!important;border-radius:20px!important;overflow:hidden!important;box-shadow:0 13px 36px #192c2b12}
 .hn-talent-visual{height:198px;background:linear-gradient(130deg,#163b3e 10%,#306a5b 65%,#d5af80);display:flex;align-items:center;justify-content:center;position:relative;color:#fff}
 .hn-talent-visual:before{content:'';width:200px;height:200px;border:1px solid #ffffff45;border-radius:50%;position:absolute;transform:translate(80px,-65px)}
-.hn-talent-visual b{font:500 74px Georgia,serif;letter-spacing:-.08em;color:#fff;text-shadow:0 3px 15px #102a3066}
+.hn-talent-visual b{font:500 74px 'Fraunces',Georgia,serif;letter-spacing:-.08em;color:#fff;text-shadow:0 3px 15px #102a3066}
 .hn-talent-visual small{position:absolute;bottom:12px;left:18px;color:#f6eee1;background:#203c39b3;border-radius:9px;padding:7px 11px;font-size:11px;letter-spacing:.04em}
-.hn-talent-professional .talent-card-body h3{font:600 clamp(22px,2vw,29px) Georgia,serif;color:#153139}
+.hn-talent-professional .talent-card-body h3{font:600 clamp(22px,2vw,29px) 'Fraunces',Georgia,serif;color:#153139}
 .hn-talent-languages{display:block;margin:14px 0 10px;color:#205b4b;font-size:12px;font-weight:800}
 .hn-talent-professional .talent-card-body p{min-height:44px;line-height:1.55}
 .hn-talent-detail-kicker{color:#305b50;font-weight:800}

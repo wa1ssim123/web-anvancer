@@ -56,13 +56,15 @@
   panel.hidden = true;
   panel.classList.remove('open', 'hn15-open');
 
+  const ICON_BURGER = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+  const ICON_CLOSE = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
   function openMenu() {
     panel.hidden = false;
     panel.classList.add('open', 'hn15-open');
     document.body.classList.add('hn15-menu-open');
     menu.setAttribute('aria-expanded', 'true');
     menu.setAttribute('aria-label', 'Fermer le menu');
-    menu.textContent = '×';
+    menu.innerHTML = ICON_CLOSE;
   }
   function closeMenu() {
     panel.classList.remove('open', 'hn15-open');
@@ -70,7 +72,7 @@
     document.body.classList.remove('hn15-menu-open');
     menu.setAttribute('aria-expanded', 'false');
     menu.setAttribute('aria-label', 'Ouvrir le menu');
-    menu.textContent = '☰';
+    menu.innerHTML = ICON_BURGER;
   }
   menu.addEventListener('click', event => {
     event.preventDefault();

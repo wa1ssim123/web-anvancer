@@ -65,9 +65,9 @@ window.HN_DICT = {
 "Stock alerts",
 "تنبيهات المخزون"
 ],
-"Analyses & rapports <i>✦<\/i>": [
-"Analytics & reports <i>✦<\/i>",
-"التحليلات والتقارير <i>✦<\/i>"
+"Analyses & rapports <i class=\"hn-dia\"><\/i>": [
+"Analytics & reports <i class=\"hn-dia\"><\/i>",
+"التحليلات والتقارير <i class=\"hn-dia\"><\/i>"
 ],
 "Annonces dispersées, candidatures sans rapport avec le poste, entretiens qui n'aboutissent pas : trouver une personne qualifiée devient un travail à plein temps.": [
 "Scattered ads, applications unrelated to the job, interviews that lead nowhere: finding a qualified person becomes a full-time job.",
@@ -121,9 +121,9 @@ window.HN_DICT = {
 "<b>02<\/b> / MANAGEMENT & STOCK",
 "<b>02<\/b> / التسيير والمخزون"
 ],
-"← <a href=\"#stage\" style=\"text-decoration:underline\">Revenir à la scène<\/a> · Concepts studio — disponibilité à confirmer, prix sur demande pour chaque pièce.": [
-"← <a href=\"#stage\" style=\"text-decoration:underline\">Back to the stage<\/a> · Studio concepts — availability to be confirmed, price on request for each piece.",
-"← <a href=\"#stage\" style=\"text-decoration:underline\">العودة إلى المسرح<\/a> · مفاهيم استوديو — التوفر يُؤكَّد عند الطلب، والسعر عند الطلب لكل قطعة."
+"← <a href=\"#stage\" style=\"text-decoration:underline\">Revenir à la boutique<\/a> · Concepts studio — disponibilité à confirmer, prix sur demande pour chaque pièce.": [
+"← <a href=\"#stage\" style=\"text-decoration:underline\">Back to the shop<\/a> · Studio concepts — availability to be confirmed, price on request for each piece.",
+"← <a href=\"#stage\" style=\"text-decoration:underline\">العودة إلى المتجر<\/a> · مفاهيم استوديو — التوفر يُؤكَّد عند الطلب، والسعر عند الطلب لكل قطعة."
 ],
 "<b>03<\/b> / TABLE CONNECTÉE": [
 "<b>03<\/b> / CONNECTED TABLE",
@@ -169,45 +169,45 @@ window.HN_DICT = {
 "← Home",
 "← الرئيسية"
 ],
-"<i>✦<\/i> Dressage net et chaud": [
-"<i>✦<\/i> Neat, warm plating",
-"<i>✦<\/i> تقديم أنيق ودافئ"
+"<i class=\"hn-dia\"><\/i> Dressage net et chaud": [
+"<i class=\"hn-dia\"><\/i> Neat, warm plating",
+"<i class=\"hn-dia\"><\/i> تقديم أنيق ودافئ"
 ],
-"<i>✦<\/i> Extraction équilibrée": [
-"<i>✦<\/i> Balanced extraction",
-"<i>✦<\/i> استخلاص متوازن"
+"<i class=\"hn-dia\"><\/i> Extraction équilibrée": [
+"<i class=\"hn-dia\"><\/i> Balanced extraction",
+"<i class=\"hn-dia\"><\/i> استخلاص متوازن"
 ],
-"<i>✦<\/i> L'accueil, en sourire": [
-"<i>✦<\/i> Welcoming with a smile",
-"<i>✦<\/i> الاستقبال بابتسامة"
+"<i class=\"hn-dia\"><\/i> L'accueil, en sourire": [
+"<i class=\"hn-dia\"><\/i> Welcoming with a smile",
+"<i class=\"hn-dia\"><\/i> الاستقبال بابتسامة"
 ],
-"<i>✦<\/i> La méthode des étages": [
-"<i>✦<\/i> The floors method",
-"<i>✦<\/i> منهجية الأدوار"
+"<i class=\"hn-dia\"><\/i> La méthode des étages": [
+"<i class=\"hn-dia\"><\/i> The floors method",
+"<i class=\"hn-dia\"><\/i> منهجية الأدوار"
 ],
-"<i>✦<\/i> Lait texturé, soyeux": [
-"<i>✦<\/i> Silky textured milk",
-"<i>✦<\/i> حليب مخملي القوام"
+"<i class=\"hn-dia\"><\/i> Lait texturé, soyeux": [
+"<i class=\"hn-dia\"><\/i> Silky textured milk",
+"<i class=\"hn-dia\"><\/i> حليب مخملي القوام"
 ],
-"<i>✦<\/i> Le plateau, stable": [
-"<i>✦<\/i> A steady tray",
-"<i>✦<\/i> صينية ثابتة"
+"<i class=\"hn-dia\"><\/i> Le plateau, stable": [
+"<i class=\"hn-dia\"><\/i> A steady tray",
+"<i class=\"hn-dia\"><\/i> صينية ثابتة"
 ],
-"<i>✦<\/i> Les bons gestes, au bon moment": [
-"<i>✦<\/i> The right moves, at the right time",
-"<i>✦<\/i> الحركات الصحيحة في الوقت المناسب"
+"<i class=\"hn-dia\"><\/i> Les bons gestes, au bon moment": [
+"<i class=\"hn-dia\"><\/i> The right moves, at the right time",
+"<i class=\"hn-dia\"><\/i> الحركات الصحيحة في الوقت المناسب"
 ],
-"<i>✦<\/i> Linge impeccable": [
-"<i>✦<\/i> Impeccable linen",
-"<i>✦<\/i> بياضات لا تشوبها شائبة"
+"<i class=\"hn-dia\"><\/i> Linge impeccable": [
+"<i class=\"hn-dia\"><\/i> Impeccable linen",
+"<i class=\"hn-dia\"><\/i> بياضات لا تشوبها شائبة"
 ],
-"<i>✦<\/i> Mise en place prête": [
-"<i>✦<\/i> Mise en place, ready",
-"<i>✦<\/i> التحضير جاهز"
+"<i class=\"hn-dia\"><\/i> Mise en place prête": [
+"<i class=\"hn-dia\"><\/i> Mise en place, ready",
+"<i class=\"hn-dia\"><\/i> التحضير جاهز"
 ],
-"<i>✦<\/i> Zéro contamination croisée": [
-"<i>✦<\/i> Zero cross-contamination",
-"<i>✦<\/i> صفر تلوث متبادل"
+"<i class=\"hn-dia\"><\/i> Zéro contamination croisée": [
+"<i class=\"hn-dia\"><\/i> Zero cross-contamination",
+"<i class=\"hn-dia\"><\/i> صفر تلوث متبادل"
 ],
 "← Retour à l'accueil": [
 "← Back to home",
@@ -257,21 +257,21 @@ window.HN_DICT = {
 "▶ See the demo menu",
 "▶ شاهد قائمة العرض"
 ],
-"◉ Guide Horenova": [
-"◉ Horenova Guide",
-"◉ مرشد Horenova"
+"Guide Horenova": [
+"Horenova Guide",
+"مرشد Horenova"
 ],
-"◉ Menu client": [
-"◉ Guest menu",
-"◉ قائمة الزبون"
+"Menu client": [
+"Guest menu",
+"قائمة الزبون"
 ],
 "◫ Gestion & stock": [
 "◫ Management & stock",
 "◫ التسيير والمخزون"
 ],
-"◷ Écran cuisine": [
-"◷ Kitchen display",
-"◷ شاشة المطبخ"
+"Écran cuisine": [
+"Kitchen display",
+"شاشة المطبخ"
 ],
 "☎ Appeler le +212 648 377 009": [
 "☎ Call +212 648 377 009",
@@ -285,25 +285,25 @@ window.HN_DICT = {
 "✓ In my quote",
 "✓ في طلبي"
 ],
-"✦ Fonctionne hors-ligne": [
-"✦ Works offline",
-"✦ يعمل بدون إنترنت"
+"Fonctionne hors-ligne": [
+"Works offline",
+"يعمل بدون إنترنت"
 ],
-"✦ FR · AR · EN": [
-"✦ FR · AR · EN",
-"✦ FR · AR · EN"
+"FR · AR · EN": [
+"FR · AR · EN",
+"FR · AR · EN"
 ],
-"✦ Pensé pour le Maroc": [
-"✦ Designed for Morocco",
-"✦ مصمم للمغرب"
+"Pensé pour le Maroc": [
+"Designed for Morocco",
+"مصمم للمغرب"
 ],
 "+ Ajouter au devis": [
 "+ Add to my quote",
 "+ أضف إلى طلبي"
 ],
-"✦ Prix en dirhams": [
-"✦ Prices in dirhams",
-"✦ الأسعار بالدرهم"
+"Prix en dirhams": [
+"Prices in dirhams",
+"الأسعار بالدرهم"
 ],
 "🍊 Jus d'orange frais": [
 "🍊 Fresh orange juice",
@@ -421,9 +421,9 @@ window.HN_DICT = {
 "Barista",
 "باريستا"
 ],
-"Barista <i>✦<\/i>": [
-"Barista <i>✦<\/i>",
-"باريستا <i>✦<\/i>"
+"Barista <i class=\"hn-dia\"><\/i>": [
+"Barista <i class=\"hn-dia\"><\/i>",
+"باريستا <i class=\"hn-dia\"><\/i>"
 ],
 "Barista qualifié en poste": [
 "Qualified barista at work",
@@ -525,9 +525,9 @@ window.HN_DICT = {
 "Touch checkout / <em>simulation<\/em>",
 "صندوق أداء لمسي / <em>محاكاة<\/em>"
 ],
-"Caisse tactile <i>✦<\/i>": [
-"Touch checkout <i>✦<\/i>",
-"صندوق أداء لمسي <i>✦<\/i>"
+"Caisse tactile <i class=\"hn-dia\"><\/i>": [
+"Touch checkout <i class=\"hn-dia\"><\/i>",
+"صندوق أداء لمسي <i class=\"hn-dia\"><\/i>"
 ],
 "Caisse tactile Horenova POS": [
 "Horenova POS touch checkout",
@@ -669,9 +669,9 @@ window.HN_DICT = {
 "Understand",
 "افهم"
 ],
-"Comprendre <i>✦<\/i>": [
-"Understand <i>✦<\/i>",
-"افهم <i>✦<\/i>"
+"Comprendre <i class=\"hn-dia\"><\/i>": [
+"Understand <i class=\"hn-dia\"><\/i>",
+"افهم <i class=\"hn-dia\"><\/i>"
 ],
 "Comptoir de café prêt pour un shift": [
 "Café counter ready for a shift",
@@ -733,9 +733,9 @@ window.HN_DICT = {
 "Kitchen · Production",
 "المطبخ · الإنتاج"
 ],
-"Cuisine <i>✦<\/i>": [
-"Kitchen <i>✦<\/i>",
-"المطبخ <i>✦<\/i>"
+"Cuisine <i class=\"hn-dia\"><\/i>": [
+"Kitchen <i class=\"hn-dia\"><\/i>",
+"المطبخ <i class=\"hn-dia\"><\/i>"
 ],
 "Cuisine professionnelle": [
 "Professional kitchen",
@@ -805,9 +805,9 @@ window.HN_DICT = {
 "End",
 "المغادرة"
 ],
-"Déposez votre offre ou décrivez le poste : métier, ville, type de contrat. Cuisine, café, service, hôtellerie — chaque offre devient une scène à explorer pour les talents du métier concerné.": [
-"Post your offer or describe the position: trade, city, type of contract. Kitchen, café, service, hospitality — each offer becomes a stage to explore for the talents of the trade concerned.",
-"انشر عرضك أو صِف المنصب: المهنة، المدينة، نوع العقد. المطبخ، المقهى، الخدمة، الفندقة — كل عرض يصبح مسرحاً يستكشفه مواهب المهنة المعنية."
+"Déposez votre offre ou décrivez le poste : métier, ville, type de contrat. Cuisine, café, service, hôtellerie — chaque offre est présentée en détail pour les talents du métier concerné.": [
+"Post your offer or describe the position: trade, city, type of contract. Kitchen, café, service, hospitality — each offer is presented in detail for the talents of the trade concerned.",
+"انشر عرضك أو صِف المنصب: المهنة، المدينة، نوع العقد. المطبخ، المقهى، الخدمة، الفندقة — كل عرض يُقدَّم بالتفصيل لمواهب المهنة المعنية."
 ],
 "Derrière chaque service, chaque cuisine, chaque chambre entretenue et chaque accueil, il y a une personne et un geste. Horenova réunit ces talents, et son Academy les forme aux gestes du métier, en vidéo, sur mobile.": [
 "Behind every service, every kitchen, every maintained room and every welcome, there is a person and a move. Horenova brings these talents together, and its Academy trains them in the moves of the trade, on video, on mobile.",
@@ -897,9 +897,9 @@ window.HN_DICT = {
 "Mineral water 1L restocked (+10)",
 "ماء معدني 1 لتر أُعيد تموينه (+10)"
 ],
-"Écran cuisine <i>✦<\/i>": [
-"Kitchen display <i>✦<\/i>",
-"شاشة المطبخ <i>✦<\/i>"
+"Écran cuisine <i class=\"hn-dia\"><\/i>": [
+"Kitchen display <i class=\"hn-dia\"><\/i>",
+"شاشة المطبخ <i class=\"hn-dia\"><\/i>"
 ],
 "Écran de préparation": [
 "Preparation display",
@@ -1297,9 +1297,9 @@ window.HN_DICT = {
 "Hygiene",
 "النظافة"
 ],
-"Hygiène <i>✦<\/i>": [
-"Hygiene <i>✦<\/i>",
-"النظافة <i>✦<\/i>"
+"Hygiène <i class=\"hn-dia\"><\/i>": [
+"Hygiene <i class=\"hn-dia\"><\/i>",
+"النظافة <i class=\"hn-dia\"><\/i>"
 ],
 "Ici, pas de salle de classe froide : vous poussez la porte d'un atelier où les maîtres montrent leurs gestes. Des parcours en vidéo — <b>service<\/b>, <b>barista<\/b>, <b>cuisine<\/b>, <b>hygiène<\/b>, <b>ménage hôtelier<\/b> — à suivre sur votre téléphone, comme une mini masterclass, puis à pratiquer sur le terrain.": [
 "Here, no cold classroom: you push open the door of a workshop where masters show their moves. Video programmes — <b>service<\/b>, <b>barista<\/b>, <b>kitchen<\/b>, <b>hygiene<\/b>, <b>hotel housekeeping<\/b> — to follow on your phone, like a mini masterclass, then to practise in the field.",
@@ -1309,9 +1309,9 @@ window.HN_DICT = {
 "Import",
 "استيراد"
 ],
-"Impression thermique <i>✦<\/i>": [
-"Thermal printing <i>✦<\/i>",
-"الطباعة الحرارية <i>✦<\/i>"
+"Impression thermique <i class=\"hn-dia\"><\/i>": [
+"Thermal printing <i class=\"hn-dia\"><\/i>",
+"الطباعة الحرارية <i class=\"hn-dia\"><\/i>"
 ],
 "Impression thermique rapide et silencieuse": [
 "Fast, silent thermal printing",
@@ -1801,9 +1801,9 @@ window.HN_DICT = {
 "Hotel housekeeping",
 "التدبير المنزلي الفندقي"
 ],
-"Ménage hôtelier <i>✦<\/i>": [
-"Hotel housekeeping <i>✦<\/i>",
-"التدبير المنزلي الفندقي <i>✦<\/i>"
+"Ménage hôtelier <i class=\"hn-dia\"><\/i>": [
+"Hotel housekeeping <i class=\"hn-dia\"><\/i>",
+"التدبير المنزلي الفندقي <i class=\"hn-dia\"><\/i>"
 ],
 "Menthe fraîche, servi en théière.": [
 "Fresh mint, served in a teapot.",
@@ -1817,9 +1817,9 @@ window.HN_DICT = {
 "Multilingual menu for your international guests",
 "قائمة متعددة اللغات لزبنائك الدوليين"
 ],
-"Menu NFC + QR <i>✦<\/i>": [
-"NFC + QR menu <i>✦<\/i>",
-"قائمة NFC + QR <i>✦<\/i>"
+"Menu NFC + QR <i class=\"hn-dia\"><\/i>": [
+"NFC + QR menu <i class=\"hn-dia\"><\/i>",
+"قائمة NFC + QR <i class=\"hn-dia\"><\/i>"
 ],
 "Mer": [
 "Wed",
@@ -2133,9 +2133,9 @@ window.HN_DICT = {
 "Staff schedule — Free from HORENOVA TECH",
 "جدول الموظفين — مجاني من HORENOVA TECH"
 ],
-"Planning du personnel offert <i>✦<\/i>": [
-"Free staff schedule <i>✦<\/i>",
-"جدول موظفين مجاني <i>✦<\/i>"
+"Planning du personnel offert <i class=\"hn-dia\"><\/i>": [
+"Free staff schedule <i class=\"hn-dia\"><\/i>",
+"جدول موظفين مجاني <i class=\"hn-dia\"><\/i>"
 ],
 "Planning hebdomadaire": [
 "Weekly schedule",
@@ -2205,9 +2205,9 @@ window.HN_DICT = {
 "For every house that lives from welcoming.",
 "لكل مؤسسة تعيش من الاستقبال."
 ],
-"Pratiquer <i>✦<\/i>": [
-"Practise <i>✦<\/i>",
-"تدرّب <i>✦<\/i>"
+"Pratiquer <i class=\"hn-dia\"><\/i>": [
+"Practise <i class=\"hn-dia\"><\/i>",
+"تدرّب <i class=\"hn-dia\"><\/i>"
 ],
 "Prendre une commande complète, sans erreur ni oubli": [
 "Take a complete order, without error or omission",
@@ -2477,9 +2477,9 @@ window.HN_DICT = {
 "Service",
 "الخدمة"
 ],
-"Service <i>✦<\/i>": [
-"Service <i>✦<\/i>",
-"الخدمة <i>✦<\/i>"
+"Service <i class=\"hn-dia\"><\/i>": [
+"Service <i class=\"hn-dia\"><\/i>",
+"الخدمة <i class=\"hn-dia\"><\/i>"
 ],
 "Service ajouté au planning": [
 "Shift added to the schedule",
@@ -2553,9 +2553,9 @@ window.HN_DICT = {
 "Stock / Analytics",
 "المخزون / التحليلات"
 ],
-"Stock en temps réel <i>✦<\/i>": [
-"Real-time stock <i>✦<\/i>",
-"مخزون في الوقت الحقيقي <i>✦<\/i>"
+"Stock en temps réel <i class=\"hn-dia\"><\/i>": [
+"Real-time stock <i class=\"hn-dia\"><\/i>",
+"مخزون في الوقت الحقيقي <i class=\"hn-dia\"><\/i>"
 ],
 "Stock en temps réel et alertes avant la rupture": [
 "Real-time stock and alerts before stock-out",
@@ -3009,9 +3009,9 @@ window.HN_DICT = {
 "See Welcome Kit — brass and leather",
 "شاهد طقم الترحيب — نحاس وجلد"
 ],
-"Voir le geste <i>✦<\/i>": [
-"See the move <i>✦<\/i>",
-"شاهد الحركة <i>✦<\/i>"
+"Voir le geste <i class=\"hn-dia\"><\/i>": [
+"See the move <i class=\"hn-dia\"><\/i>",
+"شاهد الحركة <i class=\"hn-dia\"><\/i>"
 ],
 "Voir le menu démo": [
 "See the demo menu",
@@ -3045,9 +3045,9 @@ window.HN_DICT = {
 "See Service Tray and Cloche",
 "شاهد صينية وجرس التقديم"
 ],
-"Voir sur la scène ↑": [
-"See on stage ↑",
-"شاهد على المسرح ↑"
+"Voir le produit ↑": [
+"See the product ↑",
+"شاهد المنتج ↑"
 ],
 "Voir Tablier Barista": [
 "See Barista Apron",
@@ -3233,25 +3233,25 @@ window.HN_DICT = {
 "<i><\/i>The house — it opens its doors",
 "<i><\/i>المؤسسة — تفتح أبوابها"
 ],
-"<i><\/i>Le talent — il entre en scène": [
-"<i><\/i>The talent — steps onto the stage",
-"<i><\/i>الموهبة — تصعد إلى المسرح"
+"<i><\/i>Le talent — trouver un poste": [
+"<i><\/i>The talent — find a job",
+"<i><\/i>الموهبة — العثور على منصب"
 ],
-"<i><\/i>Le talent — il monte sur scène": [
-"<i><\/i>The talent — takes the stage",
-"<i><\/i>الموهبة — تصعد إلى المسرح"
+"<i><\/i>Le talent — trouver un poste": [
+"<i><\/i>The talent — find a job",
+"<i><\/i>الموهبة — العثور على منصب"
 ],
-"◇ NovaTicket <b>↗<\/b>": [
-"◇ NovaTicket <b>↗<\/b>",
-"◇ نوفاتيكت <b>↗<\/b>"
+"NovaTicket <b>↗<\/b>": [
+"NovaTicket <b>↗<\/b>",
+"نوفاتيكت <b>↗<\/b>"
 ],
-"◉ Explore le Maroc <b>↗<\/b>": [
-"◉ Explore Morocco <b>↗<\/b>",
-"◉ استكشف المغرب <b>↗<\/b>"
+"Explore le Maroc <b>↗<\/b>": [
+"Explore Morocco <b>↗<\/b>",
+"استكشف المغرب <b>↗<\/b>"
 ],
-"◉ HORENOVA · ACTUALITÉS": [
-"◉ HORENOVA · NEWS",
-"◉ HORENOVA · الأخبار"
+"HORENOVA · ACTUALITÉS": [
+"HORENOVA · NEWS",
+"HORENOVA · الأخبار"
 ],
 "Academy <span>↗<\/span>": [
 "Academy <span>↗<\/span>",
@@ -3301,13 +3301,13 @@ window.HN_DICT = {
 "Create your profile",
 "أنشئ ملفك الشخصي"
 ],
-"Cuisine <b>✦<\/b> Service <b>✦<\/b> Barista <b>✦<\/b> Réception <b>✦<\/b> Pâtisserie <b>✦<\/b> Housekeeping <b>✦<\/b> Bar <b>✦<\/b> Conciergerie <b>✦<\/b>": [
-"Kitchen <b>✦<\/b> Service <b>✦<\/b> Barista <b>✦<\/b> Reception <b>✦<\/b> Pastry <b>✦<\/b> Housekeeping <b>✦<\/b> Bar <b>✦<\/b> Concierge <b>✦<\/b>",
-"المطبخ <b>✦<\/b> الخدمة <b>✦<\/b> باريستا <b>✦<\/b> الاستقبال <b>✦<\/b> الحلويات <b>✦<\/b> التدبير المنزلي <b>✦<\/b> البار <b>✦<\/b> الكونسيرج <b>✦<\/b>"
+"Cuisine <b class=\"hn-dia\"><\/b> Service <b class=\"hn-dia\"><\/b> Barista <b class=\"hn-dia\"><\/b> Réception <b class=\"hn-dia\"><\/b> Pâtisserie <b class=\"hn-dia\"><\/b> Housekeeping <b class=\"hn-dia\"><\/b> Bar <b class=\"hn-dia\"><\/b> Conciergerie <b class=\"hn-dia\"><\/b>": [
+"Kitchen <b class=\"hn-dia\"><\/b> Service <b class=\"hn-dia\"><\/b> Barista <b class=\"hn-dia\"><\/b> Reception <b class=\"hn-dia\"><\/b> Pastry <b class=\"hn-dia\"><\/b> Housekeeping <b class=\"hn-dia\"><\/b> Bar <b class=\"hn-dia\"><\/b> Concierge <b class=\"hn-dia\"><\/b>",
+"المطبخ <b class=\"hn-dia\"><\/b> الخدمة <b class=\"hn-dia\"><\/b> باريستا <b class=\"hn-dia\"><\/b> الاستقبال <b class=\"hn-dia\"><\/b> الحلويات <b class=\"hn-dia\"><\/b> التدبير المنزلي <b class=\"hn-dia\"><\/b> البار <b class=\"hn-dia\"><\/b> الكونسيرج <b class=\"hn-dia\"><\/b>"
 ],
-"Cuisine, café, service, hôtellerie : chaque offre devient une scène à explorer.": [
-"Kitchen, coffee, service, hospitality: every offer becomes a stage to explore.",
-"المطبخ، القهوة، الخدمة، الضيافة: كل عرض يصبح مسرحاً لاكتشافه."
+"Cuisine, café, service, hôtellerie : chaque offre est présentée en détail.": [
+"Kitchen, coffee, service, hospitality: every offer is presented in detail.",
+"المطبخ، القهوة، الخدمة، الضيافة: كل عرض يُقدَّم بالتفصيل."
 ],
 "Découvrez les nouvelles offres et notre futur canal WhatsApp officiel.": [
 "Discover the latest offers and our future official WhatsApp channel.",
@@ -3353,9 +3353,9 @@ window.HN_DICT = {
 "Filter jobs by trade",
 "تصفية الوظائف حسب المهنة"
 ],
-"L’autre côté de la scène": [
-"The other side of the stage",
-"الجانب الآخر من المسرح"
+"Espace recruteurs": [
+"For recruiters",
+"للموظِّفين"
 ],
 "La maison publie": [
 "The house posts",
@@ -3373,9 +3373,9 @@ window.HN_DICT = {
 "The Horenova casting wall: professional profiles whose trade, city and know-how are visible at a glance.",
 "جدار الكاستينغ هورينوفا: ملفات مهنية تظهر مهنتها ومدينتها وخبرتها من أول نظرة."
 ],
-"Le contact passe par Horenova, en toute confiance — puis le talent entre en scène, dans la maison.": [
-"Contact goes through Horenova, in complete trust — then the talent steps onto the stage, inside the house.",
-"يمر التواصل عبر هورينوفا، بكل ثقة — ثم تصعد الموهبة إلى المسرح، داخل المؤسسة."
+"Le contact passe par Horenova, en toute confiance — puis le talent rejoint la maison.": [
+"Contact goes through Horenova, in complete trust — then the talent joins the house.",
+"يمر التواصل عبر هورينوفا، بكل ثقة — ثم تنضم الموهبة إلى المؤسسة."
 ],
 "Le métier, la ville, la note, les langues et le savoir-faire doivent se voir immédiatement.": [
 "Trade, city, rating, languages and know-how must be visible immediately.",
@@ -3493,9 +3493,9 @@ window.HN_DICT = {
 "Your profile takes its place on the talent wall, in the spotlight, alongside professionals from all over Morocco.",
 "يأخذ ملفك مكانه على جدار المواهب، تحت الأضواء، إلى جانب مهنيين من كل أنحاء المغرب."
 ],
-"Vous cherchez <br> <em>votre scène ?<\/em>": [
-"Looking for <br> <em>your stage?<\/em>",
-"تبحث عن <br> <em>مسرحك؟<\/em>"
+"Vous cherchez <br> <em>votre prochain poste ?<\/em>": [
+"Looking for <br> <em>your next job?<\/em>",
+"تبحث عن <br> <em>منصبك القادم؟<\/em>"
 ],
 "Vous recrutez ? <br> <em>Rencontrez les talents.<\/em>": [
 "Recruiting? <br> <em>Meet the talents.<\/em>",
@@ -4277,9 +4277,9 @@ window.HN_DICT = {
 "© 2026 HORENOVA · Morocco",
 "© 2026 HORENOVA · المغرب"
 ],
-"◉ TAP MENU / NFC": [
-"◉ TAP MENU / NFC",
-"◉ TAP MENU / NFC"
+"TAP MENU / NFC": [
+"TAP MENU / NFC",
+"TAP MENU / NFC"
 ],
 "♛ NOVATICKET BY HORENOVA": [
 "♛ NOVATICKET BY HORENOVA",
@@ -5173,29 +5173,29 @@ window.HN_DICT = {
 "THE HUMAN<br>CONNECTION.",
 "اللقاء<br>الإنساني."
 ],
-"Créer un compte <b>✦<\/b>": [
-"Create an account <b>✦<\/b>",
-"إنشاء حساب <b>✦<\/b>"
+"Créer un compte <b class=\"hn-dia\"><\/b>": [
+"Create an account <b class=\"hn-dia\"><\/b>",
+"إنشاء حساب <b class=\"hn-dia\"><\/b>"
 ],
-"Vérifier l'e-mail <b>✦<\/b>": [
-"Verify your email <b>✦<\/b>",
-"تأكيد البريد الإلكتروني <b>✦<\/b>"
+"Vérifier l'e-mail <b class=\"hn-dia\"><\/b>": [
+"Verify your email <b class=\"hn-dia\"><\/b>",
+"تأكيد البريد الإلكتروني <b class=\"hn-dia\"><\/b>"
 ],
-"Découvrir les offres <b>✦<\/b>": [
-"Discover jobs <b>✦<\/b>",
-"اكتشف الوظائف <b>✦<\/b>"
+"Découvrir les offres <b class=\"hn-dia\"><\/b>": [
+"Discover jobs <b class=\"hn-dia\"><\/b>",
+"اكتشف الوظائف <b class=\"hn-dia\"><\/b>"
 ],
-"Postuler simplement <b>✦<\/b>": [
-"Apply easily <b>✦<\/b>",
-"التقديم بسهولة <b>✦<\/b>"
+"Postuler simplement <b class=\"hn-dia\"><\/b>": [
+"Apply easily <b class=\"hn-dia\"><\/b>",
+"التقديم بسهولة <b class=\"hn-dia\"><\/b>"
 ],
-"Suivre ma candidature <b>✦<\/b>": [
-"Track my application <b>✦<\/b>",
-"متابعة ترشحي <b>✦<\/b>"
+"Suivre ma candidature <b class=\"hn-dia\"><\/b>": [
+"Track my application <b class=\"hn-dia\"><\/b>",
+"متابعة ترشحي <b class=\"hn-dia\"><\/b>"
 ],
-"Enrichir mon profil <b>✦<\/b>": [
-"Enhance my profile <b>✦<\/b>",
-"تطوير ملفي الشخصي <b>✦<\/b>"
+"Enrichir mon profil <b class=\"hn-dia\"><\/b>": [
+"Enhance my profile <b class=\"hn-dia\"><\/b>",
+"تطوير ملفي الشخصي <b class=\"hn-dia\"><\/b>"
 ],
 "Un compte. Une opportunité. Une candidature. Chaque étape doit être claire, parce que le talent mérite un chemin simple.": [
 "One account. One opportunity. One application. Every step should be clear, because talent deserves a simpler path.",

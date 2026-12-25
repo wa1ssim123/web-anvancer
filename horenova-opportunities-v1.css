@@ -65,7 +65,7 @@ body[data-hn12="job"] .hs-launcher.hs-fab-v3{display:none!important}
 .hn-opportunity-role{color:#b75431!important;font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
 .hn-opportunity-title{
   color:#152f2b!important;overflow-wrap:anywhere;
-  font:500 clamp(30px,4.1vw,53px)/1.04 Georgia,serif!important;
+  font:500 clamp(30px,4.1vw,53px)/1.04 'Fraunces',Georgia,serif!important;
   letter-spacing:-.045em!important;margin:4px 0 14px!important;text-transform:none!important
 }
 .hn-opportunity-byline{display:flex;align-items:center;flex-wrap:wrap;gap:7px 16px;margin:0 0 17px;color:#53675e;font-size:14px;font-weight:700}
@@ -94,7 +94,7 @@ body[data-hn12="job"] .hs-launcher.hs-fab-v3{display:none!important}
 .hn-opportunity-schedule strong{font-size:clamp(15px,2.3vw,19px)!important;line-height:1.35!important;letter-spacing:0!important}
 .hn-opportunity-section{border-top:1px solid #e5e8e1;padding:23px 0 24px}
 .hn-opportunity-section h2{
-  color:#1c453a!important;font:700 clamp(19px,2.3vw,25px)/1.25 Georgia,serif!important;
+  color:#1c453a!important;font:700 clamp(19px,2.3vw,25px)/1.25 'Fraunces',Georgia,serif!important;
   margin:0 0 12px!important;letter-spacing:-.015em
 }
 .hn-opportunity-section>p{
@@ -126,7 +126,7 @@ body[data-hn12="job"] .hs-launcher.hs-fab-v3{display:none!important}
   letter-spacing:.13em
 }
 .hn-opportunity-apply-heading>h2{
-  color:#fff!important;font:500 clamp(21px,2.6vw,29px)/1.2 Georgia,serif!important;
+  color:#fff!important;font:500 clamp(21px,2.6vw,29px)/1.2 'Fraunces',Georgia,serif!important;
   letter-spacing:-.02em;margin:8px 0 18px!important
 }
 .hn-opportunity-apply-btn{
@@ -166,7 +166,7 @@ body[data-hn12="job"] .hs-launcher.hs-fab-v3{display:none!important}
   background:#fffdf8;border:1px solid #e1e7de
 }
 .hn-opportunity-not-found>span{color:#ae542c;font-size:11px;font-weight:900;letter-spacing:.1em}
-.hn-opportunity-not-found h1{font:500 35px/1.1 Georgia,serif;color:#173c34;margin:15px 0}
+.hn-opportunity-not-found h1{font:500 35px/1.1 'Fraunces',Georgia,serif;color:#173c34;margin:15px 0}
 .hn-opportunity-not-found p{color:#66776a;font-size:14px;line-height:1.7}
 .hn-opportunity-not-found a{display:inline-block;margin-top:10px;color:#b24b23;font-weight:900;text-decoration:none}
 /* Public shifts list: compact cards, not full-height static posters. */
@@ -178,7 +178,7 @@ body[data-hn12="shifts"] #shiftGrid .shift-card-body{
   padding:clamp(15px,3vw,23px)!important
 }
 body[data-hn12="shifts"] #shiftGrid .shift-card-body h3{
-  font:600 clamp(19px,2.5vw,27px)/1.16 Georgia,serif!important;
+  font:600 clamp(19px,2.5vw,27px)/1.16 'Fraunces',Georgia,serif!important;
   letter-spacing:-.015em;margin:11px 0!important;overflow-wrap:anywhere
 }
 body[data-hn12="shifts"] #shiftGrid .shift-card-body .shift-meta{

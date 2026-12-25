@@ -127,7 +127,26 @@
   function tr(key) {
     var e = DICT[key];
     if (!e) return null;
+    /* Fichiers dictionnaire séparés par langue : l'entrée ne contient que la
+       langue chargée, toujours à l'index 0. L'ancien fichier combiné garde
+       le format [EN, AR]. */
+    if (window.HN_DICT_LANG) return e[0];
     return lang === "en" ? e[0] : e[1];
+  }
+
+  function refreshDict() { DICT = window.HN_DICT || {}; }
+
+  /* Charge à la demande le dictionnaire de la langue cible (un fichier par
+     langue, au lieu des 223 Ko combinés). */
+  var dictLoading = {};
+  function loadDict(l, done) {
+    if (window.HN_DICT_LANG === l || dictLoading[l]) { if (done) done(); return; }
+    dictLoading[l] = true;
+    var s = document.createElement("script");
+    s.src = "/assets/i18n-dict-" + l + ".js";
+    s.onload = function () { refreshDict(); if (done) done(); };
+    s.onerror = function () { if (done) done(); };
+    document.head.appendChild(s);
   }
 
   function markTouched(el) {
@@ -318,6 +337,10 @@
 
   function setLang(l) {
     if (LANGS.indexOf(l) < 0) return;
+    if (l !== "fr" && window.HN_DICT_LANG !== l) {
+      loadDict(l, function () { setLang(l); });
+      return;
+    }
     stopObserver();
     if (l === "fr") {
       lang = "fr";

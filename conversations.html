@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/hn-hub.css">
 <link rel="stylesheet" href="/conversations-v2.css?v=20261122">
-<meta property="og:image" content="https://horenova.com/assets/hero-home-4k.jpg"></head>
+<meta property="og:image" content="https://horenova.com/assets/hero-home-4k.jpg"><link rel="stylesheet" href="/assets/fonts.css"></head>
 <body class="hc-page">
 <header class="hc-topbar">
   <a class="hc-logo" href="/index.html" aria-label="HORENOVA accueil">HORENOVA<span>.</span></a>
@@ -34,7 +34,7 @@
 <div class="hc-notice" id="conversationError" role="status" aria-live="polite" hidden></div>
 <div class="hc-switcher" id="hcModes">
   <button type="button" id="hcTabMessages" data-mode="messages" aria-pressed="true" class="active"><span>◌</span><span data-t="tabMessages">Mes messages</span><b id="hcThreadCount" hidden>0</b></button>
-  <button type="button" id="hcTabMatching" data-mode="matching" aria-pressed="false" hidden><span>✦</span><span data-t="tabMatching">Recherche & Matching</span></button>
+  <button type="button" id="hcTabMatching" data-mode="matching" aria-pressed="false" hidden><span><svg class="hn-star" width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.3 7.7L22 12l-7.7 2.3L12 22l-2.3-7.7L2 12l7.7-2.3z" fill="currentColor"/></svg></span><span data-t="tabMatching">Recherche & Matching</span></button>
 </div>
 <section class="hc-messages-view" id="hcMessagesView" aria-label="Messagerie privée">
   <div class="hc-chat-layout">
@@ -43,7 +43,7 @@
         <div><span class="hc-kicker" data-t="myDiscussions">MES DISCUSSIONS</span><h2 data-t="myThreads">Conversations</h2></div>
         <button type="button" id="hcRefresh" class="hc-icon-btn" aria-label="Actualiser les conversations" title="Actualiser">↻</button>
       </div>
-      <div class="hc-search-wrap"><span aria-hidden="true">⌕</span><input id="hcThreadSearch" type="search" maxlength="90" data-t-placeholder="threadSearch" placeholder="Rechercher une discussion…" aria-label="Rechercher une discussion"></div>
+      <div class="hc-search-wrap"><span aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 5a6 6 0 104.2 10.2L21 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><input id="hcThreadSearch" type="search" maxlength="90" data-t-placeholder="threadSearch" placeholder="Rechercher une discussion…" aria-label="Rechercher une discussion"></div>
       <div class="hc-thread-list" id="conversationList" role="list"><div class="hc-empty" data-t="loading">Chargement…</div></div>
       <div class="hc-inbox-footer"><span class="hc-shield" aria-hidden="true">✧</span><span data-t="privateInbox">Vos messages ne sont visibles que par les participants autorisés.</span></div>
     </aside>
@@ -78,7 +78,7 @@
       <label><span data-t="job">Métier</span><input type="search" id="hcSearchRole" maxlength="80" data-t-placeholder="jobPlaceholder" placeholder="Serveur, barista, chef…" autocomplete="off"></label>
       <label><span data-t="city">Ville</span><input type="search" id="hcSearchCity" maxlength="80" data-t-placeholder="cityPlaceholder" placeholder="Casablanca, Marrakech…" autocomplete="off"></label>
       <label><span data-t="status">Statut</span><select id="hcSearchStatus"><option value="" data-t="allStatuses">Tous</option><option value="EN_ETUDE" data-t="inReview">En étude</option><option value="PRESELECTION" data-t="preselected">Présélection</option><option value="MISE_EN_RELATION" data-t="introduced">Mis en relation</option><option value="VALIDEE" data-t="approved">Validée</option><option value="A_EXAMINER" data-t="pending">À examiner</option><option value="REFUSEE" data-t="declined">Refusée</option></select></label>
-      <button class="hc-search-btn" type="submit"><span aria-hidden="true">⌕</span><span data-t="filter">Filtrer</span></button>
+      <button class="hc-search-btn" type="submit"><span aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 5a6 6 0 104.2 10.2L21 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><span data-t="filter">Filtrer</span></button>
     </form>
   </div>
   <div class="hc-match-grid">

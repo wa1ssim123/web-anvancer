@@ -26,7 +26,7 @@ body[data-hn12="shop"] .shop17-lookbook-grid figcaption{background:#d4b57f;color
 #hx-showroom{--hx-lime:#d2b17c;--hx-cream:#181b20;--hx-ink:#f5ecdf;background:linear-gradient(155deg,#0c1015,#17191c 61%,#0c0c10)!important;color:#f2e9db!important}
 #hx-showroom .hx-show-head{max-width:1520px;padding:52px 4vw 16px}
 #hx-showroom .hx-show-head>small{color:#d5b479}
-#hx-showroom .hx-show-head h2{font:500 clamp(44px,7.2vw,104px)/.96 Georgia,serif;color:#fff3e4;letter-spacing:-.06em}
+#hx-showroom .hx-show-head h2{font:500 clamp(44px,7.2vw,104px)/.96 'Fraunces',Georgia,serif;color:#fff3e4;letter-spacing:-.06em}
 #hx-showroom .hx-show-head p{color:#c2b5a3}
 #hx-showroom .hx-stage{height:clamp(475px,45vw,680px);max-width:1800px;overflow:hidden}
 #hx-showroom .hx-stage:before{display:none!important;content:none!important;background:none!important}

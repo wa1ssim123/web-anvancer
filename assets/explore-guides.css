@@ -1,0 +1,24 @@
+/* HORENOVA Explore — guides emploi par ville */
+#cityGuide{background:#0b1220;color:#eef2f7;padding:56px 20px 8px}
+#cityGuide .cg-wrap{max-width:980px;margin:0 auto}
+#cityGuide .cg-kicker{display:inline-block;font-size:11px;letter-spacing:.18em;color:#c9a86a;border:1px solid rgba(201,168,106,.45);padding:6px 12px;border-radius:999px;margin-bottom:16px}
+#cityGuide h2{font-family:var(--hn-font-display,serif);font-size:clamp(26px,4vw,38px);line-height:1.2;margin:0 0 14px;color:#fff}
+#cityGuide .cg-lead{font-size:17px;line-height:1.7;color:#c7d2e0;max-width:760px}
+#cityGuide .cg-hero{width:100%;max-height:380px;object-fit:cover;border-radius:18px;margin:22px 0 6px;display:block}
+#cityGuide .cg-blocks{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}
+#cityGuide .cg-block{background:#101b30;border:1px solid rgba(201,168,106,.22);border-radius:16px;padding:22px}
+#cityGuide .cg-block h3{font-family:var(--hn-font-display,serif);color:#c9a86a;font-size:19px;margin:0 0 8px}
+#cityGuide .cg-block p{margin:0;line-height:1.7;color:#dbe4ef;font-size:15px}
+#cityGuide .cg-cta{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 20px}
+#cityGuide .cg-btn{background:#c9a86a;color:#0b1220;font-weight:700;padding:12px 22px;border-radius:999px;text-decoration:none}
+#cityGuide .cg-btn.ghost{background:transparent;color:#c9a86a;border:1px solid rgba(201,168,106,.6)}
+#cityGuide .cg-others{color:#8fa3ba;font-size:14px;padding-bottom:26px}
+#cityGuide .cg-others a{color:#e8dcc0;margin-inline-end:12px;text-decoration:none;border-bottom:1px solid rgba(201,168,106,.4)}
+#cityGuide .cg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;margin:26px 0 40px}
+#cityGuide .cg-card{background:#101b30;border:1px solid rgba(201,168,106,.22);border-radius:16px;overflow:hidden;text-decoration:none;color:#eef2f7;display:flex;flex-direction:column}
+#cityGuide .cg-card img{width:100%;height:150px;object-fit:cover;display:block}
+#cityGuide .cg-card-body{padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+#cityGuide .cg-card-body strong{font-family:var(--hn-font-display,serif);font-size:20px;color:#fff}
+#cityGuide .cg-card-body em{font-style:normal;color:#c7d2e0;font-size:14px;line-height:1.55}
+#cityGuide .cg-read{color:#c9a86a;font-weight:600;font-size:13px;margin-top:4px}
+@media (max-width:720px){#cityGuide .cg-blocks{grid-template-columns:1fr}}

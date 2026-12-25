@@ -151,7 +151,7 @@ footer{background:var(--ink);color:rgba(244,237,220,.7);border-top:1px solid rgb
 .flinks{display:flex;flex-wrap:wrap;gap:16px}
 .flinks a:hover{color:var(--mint)}
 </style>
-<link rel="icon" type="image/x-icon" href="assets/favicon.ico"><link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><style>.logo{display:inline-flex;align-items:center;gap:.55rem}.hn-logo{height:38px;width:auto;display:block;flex:none}</style><meta property="og:image" content="https://horenova.com/assets/hero-home-4k.jpg"></head>
+<link rel="icon" type="image/x-icon" href="assets/favicon.ico"><link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><style>.logo{display:inline-flex;align-items:center;gap:.55rem}.hn-logo{height:38px;width:auto;display:block;flex:none}</style><meta property="og:image" content="https://horenova.com/assets/hero-home-4k.jpg"><link rel="stylesheet" href="/assets/fonts.css"></head>
 <body>
 
 <header>
@@ -187,12 +187,12 @@ footer{background:var(--ink);color:rgba(244,237,220,.7);border-top:1px solid rgb
     </div>
     <nav class="universes">
       <a href="#matching"><b>◎</b> Matching — Emploi &amp; recrutement</a>
-      <a href="#shifts"><b>◷</b> Shifts — Missions &amp; extras</a>
+      <a href="#shifts"><b><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21a9 9 0 100-18 9 9 0 000 18z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b> Shifts — Missions &amp; extras</a>
       <a href="#services"><b>✧</b> Academy — Formation</a>
       <a href="#services"><b>◈</b> Tech — Logiciels</a>
       <a href="#services"><b>▤</b> Shop — Équipements</a>
       <a href="#services"><b>♛</b> NovaTicket — Billetterie</a>
-      <a href="#tourisme"><b>◉</b> Explore — Guides &amp; tourisme</a>
+      <a href="#tourisme"><b><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21a9 9 0 100-18 9 9 0 000 18z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b> Explore — Guides &amp; tourisme</a>
     </nav>
   </div>
 </div>
@@ -231,7 +231,7 @@ footer{background:var(--ink);color:rgba(244,237,220,.7);border-top:1px solid rgb
     <div class="steps">
       <div class="step">
         <img src="assets/world-salle.webp" alt="Salle de restaurant prête pour le service" loading="lazy">
-        <div class="in"><span class="num">1</span><h3>Dites qui vous cherchez</h3><p>Déposez votre offre ou décrivez le poste : métier, ville, type de contrat. Cuisine, café, service, hôtellerie — chaque offre devient une scène à explorer pour les talents du métier concerné.</p></div>
+        <div class="in"><span class="num">1</span><h3>Dites qui vous cherchez</h3><p>Déposez votre offre ou décrivez le poste : métier, ville, type de contrat. Cuisine, café, service, hôtellerie — chaque offre est présentée en détail pour les talents du métier concerné.</p></div>
       </div>
       <div class="step">
         <img src="assets/matching-recrutement.webp" alt="Un gérant accueille un nouveau talent qualifié dans son restaurant" loading="lazy">
@@ -362,7 +362,7 @@ footer{background:var(--ink);color:rgba(244,237,220,.7);border-top:1px solid rgb
         <div class="cities"><span>Marrakech</span><span>Chefchaouen</span><span>Casablanca</span><span>Rabat</span><span>Fès</span><span>Tanger</span><span>Essaouira</span></div>
       </div>
       <div class="tour-list">
-        <div class="tour-item"><h3>◉ Guide Horenova</h3><p>Demandez un accompagnement humain selon vos dates, votre langue et vos envies : un guide affecté à votre séjour, pas un catalogue froid.</p></div>
+        <div class="tour-item"><h3 class="hn-icb hn-icb-compass">Guide Horenova</h3><p>Demandez un accompagnement humain selon vos dates, votre langue et vos envies : un guide affecté à votre séjour, pas un catalogue froid.</p></div>
         <div class="tour-item"><h3>Itinéraire</h3><p>Construisez votre voyage à votre rythme : villes, durée et type d'expérience, dans une seule demande.</p></div>
         <div class="tour-item"><h3>Expériences</h3><p>Gastronomie, artisanat, désert, océan, montagnes et vie locale : rencontrer le vrai Maroc, par les gens qui le font vivre.</p></div>
         <div class="tour-item"><h3>Sécurité</h3><p>Anti-arnaques et bons réflexes : guides, taxis, paiements, médinas et situations à éviter — des conseils sérieux, appuyés sur des sources officielles.</p></div>
@@ -415,7 +415,7 @@ footer{background:var(--ink);color:rgba(244,237,220,.7);border-top:1px solid rgb
   </div>
 <div class="hn-legal-links" style="text-align:center;padding:14px 16px;font-size:12.5px;opacity:.78"><a href="/mentions-legales.html">Mentions légales</a> · <a href="/confidentialite.html">Confidentialité</a></div></footer>
 
-<script src="assets/i18n-dict.js"></script>
+<script>try{var hnL=localStorage.getItem('hn-lang');if(hnL==='en'||hnL==='ar')document.write('<script src="/assets/i18n-dict-'+hnL+'.js"><\/script>')}catch(e){}</script>
 <script src="assets/i18n.js"></script>
 </body>
 </html>

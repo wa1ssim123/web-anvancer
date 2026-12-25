@@ -10,7 +10,7 @@
 .hn-intro-shortcut:focus-visible{outline:3px solid #ffc17b;outline-offset:3px}
 .hn-intro-shortcut-overline{display:block;font:800 9px/1.3 Inter,Arial,sans-serif;letter-spacing:.15em;color:#ffd7ae;text-transform:uppercase}
 .hn-intro-shortcut-academy .hn-intro-shortcut-overline{color:#b7eee0}
-.hn-intro-shortcut strong{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;margin:8px 0 5px;color:#fff;font:600 clamp(26px,4vw,37px)/1 Georgia,serif;letter-spacing:-.045em;text-shadow:0 3px 15px #0005}
+.hn-intro-shortcut strong{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;margin:8px 0 5px;color:#fff;font:600 clamp(26px,4vw,37px)/1 'Fraunces',Georgia,serif;letter-spacing:-.045em;text-shadow:0 3px 15px #0005}
 .hn-intro-shortcut-arrow{font:600 20px/1 Inter,Arial,sans-serif;color:#ffd4aa}
 .hn-intro-shortcut-academy .hn-intro-shortcut-arrow{color:#b7eee0}
 .hn-intro-shortcut-description{display:block;max-width:240px;color:#e7e2dc;font:500 11px/1.45 Inter,Arial,sans-serif;letter-spacing:0;text-shadow:0 2px 12px #0008}
@@ -32,19 +32,19 @@
 .hn-origin-flags b{color:#e6a86c;font-size:14px}
 .hn-origin-grid{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,1.17fr) minmax(290px,.83fr);align-items:start;gap:clamp(27px,6vw,90px)}
 .hn-origin-eyebrow{display:block;font:800 11px/1.6 Inter,Arial,sans-serif;color:#e8aa80;letter-spacing:.16em;margin-bottom:18px}
-.hn-origin h2{max-width:800px;margin:0 0 32px;color:#fff;font:500 clamp(45px,6vw,86px)/1.05 Georgia,serif;letter-spacing:-.052em;text-wrap:balance}
+.hn-origin h2{max-width:800px;margin:0 0 32px;color:#fff;font:500 clamp(45px,6vw,86px)/1.05 'Fraunces',Georgia,serif;letter-spacing:-.052em;text-wrap:balance}
 .hn-origin h2 em{font-weight:400;color:#eab38d}
 .hn-origin-manifesto p{max-width:750px;margin:0 0 19px;font:400 clamp(15px,1.5vw,18px)/1.85 Inter,Arial,sans-serif;color:#c9d0cb}
 .hn-origin-manifesto p strong{font-weight:760;color:#fff5e8}
 .hn-origin-quote{min-width:0;padding:clamp(28px,4vw,55px);border-radius:27px;border:1px solid rgba(255,224,190,.23);background:linear-gradient(153deg,rgba(252,181,122,.13),rgba(255,255,255,.03) 52%,rgba(45,103,88,.11));box-shadow:0 18px 70px rgba(0,0,0,.17)}
 .hn-origin-quote-kicker{display:block;font:800 10px/1.4 Inter,Arial,sans-serif;letter-spacing:.18em;color:#ffba81}
-.hn-origin-quote-mark{display:block;color:#ffb884;font:130px/.8 Georgia,serif;opacity:.77;margin:22px 0 0}
-.hn-origin-quote blockquote{margin:8px 0 30px;color:#fff6eb;font:400 clamp(25px,3vw,40px)/1.27 Georgia,serif;letter-spacing:-.025em}
+.hn-origin-quote-mark{display:block;color:#ffb884;font:130px/.8 'Fraunces',Georgia,serif;opacity:.77;margin:22px 0 0}
+.hn-origin-quote blockquote{margin:8px 0 30px;color:#fff6eb;font:400 clamp(25px,3vw,40px)/1.27 'Fraunces',Georgia,serif;letter-spacing:-.025em}
 .hn-origin-quote-tail{display:block;padding-top:18px;border-top:1px solid #ffffff30;color:#bcd3c7;font:750 10px/1.5 Inter,Arial,sans-serif;letter-spacing:.12em}
 .hn-origin-values{max-width:1240px;margin:clamp(32px,5vw,65px) auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
 .hn-origin-value{min-width:0;padding:23px;border-top:1px solid rgba(248,207,156,.44);background:rgba(255,255,255,.035);border-radius:0 0 16px 16px}
 .hn-origin-value b{display:block;margin:0 0 13px;font:750 10px/1.5 Inter,Arial,sans-serif;letter-spacing:.13em;color:#ffc294}
-.hn-origin-value h3{margin:0 0 12px;font:500 clamp(21px,2.2vw,30px)/1.2 Georgia,serif;color:#fff}
+.hn-origin-value h3{margin:0 0 12px;font:500 clamp(21px,2.2vw,30px)/1.2 'Fraunces',Georgia,serif;color:#fff}
 .hn-origin-value p{margin:0;color:#bbc6c0;font:500 13px/1.75 Inter,Arial,sans-serif}
 .hn-origin-actions{max-width:1240px;margin:31px auto 0;display:flex;flex-wrap:wrap;gap:11px}
 .hn-origin-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:47px;padding:12px 18px;text-align:center;border-radius:999px;text-decoration:none;color:#0a1919;background:#f9d6ad;font:800 12px/1.3 Inter,Arial,sans-serif}

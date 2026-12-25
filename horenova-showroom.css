@@ -6,7 +6,7 @@
 #hx-showroom button:focus-visible{outline:3px solid #90ad00;outline-offset:3px}
 .hx-show-head{max-width:1380px;margin:0 auto;padding:36px 4vw 8px;position:relative;z-index:1}
 .hx-show-head>small,.hx-eyebrow{font-weight:900;letter-spacing:.21em;font-size:10px;color:#485243}
-.hx-show-head h2{font:600 clamp(40px,6.8vw,90px)/.98 Georgia,serif;letter-spacing:-.06em;margin:14px 0 13px;color:#171b16}
+.hx-show-head h2{font:600 clamp(40px,6.8vw,90px)/.98 'Fraunces',Georgia,serif;letter-spacing:-.06em;margin:14px 0 13px;color:#171b16}
 .hx-show-head p{font-size:clamp(12px,1.3vw,16px);line-height:1.7;color:#5d655a;max-width:600px;margin:0}
 .hx-stage{max-width:1640px;margin:0 auto;height:clamp(410px,48vw,665px);position:relative;perspective:1700px;overflow:hidden}
 .hx-light{position:absolute;inset:0;background:radial-gradient(ellipse at 49% 11%,rgba(255,255,255,.95) 0,transparent 57%),linear-gradient(180deg,#f4f0ea 5%,#ece8e2 97%);pointer-events:none}

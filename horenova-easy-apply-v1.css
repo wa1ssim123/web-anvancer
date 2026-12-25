@@ -15,7 +15,7 @@ body[data-hn12="apply"] .hn-application-studio{
 body[data-hn12="apply"] .hn-application-heading{max-width:750px!important;margin-bottom:20px!important}
 body[data-hn12="apply"] .hn-application-heading .hn-app-kicker{color:#a14c26!important}
 body[data-hn12="apply"] .hn-application-heading h1{
- color:#193d32!important;font:500 clamp(31px,4.5vw,47px)/1.08 Georgia,serif!important;
+ color:#193d32!important;font:500 clamp(31px,4.5vw,47px)/1.08 'Fraunces',Georgia,serif!important;
  margin:10px 0!important;letter-spacing:-.035em!important
 }
 body[data-hn12="apply"] .hn-application-heading h1 em{color:#ca703e!important}
@@ -37,7 +37,7 @@ body[data-hn12="apply"] #applyJob{
 }
 body[data-hn12="apply"] #applyJob>span{color:#a44b26!important;font-size:10px!important;font-weight:900!important}
 body[data-hn12="apply"] #applyJob>h2{
- font:600 clamp(19px,3vw,25px)/1.2 Georgia,serif!important;color:#1c4337!important;
+ font:600 clamp(19px,3vw,25px)/1.2 'Fraunces',Georgia,serif!important;color:#1c4337!important;
  margin:8px 0!important;overflow-wrap:anywhere
 }
 body[data-hn12="apply"] #applyJob>p{color:#567367!important;font-size:12px!important;line-height:1.6!important}
@@ -46,7 +46,7 @@ body[data-hn12="apply"] .hn-easy-intro>span{
  color:#bb693c!important;font:850 10px/1.4 Inter,system-ui,sans-serif!important;letter-spacing:.09em
 }
 body[data-hn12="apply"] .hn-easy-intro>h2{
- font:600 clamp(23px,3vw,30px)/1.2 Georgia,serif!important;color:#183b31!important;
+ font:600 clamp(23px,3vw,30px)/1.2 'Fraunces',Georgia,serif!important;color:#183b31!important;
  margin:7px 0!important
 }
 body[data-hn12="apply"] .hn-easy-intro>p{color:#586c61!important;font-size:13px!important;line-height:1.6!important;margin:0!important}
@@ -166,7 +166,7 @@ body[data-hn12="apply"] .hn-easy-success>b{
  display:grid;place-items:center;width:58px;height:58px;border-radius:50%;
  margin:0 auto 12px;background:#1c6a4b;color:#fff;font-size:29px
 }
-body[data-hn12="apply"] .hn-easy-success h2{color:#163b30;font:600 clamp(24px,4vw,33px)/1.2 Georgia,serif}
+body[data-hn12="apply"] .hn-easy-success h2{color:#163b30;font:600 clamp(24px,4vw,33px)/1.2 'Fraunces',Georgia,serif}
 body[data-hn12="apply"] .hn-easy-success p{line-height:1.6;color:#526a59;font-size:13px}
 body[data-hn12="apply"] .hn-easy-success a{display:inline-flex;justify-content:center;margin-top:10px;min-height:45px;align-items:center}
 @media(max-width:700px){

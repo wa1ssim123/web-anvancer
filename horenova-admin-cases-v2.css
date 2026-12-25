@@ -74,7 +74,7 @@ body[data-hn12="admin"] .hn-case-portrait-wrap .hub-photo{
 }
 body[data-hn12="admin"] .hn-case-profile-copy{min-width:0!important;max-width:100%!important}
 body[data-hn12="admin"] .hn-case-profile h3{
- font:600 clamp(22px,2.3vw,30px)/1.1 Georgia,serif!important;
+ font:600 clamp(22px,2.3vw,30px)/1.1 'Fraunces',Georgia,serif!important;
  color:#163d33!important;letter-spacing:-.02em!important;overflow-wrap:anywhere;
  margin:0 0 7px!important
 }
@@ -196,7 +196,7 @@ body[data-hn12="admin"] #hubRecruiterRequests .hub-request-actions{min-width:0}
  body[data-hn12="admin"] #adminGate{padding:6px 10px 22px!important}
  body[data-hn12="admin"] #adminGate .hub-root{padding:0!important;margin:5px auto 20px!important}
  body[data-hn12="admin"] #adminGate .hub-head{display:grid!important;gap:9px!important}
- body[data-hn12="admin"] #adminGate .hub-head h2{font:600 27px/1.1 Georgia,serif!important;letter-spacing:-.035em!important}
+ body[data-hn12="admin"] #adminGate .hub-head h2{font:600 27px/1.1 'Fraunces',Georgia,serif!important;letter-spacing:-.035em!important}
  body[data-hn12="admin"] #adminGate .hub-head>a,
  body[data-hn12="admin"] #adminGate .hub-head>button,
  body[data-hn12="admin"] #adminGate .hub-head>input{

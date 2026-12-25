@@ -11,7 +11,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/novaservices.css">
-<meta property="og:image" content="https://horenova.com/assets/hero-home-4k.jpg"></head>
+<meta property="og:image" content="https://horenova.com/assets/hero-home-4k.jpg"><link rel="stylesheet" href="/assets/fonts.css"></head>
 <body>
 
 <header class="ns-top">
@@ -30,7 +30,7 @@
   <section id="loginBox" class="admin-login" style="display:none">
     <div class="form-card">
       <span class="kicker">Espace réservé</span>
-      <h1 style="font:500 30px Georgia,serif;margin:10px 0 8px">Administration NovaServices</h1>
+      <h1 style="font:500 30px 'Fraunces','IBM Plex Sans Arabic',Georgia,serif;margin:10px 0 8px">Administration NovaServices</h1>
       <p style="color:var(--muted);line-height:1.6;margin:0 0 20px">Connectez-vous avec le compte administrateur Horenova pour valider les annonces et suivre leurs statistiques.</p>
       <form id="loginForm" novalidate>
         <div class="f-field" style="margin-bottom:14px">
@@ -52,7 +52,7 @@
     <div class="sec-head" style="margin-top:14px">
       <div>
         <span class="kicker">Tableau de bord</span>
-        <h2 style="font:500 clamp(28px,3.6vw,40px)/1.12 Georgia,serif;margin:8px 0 0">NovaServices — pilotage</h2>
+        <h2 style="font:500 clamp(28px,3.6vw,40px)/1.12 'Fraunces','IBM Plex Sans Arabic',Georgia,serif;margin:8px 0 0">NovaServices — pilotage</h2>
       </div>
       <button class="btn ghost small" id="refreshBtn">↻ Actualiser</button>
     </div>
@@ -64,11 +64,11 @@
       <div class="stat"><b id="stClicks">—</b><span>Clics contact totaux</span></div>
     </div>
 
-    <h3 style="font:500 24px Georgia,serif;margin:34px 0 6px">En attente de validation</h3>
+    <h3 style="font:500 24px 'Fraunces','IBM Plex Sans Arabic',Georgia,serif;margin:34px 0 6px">En attente de validation</h3>
     <p style="color:var(--muted);margin:0 0 18px;line-height:1.6">Chaque demande envoyée depuis le formulaire public arrive ici. Rien ne paraît sur le site sans votre validation.</p>
     <div id="queueZone"></div>
 
-    <h3 style="font:500 24px Georgia,serif;margin:38px 0 14px">En ligne — statistiques par annonce</h3>
+    <h3 style="font:500 24px 'Fraunces','IBM Plex Sans Arabic',Georgia,serif;margin:38px 0 14px">En ligne — statistiques par annonce</h3>
     <div class="table-wrap">
       <table class="ns-table">
         <thead><tr><th>Annonce</th><th>Catégorie</th><th>Ville</th><th>Publiée le</th><th>Vues</th><th>Clics contact</th><th></th></tr></thead>
@@ -128,7 +128,7 @@
     zone.innerHTML = "";
     rows.forEach(function (r) {
       var pics = (r.photo_urls || []).map(function (p) {
-        return '<a href="' + esc(p) + '" target="_blank" rel="noopener"><img src="' + esc(p) + '" alt=""></a>';
+        return '<a href="' + esc(p) + '" target="_blank" rel="noopener"><img src="' + esc(p) + '" alt="Photo du service"></a>';
       }).join("");
       var card = document.createElement("article");
       card.className = "queue-card";
@@ -254,5 +254,5 @@
   }, function () { showLogin(); });
 })();
 </script>
-</body>
+<script src="/hn-nav.js" defer></script></body>
 </html>

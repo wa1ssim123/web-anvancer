@@ -16,7 +16,7 @@
   --line:rgba(245,230,199,.14); --line2:rgba(168,243,187,.18);
   --cream:#f5e6c7; --paper:#f5f2ed; --muted:#a9bdb4; --muted2:#7e948a;
   --mint:#a8f3bb; --sage:#9fc4aa; --gold:#e2ac5e; --gold2:#f3d6b9; --ember:#ff8750;
-  --serif:Georgia,"Times New Roman",serif;
+  --serif:'Fraunces','IBM Plex Sans Arabic','Fraunces','IBM Plex Sans Arabic',Georgia,serif;
   --sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --rad:22px;
 }
@@ -120,7 +120,7 @@ nav.main a:hover,nav.main a.on{color:var(--cream);border-color:var(--mint)}
 .product p.desc{color:var(--muted);line-height:1.7;max-width:52ch}
 .product ul.feats{list-style:none;margin:1.3rem 0 1.6rem;display:grid;gap:.55rem}
 .product ul.feats li{display:flex;gap:.6rem;color:#dfe9e2;font-size:.94rem}
-.product ul.feats li::before{content:"✦";color:var(--gold);font-size:.8rem;margin-top:.15rem}
+.product ul.feats li::before{content:"";width:7px;height:7px;background:var(--gold);transform:rotate(45deg);margin-top:.35rem;flex:none}
 .product .price{font-size:.85rem;color:var(--gold2);letter-spacing:.08em;margin-bottom:1.3rem}
 .product .cta-row{display:flex;flex-wrap:wrap;gap:.7rem}
 .add-btn{background:transparent;border:1px solid var(--line);color:var(--cream);border-radius:999px;padding:.6rem 1.1rem;font-size:.85rem;font-weight:600;transition:.3s}
@@ -202,25 +202,10 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.4rem;background:var(--i
 .toast{position:fixed;bottom:1.4rem;left:50%;transform:translate(-50%,80px);background:var(--cream);color:var(--ink);font-weight:700;padding:.8rem 1.4rem;border-radius:999px;z-index:90;transition:.45s;box-shadow:0 18px 40px rgba(0,0,0,.45)}
 .toast.show{transform:translate(-50%,0)}
 </style>
-<style>.hn-logo{height:38px;width:auto;display:block;flex:none}</style><meta property="og:image" content="https://horenova.com/assets/hero-home-4k.jpg"></head>
+<style>.hn-logo{height:38px;width:auto;display:block;flex:none}</style><meta property="og:image" content="https://horenova.com/assets/hero-home-4k.jpg"><link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/assets/horenova-brand.css"></head>
 <body>
 
-<header>
-  <a class="brand" href="index.html" aria-label="Horenova, retour à l'accueil">
-    <img class="hn-logo" src="assets/logo-horenova.png" alt="Horenova"><span>HORENOVA <strong>TECH<span class="dot">.</span></strong></span>
-  </a>
-  <nav class="main" aria-label="Navigation principale">
-    <a href="#solutions">Solutions</a>
-    <a href="#demos">Démos</a>
-    <a href="#planning">Planning offert</a>
-    <a href="#devis">Devis</a>
-    <a href="https://horenova.com/business.html">Business</a>
-  </nav>
-  <div class="head-actions">
-    <a class="home-btn" href="index.html">← Accueil</a>
-    <button class="quote-btn" id="quoteOpen" type="button">Mon devis <b id="quoteCount">0</b></button>
-  </div>
-</header>
+<header id="hn12Top" class="hn12-top"><a class="hn12-logo" href="/index.html"><img class="hn-logo" src="/assets/logo-horenova.png" alt="Horenova" style="height:40px;width:auto;display:block"></a><nav class="hn12-nav"><a href="/jobs.html">Offres</a><a href="/shifts.html">Shifts</a><a href="/talents.html">Talents</a><a href="/academy.html">Academy</a><a href="/shop.html">Shop</a><a class="active" href="/tech.html">Tech</a><a href="/explore.html">Explore</a></nav><div class="hn12-actions"><a href="/favorites.html" aria-label="Mes favoris"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20.7C6.4 17 3 13.6 3 9.9 3 7.2 5 5 7.7 5c1.7 0 3.3.9 4.3 2.4C13 5.9 14.6 5 16.3 5 19 5 21 7.2 21 9.9c0 3.7-3.4 7.1-9 10.8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></a><a class="profile" href="/account.html">Mon espace</a><button type="button" class="hn12-menu" id="menuBtn" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div></header><div class="hn-subnav"><span class="hn-subnav-title">Horenova Tech<small>SOLUTIONS & ÉQUIPEMENTS</small></span><a href="#solutions">Solutions</a><a href="#démos">Démos</a><a href="#planning">Planning offert</a><a href="#devis">Devis</a><a href="https://horenova.com/business.html">Business</a><button class="quote-btn hn-subnav-cta" id="quoteOpen" type="button">Mon devis <b id="quoteCount">0</b></button></div><div class="hn12-panel" id="mobileMenu" hidden><a href="/jobs.html">Offres <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="/shifts.html">Shifts <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="/talents.html">Talents <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="/academy.html">Academy <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="/shop.html">Shop <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="/tech.html">Tech <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="explore-main" href="/explore.html">Explore Touriste <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><div class="hn15-tourist-title">HORENOVA EXPLORE · TOUT LE SÉJOUR</div><div class="hn15-tourist-grid"><a href="/explore-guide.html">Guide séjour</a><a href="/explore-safety.html">Sécurité / anti-arnaques</a><a href="/explore-prices.html">Vérifier un prix</a><a href="/explore-itinerary.html">Itinéraire</a><a href="/explore-experiences.html">Expériences</a><a href="/explore-help.html">Assistance</a></div><a href="/favorites.html">Mes favoris <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="/account.html">Mon espace <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="wide" href="/recruit.html">Je recrute <span class="hn-ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
 
 <main id="top">
 
@@ -242,7 +227,7 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.4rem;background:var(--i
         <a class="btn gold" href="planning.html">Planning du personnel — offert</a>
       </div>
       <div class="hero-badges">
-        <span>✦ Pensé pour le Maroc</span><span>✦ Prix en dirhams</span><span>✦ Fonctionne hors-ligne</span><span>✦ FR · AR · EN</span>
+        <span class="hn-badge-dia">Pensé pour le Maroc</span><span class="hn-badge-dia">Prix en dirhams</span><span class="hn-badge-dia">Fonctionne hors-ligne</span><span class="hn-badge-dia">FR · AR · EN</span>
       </div>
     </div>
     <div class="hero-foot">
@@ -256,7 +241,7 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.4rem;background:var(--i
   <!-- ================= MARQUEE ================= -->
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track" id="marqueeTrack">
-      <span>Caisse tactile <i>✦</i></span><span>Stock en temps réel <i>✦</i></span><span>Menu NFC + QR <i>✦</i></span><span>Écran cuisine <i>✦</i></span><span>Planning du personnel offert <i>✦</i></span><span>Impression thermique <i>✦</i></span><span>Analyses &amp; rapports <i>✦</i></span>
+      <span>Caisse tactile <i class="hn-dia"></i></span><span>Stock en temps réel <i class="hn-dia"></i></span><span>Menu NFC + QR <i class="hn-dia"></i></span><span>Écran cuisine <i class="hn-dia"></i></span><span>Planning du personnel offert <i class="hn-dia"></i></span><span>Impression thermique <i class="hn-dia"></i></span><span>Analyses &amp; rapports <i class="hn-dia"></i></span>
     </div>
   </div>
 
@@ -440,8 +425,8 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.4rem;background:var(--i
       <div class="demo-grid">
         <div class="demo-card reveal"><div class="ic">▦</div><h3>La caisse</h3><p>Choisissez une table, composez le ticket, validez la vente. Le cœur du système, entre vos mains.</p><a href="tech-demo.html#caisse">Lancer la démo →</a></div>
         <div class="demo-card reveal"><div class="ic">◫</div><h3>Gestion &amp; stock</h3><p>Les quantités suivent vos ventes en direct, avec alertes avant la rupture et ventes par produit.</p><a href="tech-demo.html#gestion">Lancer la démo →</a></div>
-        <div class="demo-card reveal"><div class="ic">◉</div><h3>Le menu client</h3><p>Le menu Tap Menu tel que vos clients le voient sur leur téléphone : photos, prix, catégories.</p><a href="tech-demo.html#menu">Lancer la démo →</a></div>
-        <div class="demo-card reveal"><div class="ic">◷</div><h3>L'écran cuisine</h3><p>Les tickets validés arrivent en cuisine. Faites-les avancer jusqu'à « prêt » comme la brigade.</p><a href="tech-demo.html#cuisine">Lancer la démo →</a></div>
+        <div class="demo-card reveal"><div class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21a9 9 0 100-18 9 9 0 000 18z" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div><h3>Le menu client</h3><p>Le menu Tap Menu tel que vos clients le voient sur leur téléphone : photos, prix, catégories.</p><a href="tech-demo.html#menu">Lancer la démo →</a></div>
+        <div class="demo-card reveal"><div class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21a9 9 0 100-18 9 9 0 000 18z" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><h3>L'écran cuisine</h3><p>Les tickets validés arrivent en cuisine. Faites-les avancer jusqu'à « prêt » comme la brigade.</p><a href="tech-demo.html#cuisine">Lancer la démo →</a></div>
       </div>
       <p class="demo-note">Démos de présentation : prix et produits fictifs en dirhams, aucune vraie commande ni paiement. Elles montrent l'expérience et les liaisons entre modules ; la version de production ajoute comptes, serveur et matériel.</p>
     </div>
@@ -638,7 +623,7 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.4rem;background:var(--i
   });
 })();
 </script>
-<script src="assets/i18n-dict.js"></script>
+<script>try{var hnL=localStorage.getItem('hn-lang');if(hnL==='en'||hnL==='ar')document.write('<script src="/assets/i18n-dict-'+hnL+'.js"><\/script>')}catch(e){}</script>
 <script src="assets/i18n.js"></script>
-</body>
+<script src="/mobile-nav-v15.js?v=p1-20261225"></script></body>
 </html>
