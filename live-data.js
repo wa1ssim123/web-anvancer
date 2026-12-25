@@ -1,9 +1,27 @@
 import { queryItems } from "/js/hn/items.js";
-// Public listings come only from Wix's published Jobs or HORENOVA-approved central requests.
+// Public listings come only from the CMS's published Jobs or HORENOVA-approved central requests.
 // Recruitment contact information, private videos, and candidate details must never be exposed here.
 const safeText=value=>String(value??"").replace(/[&<>"']/g,char=>({
   "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
 }[char]));
+// Display-only normalization of raw job titles arriving from unmoderated data:
+// collapses whitespace, fixes spacing around commas, drops stray trailing
+// commas, capitalizes the first letter and corrects a small set of known
+// misspellings seen in production data ("reuneur ,debarasseur",
+// "serveur ,commis ,", "femme de menage"). The source records must still be
+// corrected in the admin; this only protects the public display.
+const TITLE_WORD_FIXES={'reuneur':'Runner','menage':'ménage','debarasseur':'débarasseur','debarasseuse':'débarasseuse'};
+const cleanTitle=raw=>{
+  let t=String(raw??'').replace(/\s+/g,' ').trim().replace(/\s*,\s*/g,', ').replace(/[\s,;]+$/,'').trim();
+  if(!t)return 'Offre HORENOVA';
+  t=t.split(' ').map(w=>{
+    const m=w.match(/^(.*?)([^\p{L}-]*)$/u);
+    const core=m?m[1]:w,tail=m?m[2]:'';
+    const fix=TITLE_WORD_FIXES[core.toLowerCase()];
+    return (fix||core)+tail;
+  }).join(' ');
+  return safeText(t.charAt(0).toUpperCase()+t.slice(1));
+};
 const SITE_MEDIA="/assets/";
 const apiBase="https://horenova-hub-api.onrender.com";
 const imageForRole=role=>role==="Barista"?SITE_MEDIA+"barista.jpg":
@@ -19,7 +37,7 @@ const normalizeJob=j=>{
   const kind=j.kind==='shift'?'shift':'job';
   const schedule=safeText(j.scheduleText||'');
   return {
-    id:safeText(j.id||j._id),kind,title:safeText(j.title||'Offre HORENOVA'),
+    id:safeText(j.id||j._id),kind,title:cleanTitle(j.title),
     business:safeText(j.businessName||j.business||'Employeur vérifié · HORENOVA'),
     businessType:safeText(j.businessType||''),workplaceAddress:safeText(j.workplaceAddress||''),
     contractType:safeText(j.contractType||''),requirements:safeText(j.requirements||''),
@@ -106,17 +124,42 @@ async function loadPublicTalents(reset=false){
 }
 window.HORENOVA_SEARCH_TALENTS=()=>loadPublicTalents(true);
 window.HORENOVA_LOAD_MORE_TALENTS=()=>loadPublicTalents(false);
-window.addEventListener('load',async()=>{
+// --- Résilience de l'affichage des offres (couche présentation uniquement) ---
+// Le serveur d'offres peut mettre plusieurs secondes à se réveiller (démarrage
+// à froid mesuré à ~16 s). Pour que la page Emploi ne paraisse jamais vide à
+// tort : (1) les dernières offres récupérées sont mises en cache sur l'appareil
+// et affichées immédiatement, (2) l'état HORENOVA_JOBS_LOADING permet aux pages
+// d'afficher un chargement explicite plutôt qu'un faux « aucune offre »,
+// (3) en cas d'échec total des deux sources, un nouvel essai automatique a
+// lieu après quelques secondes (3 tentatives maximum).
+const JOBS_CACHE_KEY='hn-jobs-cache-v1';
+try{
+  const cached=JSON.parse(localStorage.getItem(JOBS_CACHE_KEY)||'null');
+  if(cached&&Array.isArray(cached.jobs)&&cached.jobs.length)window.HORENOVA_LIVE_JOBS=cached.jobs;
+}catch(e){}
+window.HORENOVA_JOBS_LOADING=true;
+function renderLiveJobs(){
+  for(const fn of ['renderJobsPage','renderShifts','renderMatch','renderJobDetail','renderFavorites']){
+    if(typeof window[fn]==='function')window[fn]();
+  }
+}
+async function loadJobs(attempt){
   const jobsResults=await Promise.allSettled([
     queryItems('Jobs',{filters:[{field:'active',op:'eq',value:true}],sort:[{field:'_createdDate',direction:'desc'}],limit:100}),
     centralVacancies()
   ]);
-  const wix=jobsResults[0].status==='fulfilled'?jobsResults[0].value.items||[]:[];
+  const cmsJobs=jobsResults[0].status==='fulfilled'?jobsResults[0].value.items||[]:[];
   const central=jobsResults[1].status==='fulfilled'?jobsResults[1].value:[];
   if(jobsResults[0].status==='rejected')console.warn('Horenova jobs unavailable',jobsResults[0].reason);
   if(jobsResults[1].status==='rejected')console.warn('Horenova approved recruiter requests unavailable',jobsResults[1].reason);
+  const anySuccess=jobsResults.some(r=>r.status==='fulfilled');
+  if(!anySuccess&&attempt<3){
+    renderLiveJobs(); // Affiche l'état de chargement (ou le cache) pendant l'attente.
+    setTimeout(()=>loadJobs(attempt+1),attempt===1?4000:8000);
+    return;
+  }
   const records=[
-    ...wix.map(j=>({id:j._id,...j})),
+    ...cmsJobs.map(j=>({id:j._id,...j})),
     ...central
   ];
   const unique=new Map();
@@ -127,8 +170,13 @@ window.addEventListener('load',async()=>{
     unique.set(j.id,j);
   }
   window.HORENOVA_LIVE_JOBS=[...unique.values()];
-  for(const fn of ['renderJobsPage','renderShifts','renderMatch','renderJobDetail','renderFavorites']){
-    if(typeof window[fn]==='function')window[fn]();
+  if(window.HORENOVA_LIVE_JOBS.length){
+    try{localStorage.setItem(JOBS_CACHE_KEY,JSON.stringify({at:Date.now(),jobs:window.HORENOVA_LIVE_JOBS}))}catch(e){}
   }
+  window.HORENOVA_JOBS_LOADING=false;
+  renderLiveJobs();
+}
+window.addEventListener('load',async()=>{
+  loadJobs(1);
   await loadPublicTalents(true);
 });
