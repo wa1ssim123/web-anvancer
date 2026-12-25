@@ -1,5 +1,6 @@
 import {requireRole} from '/mihna-global.js';
 import {hub} from '/hn-api.js';
+import {cleanTitle} from '/hn-title.js';
 const $=id=>document.getElementById(id);
 const node=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=String(text);return el;};
 const tr={
@@ -110,7 +111,7 @@ function renderResults(){
   const selected=(kind==='candidate'?candidate:recruiter)?.id===item.id;
   const row=node('article','hc-result'+(selected?' selected':'')),detail=node('div','hc-result-details');
   detail.append(node('strong','',item.name||'—'));
-  detail.append(node('small','',[item.jobRole||item.jobTitle,item.city,kind==='candidate'?t(item.consentToIntro?'consented':'notConsented',item.consentToIntro?'Consentement':'Non consenti'):null].filter(Boolean).join(' · ')));
+  detail.append(node('small','',[item.jobRole||(item.jobTitle?cleanTitle(item.jobTitle):item.jobTitle),item.city,kind==='candidate'?t(item.consentToIntro?'consented':'notConsented',item.consentToIntro?'Consentement':'Non consenti'):null].filter(Boolean).join(' · ')));
   detail.append(node('span','hc-status',stat(item.status)));
   const buttons=node('div','hc-result-actions'),select=node('button','',t(selected?'selected':'choose',selected?'Sélectionné':'Choisir')),direct=node('button','',t('privateMessage','Message privé'));
   select.type='button';direct.type='button';

@@ -1,6 +1,7 @@
 import {requireRole} from '/mihna-global.js?v=stable-r10';
 import {hub,hubPhoto} from '/hn-api.js';
 import {printCandidate,printRecruiter,printSupportThread} from '/admin-print.js?v=spv7-20261120';
+import {cleanTitle} from '/hn-title.js';
 const managerPage=location.pathname==='/manager.html';
 const auth=await requireRole(managerPage?['manager','admin']:['admin'],false);
 const root=document.getElementById('adminGate');
@@ -72,7 +73,7 @@ function listRequests(){
     const options=Object.entries(requestStatuses).map(([key,label])=>'<option value="'+key+'"'+(key===current?' selected':'')+'>'+esc(label)+'</option>').join('');
     return '<article class="hub-case" data-request-id="'+esc(r.id)+'">'+
       '<small class="hub-muted">'+esc(r.kind==='shift'?'Shift':'Emploi')+' · '+esc(r.city||'')+'</small>'+
-      '<strong>'+esc(r.job_title||'Demande sans titre')+'</strong>'+
+      '<strong>'+esc(cleanTitle(r.job_title||'Demande sans titre'))+'</strong>'+
       '<span>'+esc(r.business_name||'Établissement')+' · '+esc(r.job_role||'')+'</span>'+
       '<p class="hub-tag">'+esc(requestStatuses[current])+'</p>'+
       '<details style="margin:9px 0 12px"><summary style="cursor:pointer;font-weight:750">Vérifier les conditions avant publication</summary>'+
@@ -104,7 +105,7 @@ function listRequests(){
     const card=button.closest('[data-request-id]');
     const id=card?.dataset.requestId,record=requests.find(r=>r.id===id);
     if(!record||button.disabled)return;
-    const label=(record.kind==='shift'?'le shift « ':'l’offre « ')+(record.job_title||'Sans titre')+' »';
+    const label=(record.kind==='shift'?'le shift « ':'l’offre « ')+cleanTitle(record.job_title||'Sans titre')+' »';
     if(!window.confirm('Supprimer '+label+' de HORENOVA ?\\n\\nElle disparaîtra des offres et shifts publics. Les candidatures déjà reçues et leur historique seront conservés.'))return;
     const feedback=card.querySelector('[data-request-feedback]');
     button.disabled=true;
@@ -159,7 +160,7 @@ function list(){
    '<button type="button" class="hub-case '+(a.id===selected?'active':'')+'" data-id="'+esc(a.id)+'" aria-label="Ouvrir le dossier de '+esc([a.profile?.firstName,a.profile?.lastName].filter(Boolean).join(' ')||a.candidateEmail)+'">'+
    '<span>'+esc(new Date(a.createdAt).toLocaleDateString('fr-MA'))+'</span>'+
    '<strong>'+esc([a.profile?.firstName,a.profile?.lastName].filter(Boolean).join(' ')||a.candidateEmail)+'</strong>'+
-   '<span>'+esc(a.jobTitle)+' · '+esc(a.profile?.city||'')+'</span>'+
+   '<span>'+esc(a.jobTitle?cleanTitle(a.jobTitle):'')+' · '+esc(a.profile?.city||'')+'</span>'+
    '<p class="hub-tag">'+esc(names[a.status]||a.status)+'</p>'+(missingFields(a).length?'<p class="hn-profile-status hn-profile-status-missing">À compléter : '+esc(missingFields(a).join(', '))+'</p>':'<p class="hn-profile-status hn-profile-status-complete">Profil renseigné ✓</p>')+'</button>'+
    '<button class="hn-admin-print-btn hn-case-quickprint" type="button" data-quickprint-id="'+esc(a.id)+'" aria-label="Imprimer le dossier complet de '+esc([a.profile?.firstName,a.profile?.lastName].filter(Boolean).join(' ')||a.candidateEmail)+' avec photo">⎙ Imprimer la candidature avec photo</button>'+
    '</article>').join('')||'<div class="hub-detail hub-muted">Aucune candidature.</div>';
@@ -179,7 +180,7 @@ async function detail(id,scrollToDetail=false){
  const fullname=[p.firstName,p.lastName].filter(Boolean).join(' ').trim()||'Candidat HORENOVA';
  const select=statuses.map(k=>'<option value="'+k+'"'+(a.status===k?' selected':'')+'>'+esc(names[k])+'</option>').join('');
  const reqOptions='<option value="">Sélectionner une demande validée…</option>'+
-  requests.filter(r=>r.status==='VALIDEE'&&(!r.job_role||r.job_role===a.jobRole)).map(r=>'<option value="'+esc(r.id)+'">'+esc(r.business_name+' · '+r.job_title)+'</option>').join('');
+  requests.filter(r=>r.status==='VALIDEE'&&(!r.job_role||r.job_role===a.jobRole)).map(r=>'<option value="'+esc(r.id)+'">'+esc(r.business_name+' · '+(r.job_title?cleanTitle(r.job_title):''))+'</option>').join('');
  const personFields=field('Prénom',p.firstName)+field('Nom',p.lastName)+field('E-mail',a.candidateEmail,true)+field('Âge',p.age)+field('Ville',p.city);
  const workFields=field('Métier',p.jobFamily)+field('Langues',languages,true)+field('Années d’expérience',d.experienceYears)+field('Dernier poste',d.lastPosition)+field('Compétences',Array.isArray(d.skills)?d.skills.join(' · '):d.skills,true)+field('Disponibilité',d.availability)+field('Date souhaitée',d.earliestStart)+field('Ville souhaitée',d.desiredCity)+field('Contrat préféré',d.contractPreference);
  const candidateFields=field('Quiz (facultatif)',p.quizPassed?String(p.quizScore)+' %':'Non fourni')+field('Vidéo (facultative)',p.videoFileId?'Enregistrée':'Non fournie')+field('Présentation',p.bio,true)+field('Motivation détaillée',d.motivation,true);
@@ -190,7 +191,7 @@ async function detail(id,scrollToDetail=false){
   '<div class="hn-case-printbar"><button type="button" class="hn-admin-print-btn" id="hnCasePrint">⎙ Imprimer le dossier complet avec photo</button><span>Fiche A4 · accès professionnel</span></div>'+
   '<div class="hn-case-heading"><span class="hub-small">DOSSIER PRIVÉ · '+esc(id.slice(0,8))+'</span><div class="hn-case-profile">'+
   '<div class="hn-case-portrait-wrap"><div id="hubPortrait" class="hub-photo hub-photo-placeholder" aria-label="Photo du candidat">◉</div></div>'+
-  '<div class="hn-case-profile-copy"><h3>'+esc(fullname)+'</h3><p>'+esc(a.jobTitle||'Candidature')+'</p><span class="hub-tag">'+esc(names[a.status]||a.status)+'</span></div></div></div>'+
+  '<div class="hn-case-profile-copy"><h3>'+esc(fullname)+'</h3><p>'+esc(cleanTitle(a.jobTitle||'Candidature'))+'</p><span class="hub-tag">'+esc(names[a.status]||a.status)+'</span></div></div></div>'+
   group('Identité et contact',p.profileRecoveredAt?'Dossier complété depuis le profil enregistré du candidat':'Informations transmises par le candidat',personFields,'01')+
   group('Profil professionnel','Métier, expérience et disponibilité',workFields,'02')+
   group('Informations complémentaires','Quiz et vidéo facultatifs · la candidature reste valide sans eux',candidateFields,'03')+

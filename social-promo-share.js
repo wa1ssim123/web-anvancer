@@ -2,6 +2,7 @@
  * The image changes at every user-initiated copy, without immediate repeats.
  * Media is stored in HORENOVA's own media library.
  */
+import {cleanTitle} from '/hn-title.js';
 export const PROMO_IMAGES=Object.freeze([
  '/assets/promo-share-1.jpg',
  '/assets/promo-share-2.jpg',
@@ -22,7 +23,7 @@ function safeLine(value,max=115){
  return String(value||'').replace(/[\u0000-\u001f\u007f<>]/g,' ').replace(/\s+/g,' ').trim().slice(0,max);
 }
 export function buildPromoMessage(offer,row){
- const title=safeLine(offer?.title,100)||'Opportunité HORENOVA';
+ const title=safeLine(offer?.title?cleanTitle(offer.title):'',100)||'Opportunité HORENOVA';
  const city=safeLine(offer?.city,75)||'Maroc';
  const kind=offer?.kind==='shift'?'SHIFT / EXTRA':'EMPLOI';
  const isUuid=value=>/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(String(value||''));
@@ -95,7 +96,7 @@ export async function buildCompletePosterPng(posterUrl,offer,row){
   ctx.fillStyle='#d5ae6f';ctx.fillRect(0,y,w,8);
   ctx.fillStyle='#fcfaf4';ctx.font='700 36px system-ui, sans-serif';
   ctx.fillText('HORENOVA  •  OFFRE VALIDÉE',48,y+64,w-96);
-  const title=safeLine(offer?.title,100)||'Offre HORENOVA';
+  const title=safeLine(offer?.title?cleanTitle(offer.title):'',100)||'Offre HORENOVA';
   const city=safeLine(offer?.city,85)||'Maroc';
   ctx.font='800 57px system-ui, sans-serif';ctx.fillText(title,48,y+145,w-96);
   ctx.fillStyle='#d7e8df';ctx.font='600 35px system-ui, sans-serif';

@@ -1,4 +1,5 @@
 import {hub} from '/hn-api.js';
+import {cleanTitle} from '/hn-title.js';
 import {PROMO_IMAGES,nextPromoImage,buildPromoMessage,copyTextOnly,posterAsPng} from '/social-promo-share.js?v=simple-copy-20261123-v11';
 /* HORENOVA official publication supervision.
  * WhatsApp = manual copy/paste into the existing channel (official Meta API
@@ -153,7 +154,7 @@ export function mountSocialPublications(root,request=hub){
   for(const rows of groups.values()){
    const rec=rows[0],card=make('article','hspa-post');
    const header=make('div','hspa-post-head');
-   header.append(make('strong','',rec.title||'Offre HORENOVA'),make('span','',rec.city||'Maroc'));
+   header.append(make('strong','',cleanTitle(rec.title||'Offre HORENOVA')),make('span','',rec.city||'Maroc'));
    card.append(header);
    const state=make('div','hspa-post-state');
    for(const row of rows){

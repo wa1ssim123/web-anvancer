@@ -1,6 +1,7 @@
 import {requireRole} from '/mihna-global.js';
 import {hub,hubPhoto} from '/hn-api.js';
 import {countItems} from '/js/hn/items.js';
+import {cleanTitle} from '/hn-title.js';
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
 const member=await requireRole(['admin'],false);
 if(!member)throw Error('Administration protégée');
@@ -84,7 +85,7 @@ export async function mountAdminOverview(){
     const cls=visible?'live':r.status==='VALIDEE'?'issue':r.status==='REFUSEE'?'rejected':'pending';
     const photo=r.has_workplace_photo?'✓ Photo fournie':'⚠ Photo manquante';
     return '<article class="hn-pub-row '+cls+'" data-public-state="'+cls+'" data-id="'+esc(r.id)+'"><div class="hn-pub-row-copy">'+
-     '<strong>'+esc(r.job_title||'Demande')+'</strong>'+
+     '<strong>'+esc(cleanTitle(r.job_title||'Demande'))+'</strong>'+
      '<span>'+esc(r.kind==='shift'?'SHIFT':'EMPLOI')+' · '+esc(r.job_role||'')+' · '+esc(r.city||'Maroc')+'</span>'+
      '<small>'+esc(r.business_name||'Établissement')+' · '+esc(photo)+'</small>'+
      '<p>'+esc(r.workplace_address||'Adresse du lieu non précisée')+' · '+esc(r.contract_type||'Contrat à préciser')+'</p></div>'+

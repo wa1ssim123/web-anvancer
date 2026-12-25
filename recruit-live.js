@@ -2,6 +2,7 @@ import { requireRole,currentLang } from '/mihna-global.js';
 import { queryItems, insertItem } from '/js/hn/items.js';
 import { hub, hubUploadWorkplacePhoto, hubPhoto } from '/hn-api.js?v=professional-20261119-r1';
 import {attachShiftCalendar} from '/recruit-shift-calendar.js?v=20261122-r1';
+import {cleanTitle} from '/hn-title.js';
 const auth=await requireRole(['recruiter'],false);
 if(!auth){location.replace('/account.html');throw new Error('Espace réservé aux recruteurs');}
 const root=document.getElementById('recruitGate');
@@ -169,8 +170,8 @@ async function render(){
  };
  const centralCards=(central||[]).map(j=>{
   const state=statusFor(j),url='/job.html?id='+encodeURIComponent(j.id);
-  const publicActions=state==='live'?'<div class="hn-rec-card-actions"><a href="'+url+'">Voir l’annonce</a><button type="button" data-share-link="'+esc(j.id)+'">Copier le lien</button><a href="https://wa.me/?text='+encodeURIComponent('Offre HORENOVA · '+(j.job_title||'Emploi')+' · '+(j.city||'Maroc')+' — '+new URL(url,location.origin).href)+'" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>':'';
-  return '<article class="job-card-page hn-rec-listing" data-hn-job-status="'+state+'"><div class="job-card-content"><small>'+esc(j.kind==='shift'?'SHIFT':'EMPLOI')+' · '+esc(j.job_role||'')+'</small><h3>'+esc(j.job_title||'Demande')+'</h3><p>'+esc(j.city||'')+' · '+esc(j.business_name||'')+'</p><strong class="hn-rec-status '+(state==='rejected'?'rejected':state==='pending'?'pending':state==='issue'?'issue':'')+'">'+esc(textFor(j))+'</strong>'+publicActions+'</div></article>';
+  const publicActions=state==='live'?'<div class="hn-rec-card-actions"><a href="'+url+'">Voir l’annonce</a><button type="button" data-share-link="'+esc(j.id)+'">Copier le lien</button><a href="https://wa.me/?text='+encodeURIComponent('Offre HORENOVA · '+(j.job_title?cleanTitle(j.job_title):'Emploi')+' · '+(j.city||'Maroc')+' — '+new URL(url,location.origin).href)+'" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>':'';
+  return '<article class="job-card-page hn-rec-listing" data-hn-job-status="'+state+'"><div class="job-card-content"><small>'+esc(j.kind==='shift'?'SHIFT':'EMPLOI')+' · '+esc(j.job_role||'')+'</small><h3>'+esc(cleanTitle(j.job_title||'Demande'))+'</h3><p>'+esc(j.city||'')+' · '+esc(j.business_name||'')+'</p><strong class="hn-rec-status '+(state==='rejected'?'rejected':state==='pending'?'pending':state==='issue'?'issue':'')+'">'+esc(textFor(j))+'</strong>'+publicActions+'</div></article>';
  }).join('');
  const legacy=mine.filter(j=>!central||!delivered.has(j._id));
  const legacyCards=legacy.map(j=>'<article class="job-card-page hn-rec-listing" data-hn-job-status="sync"><div class="job-card-content"><small>'+esc(j.kind||'Emploi')+' · '+esc(j.role||'')+'</small><h3>'+esc(j.title||'Demande')+'</h3><p>'+esc(j.city||'')+' · '+esc(j.businessName||'')+'</p><strong class="hn-rec-status pending">'+(central?'Enregistrée · synchronisation requise':'Enregistrée · suivi central indisponible')+'</strong>'+(central&&auth.role==='recruiter'?'<div class="hn-rec-card-actions"><button type="button" data-sync="'+esc(j._id)+'">Synchroniser cette demande</button></div>':'')+'</div></article>').join('');
@@ -222,7 +223,7 @@ async function renderRecruiterApplications(){
      })[a.status]||a.status||'Mise en relation';
      return '<article class="job-card-page" style="margin-bottom:14px"><div class="job-card-content">'+
        '<small>CONFIDENTIEL · CANDIDATURE AUTORISÉE</small><h3>'+esc(name)+'</h3>'+
-       '<p>'+esc(a.jobTitle||'Offre')+' · '+esc(a.jobRole||'')+'</p>'+
+       '<p>'+esc(cleanTitle(a.jobTitle||'Offre'))+' · '+esc(a.jobRole||'')+'</p>'+
        '<p><strong>Statut :</strong> '+esc(state)+'</p>'+
        '<div class="hn-rec-dossier">'+
        '<div><small>EXPÉRIENCE</small><b>'+esc(experience)+'</b></div>'+

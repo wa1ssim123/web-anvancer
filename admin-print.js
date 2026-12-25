@@ -2,6 +2,7 @@
    Auth and access to candidate portraits/threads are checked by protected API
    endpoints before this module is called from the verified admin console.
    No remote resources, tracking, credentials or script in the printed copy. */
+import {cleanTitle} from '/hn-title.js';
 const escapeHtml=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
 const safeValue=value=>{
  if(value===undefined||value===null||value==='')return 'Non renseigné';
@@ -44,13 +45,13 @@ const languages=p=>[['Arabe',p.arabic,p.arabicLevel],['Français',p.french,p.fre
  .filter(([name,present])=>present).map(([name,present,level])=>name+(level?' · '+level+'/5':'')).join(' · ')||'Non renseignées';
 const candidateDoc=(record,photo)=>{
  const p=record?.profile||{},d=p.application||{},full=[p.firstName,p.lastName].filter(Boolean).join(' ').trim()||'Candidat HORENOVA';
- const details=header('DOSSIER DE CANDIDATURE',full,record?.jobTitle||'Offre HORENOVA',photo,'Photo privée du candidat',record?.id)+
+ const details=header('DOSSIER DE CANDIDATURE',full,cleanTitle(record?.jobTitle||'Offre HORENOVA'),photo,'Photo privée du candidat',record?.id)+
  section('01','Identité et coordonnées',[
   ['Nom',p.lastName],['Prénom',p.firstName],['E-mail',record.candidateEmail],['Téléphone privé',d.phone],
   ['Âge',p.age],['Ville',p.city],['Métier',p.jobFamily],['Langues',languages(p)]
  ])+
  section('02','Expérience et projet professionnel',[
-  ['Offre',record.jobTitle],['Fonction recherchée',record.jobRole],['Expérience (années)',d.experienceYears],
+  ['Offre',record.jobTitle?cleanTitle(record.jobTitle):record.jobTitle],['Fonction recherchée',record.jobRole],['Expérience (années)',d.experienceYears],
   ['Dernier poste',d.lastPosition],['Compétences',d.skills],['Disponibilité',d.availability],
   ['Date de début envisagée',d.earliestStart],['Ville souhaitée',d.desiredCity],['Type de contrat',d.contractPreference]
  ])+
@@ -69,13 +70,13 @@ const candidateDoc=(record,photo)=>{
 };
 const requestDoc=(record,photo)=>{
  const r=record||{};
- const details=header(r.kind==='shift'?'DEMANDE DE SHIFT':'DEMANDE DE RECRUTEMENT',r.job_title||'Demande HORENOVA',r.business_name||'Établissement',photo,'Photo du lieu de travail',r.id)+
+ const details=header(r.kind==='shift'?'DEMANDE DE SHIFT':'DEMANDE DE RECRUTEMENT',cleanTitle(r.job_title||'Demande HORENOVA'),r.business_name||'Établissement',photo,'Photo du lieu de travail',r.id)+
  section('01','Établissement et contact',[
   ['Établissement',r.business_name],['Type d’établissement',r.business_type],['Adresse',r.workplace_address],
   ['Ville',r.city],['Responsable',r.contact_name],['Téléphone privé',r.contact_phone??r.phone]
  ])+
  section('02','Informations sur le poste / la mission',[
-  ['Type de demande',r.kind==='shift'?'Shift':'Emploi'],['Intitulé',r.job_title],
+  ['Type de demande',r.kind==='shift'?'Shift':'Emploi'],['Intitulé',r.job_title?cleanTitle(r.job_title):r.job_title],
   ['Métier',r.job_role],['Description',r.description],['Conditions requises',r.requirements],
   ['Rémunération',r.salary_text],['Horaires',r.schedule_text],
   ['Contrat',r.contract_type],['Postes disponibles',r.openings],['Date de début',r.start_date]
@@ -84,7 +85,7 @@ const requestDoc=(record,photo)=>{
   ['Statut',r.status],['Date de soumission',date(r.created_at)],['Dernière mise à jour',date(r.updated_at)],
   ['Référence de demande',r.id],['Photo du lieu enregistrée',r.has_workplace_photo?'Oui':'Non']
  ])+footer();
- return htmlDoc(details,'Demande · '+String(r.job_title||'HORENOVA'));
+ return htmlDoc(details,'Demande · '+cleanTitle(r.job_title||'HORENOVA'));
 };
 const supportDoc=(thread,messages)=>{
  const t=thread||{};

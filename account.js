@@ -1,6 +1,7 @@
 import {requireRole,currentLang} from '/mihna-global.js?v=candidate-board-r4';
 import {queryItems} from '/js/hn/items.js';
 import {hub} from '/hn-api.js';
+import {cleanTitle} from '/hn-title.js';
 const auth=await requireRole(['candidate','recruiter','admin','manager'],false);
 if(auth?.role==='manager'){location.replace('/manager.html');throw Error('Redirection manager');}
 if(!auth){const {getMemberState}=await import('/js/hn/member-store.js');const member=getMemberState().member;location.replace(member?.id?'/enter.html?mode=signup&finish=1':'/enter.html?mode=signin&returnTo=%2Faccount.html');throw Error('Authentification ou rôle à finaliser');}
@@ -68,7 +69,7 @@ if(auth.role==='candidate'){
   '<h3>'+esc(t.heading)+'</h3><p>'+esc(t.subtitle)+'</p>'+
   '<div class="hn-easy-dashboard-actions"><a class="hn-role-primary" href="/jobs.html">'+esc(t.jobs)+' ↗</a><a class="soft-btn" href="/shifts.html">'+esc(t.shifts)+' ↗</a></div></section>'+
   '<section class="dash-card wide"><span>'+esc(t.status)+'</span><h3>'+esc(t.my)+(apps===null?'': ' · '+apps.length)+'</h3>'+
-  '<div class="mini-list">'+(apps===null?'<p>Suivi temporairement indisponible.</p>':apps.length?apps.map(a=>'<p><b>'+esc(a.jobTitle||'Candidature')+'</b><span>'+esc(a.status||'En étude')+'</span></p>').join(''):'<p>'+esc(t.none)+'</p>')+'</div>'+
+  '<div class="mini-list">'+(apps===null?'<p>Suivi temporairement indisponible.</p>':apps.length?apps.map(a=>'<p><b>'+esc(cleanTitle(a.jobTitle||'Candidature'))+'</b><span>'+esc(a.status||'En étude')+'</span></p>').join(''):'<p>'+esc(t.none)+'</p>')+'</div>'+
   '<a href="/jobs.html">'+esc(t.start)+' ↗</a></section>'+
   card('HORENOVA · MESSAGES',language==='en'?'My private conversations':language==='ar'?'رسائلي الخاصة':'Mes conversations privées',
     language==='en'?'Reply to HORENOVA and join an approved three-way recruitment discussion.':language==='ar'?'تواصل مع هورينوفا وشارك في المحادثات المهنية الثلاثية بعد الموافقة.':'Répondez à HORENOVA et participez aux mises en relation à trois après validation.',
@@ -134,7 +135,7 @@ else if(auth.role==='recruiter'){
  '<div id="recruitment" class="dash-card wide"><span>ÉTAT RÉEL DE MES ANNONCES</span><h3>Votre suivi HORENOVA.</h3>'+
  (requests===null?'<p>Le serveur des demandes est temporairement inaccessible. Aucun statut n’est présumé.</p>':
  '<div class="hn-recruit-stats"><span>'+esc(tx[4])+' <b>'+pending+'</b></span><span>'+esc(tx[3])+' <b>'+liveCount+'</b></span><span>'+esc(tx[6])+' <b>'+declined+'</b></span></div>'+
- (requests.length?requests.slice(0,12).map(r=>'<p class="hn-recruit-record"><b>'+esc(r.job_title||'Demande')+'</b><span>'+esc(r.kind==='shift'?'Shift':'Emploi')+' · '+esc(r.city||'')+'</span><em>'+esc(r.status==='VALIDEE'?'Publiée':r.status==='REFUSEE'?'Refusée':'À examiner')+'</em></p>').join(''):
+ (requests.length?requests.slice(0,12).map(r=>'<p class="hn-recruit-record"><b>'+esc(cleanTitle(r.job_title||'Demande'))+'</b><span>'+esc(r.kind==='shift'?'Shift':'Emploi')+' · '+esc(r.city||'')+'</span><em>'+esc(r.status==='VALIDEE'?'Publiée':r.status==='REFUSEE'?'Refusée':'À examiner')+'</em></p>').join(''):
  '<p>Aucune demande pour le moment. Commencez par publier votre première annonce.</p>'))+
  '<a href="/recruit.html">Gérer toutes mes annonces ↗</a></div>';
 }
